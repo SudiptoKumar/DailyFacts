@@ -13868,6 +13868,25 @@
           "published_count": 9,
           "started_at": "2026-11-27T10:16:24.895496+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-19-S11",
+            "FACT-2026-11-19-S12",
+            "FACT-2026-11-19-S13",
+            "FACT-2026-11-19-S14",
+            "FACT-2026-11-19-S15",
+            "FACT-2026-11-19-S16",
+            "FACT-2026-11-19-S17",
+            "FACT-2026-11-19-S18",
+            "FACT-2026-11-19-S19",
+            "FACT-2026-11-19-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-11-28T18:45:26.993273+00:00",
+          "published_count": 10,
+          "started_at": "2026-11-28T18:43:44.824650+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -13967,6 +13986,116 @@
           "image_source": "Generated card",
           "message_id": 1176,
           "published_at": "2026-11-27T10:19:20.816498+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S11": {
+          "batch": 2,
+          "claim_key": "2c132a7d2d1a69065195d0d1",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Bare_rock_on_the_Great_Wall_of_China_at_Jiankou.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1197,
+          "published_at": "2026-11-28T18:43:50.217597+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S12": {
+          "batch": 2,
+          "claim_key": "98ebb45d80f0c5d1196fe1b7",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_(22474531984).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1198,
+          "published_at": "2026-11-28T18:43:55.183484+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S13": {
+          "batch": 2,
+          "claim_key": "c6ad26efef463a4830edea82",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1199,
+          "published_at": "2026-11-28T18:43:58.198682+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S14": {
+          "batch": 2,
+          "claim_key": "923822c81d119baefdda149d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1200,
+          "published_at": "2026-11-28T18:44:00.119567+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S15": {
+          "batch": 2,
+          "claim_key": "f1721b5f45bea14078bfd1af",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hubble_Mars_During_1999.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1201,
+          "published_at": "2026-11-28T18:44:06.235700+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S16": {
+          "batch": 2,
+          "claim_key": "407a25e8e58d4323715e602b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1202,
+          "published_at": "2026-11-28T18:44:30.242398+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S17": {
+          "batch": 2,
+          "claim_key": "f45fdbd97bc5503d417ae96e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1203,
+          "published_at": "2026-11-28T18:44:33.341385+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S18": {
+          "batch": 2,
+          "claim_key": "4aea74122cd123c3fc336a4e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1204,
+          "published_at": "2026-11-28T18:45:18.295024+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S19": {
+          "batch": 2,
+          "claim_key": "63ecb2af1a23b6393e3d28cc",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1205,
+          "published_at": "2026-11-28T18:45:22.631495+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-19-S20": {
+          "batch": 2,
+          "claim_key": "be20a4a14e07dc605cfe8175",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1206,
+          "published_at": "2026-11-28T18:45:26.980644+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -19317,6 +19446,33 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Black_hole_(artist%27s_impression)_(heic0211h).jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Black_hole_%28artist%27s_impression%29_%28heic0211h%29.jpg/1280px-Black_hole_%28artist%27s_impression%29_%28heic0211h%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-19-S11": {
+      "cached_at": "2026-11-28T18:43:48.675739+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-19-S11.jpg",
+      "query": "Great Wall of China construction during Qin Shi Huangdi's reign",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bare_rock_on_the_Great_Wall_of_China_at_Jiankou.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bare_rock_on_the_Great_Wall_of_China_at_Jiankou.jpg/1280px-Bare_rock_on_the_Great_Wall_of_China_at_Jiankou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-19-S12": {
+      "cached_at": "2026-11-28T18:43:53.446026+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-19-S12.jpg",
+      "query": "plants photosynthesis producing carbohydrates simple sugars",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_(22474531984).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_%2822474531984%29.jpg/1280px-Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_%2822474531984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-19-S15": {
+      "cached_at": "2026-11-28T18:44:04.986451+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-19-S15.jpg",
+      "query": "This Dynamic Planet volcano map",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hubble_Mars_During_1999.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hubble_Mars_During_1999.jpg/1280px-Hubble_Mars_During_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-11-20-S01": {
       "cached_at": "2026-11-28T09:35:52.311714+00:00",
       "credit": "Wikimedia Commons",
@@ -20023,6 +20179,10 @@
       "date": "2026-11-13",
       "fact_id": "FACT-2026-11-13-S08"
     },
+    "2c132a7d2d1a69065195d0d1": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S11"
+    },
     "2c1b24019ad920b219bf81a019007511497bab5c": {
       "date": "2026-09-28",
       "fact_id": "FACT-2026-09-28-S09"
@@ -20347,6 +20507,10 @@
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S10"
     },
+    "407a25e8e58d4323715e602b": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S16"
+    },
     "416db9e9d2a427e42152866b": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S06"
@@ -20482,6 +20646,10 @@
     "4ad59fdfc7f1ba408afe42ee": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S19"
+    },
+    "4aea74122cd123c3fc336a4e": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S18"
     },
     "4b240468ee0bc9917890ed10": {
       "date": "2026-10-26",
@@ -20994,6 +21162,10 @@
     "63d6f0d9e666e2b23b2298d8": {
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S01"
+    },
+    "63ecb2af1a23b6393e3d28cc": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S19"
     },
     "63ed18f8d7156ae6fcf6cde6": {
       "date": "2026-10-01",
@@ -21767,6 +21939,10 @@
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S07"
     },
+    "923822c81d119baefdda149d": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S14"
+    },
     "925c5f694b4cb3035cf69dda": {
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S20"
@@ -21886,6 +22062,10 @@
     "98c3cf70249e879c9220001df50fad8e4aad8115": {
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S09"
+    },
+    "98ebb45d80f0c5d1196fe1b7": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S12"
     },
     "99039034218d8eb88aeaa8c2": {
       "date": "2026-10-20",
@@ -22535,6 +22715,10 @@
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S03"
     },
+    "be20a4a14e07dc605cfe8175": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S20"
+    },
     "be3d30836943236c452ed83c": {
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S12"
@@ -22682,6 +22866,10 @@
     "c6950dd8971ec3ff097f0fc5": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S06"
+    },
+    "c6ad26efef463a4830edea82": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S13"
     },
     "c6e8303887a3f18428f22207": {
       "date": "2026-11-14",
@@ -23351,6 +23539,10 @@
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S07"
     },
+    "f1721b5f45bea14078bfd1af": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S15"
+    },
     "f1cfb056fe4930e995d26736": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S12"
@@ -23390,6 +23582,10 @@
     "f44101f8d9cf809c5d4c5e552bff7bfa44c22499": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S04"
+    },
+    "f45fdbd97bc5503d417ae96e": {
+      "date": "2026-11-19",
+      "fact_id": "FACT-2026-11-19-S17"
     },
     "f4915efecbe3f8b30b4a55a9": {
       "date": "2026-11-14",
@@ -25596,6 +25792,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-19",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-11-28T18:45:26.993286+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
