@@ -14235,6 +14235,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-21": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-21-S01",
+            "FACT-2026-11-21-S02",
+            "FACT-2026-11-21-S03",
+            "FACT-2026-11-21-S04",
+            "FACT-2026-11-21-S05",
+            "FACT-2026-11-21-S06",
+            "FACT-2026-11-21-S07",
+            "FACT-2026-11-21-S08",
+            "FACT-2026-11-21-S09",
+            "FACT-2026-11-21-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-11-29T09:40:30.445758+00:00",
+          "published_count": 10,
+          "started_at": "2026-11-29T09:37:41.088376+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-21-S01": {
+          "batch": 1,
+          "claim_key": "94686d29819cbeedd2091282",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1207,
+          "published_at": "2026-11-29T09:37:52.761318+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S02": {
+          "batch": 1,
+          "claim_key": "e41113f5ae620d7a7e5d0f97",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Comet_Tsuchinshan-ATLAS_Arrives_from_Afar_(153444).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1208,
+          "published_at": "2026-11-29T09:37:57.413609+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S03": {
+          "batch": 1,
+          "claim_key": "1a6ac2c2adbacc6f57e60431",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dissociative_identity_disorder_neuroscience_brain_imaging_(no_description).png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1209,
+          "published_at": "2026-11-29T09:38:21.773322+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S04": {
+          "batch": 1,
+          "claim_key": "fa5e25fc189596b774662531",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1210,
+          "published_at": "2026-11-29T09:38:27.438736+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S05": {
+          "batch": 1,
+          "claim_key": "011f186a942ff044ddb21e9b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1211,
+          "published_at": "2026-11-29T09:39:11.983764+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S06": {
+          "batch": 1,
+          "claim_key": "e3cea8bb33cc3d941e9cd267",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1212,
+          "published_at": "2026-11-29T09:39:16.388051+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S07": {
+          "batch": 1,
+          "claim_key": "05109910aa03932d1b661ed9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1213,
+          "published_at": "2026-11-29T09:40:20.868931+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S08": {
+          "batch": 1,
+          "claim_key": "8c66f062311a4b9d77a51e71",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1214,
+          "published_at": "2026-11-29T09:40:25.155444+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S09": {
+          "batch": 1,
+          "claim_key": "d2097aa26635493ea81ce055",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Launch_Your_Creativity_with_Space_Crafts_(SVS14681_-_bath_bomb_card).png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1215,
+          "published_at": "2026-11-29T09:40:28.525508+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S10": {
+          "batch": 1,
+          "claim_key": "1c50cb79b7cea3cd5cf4f5f8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1216,
+          "published_at": "2026-11-29T09:40:30.425559+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -19508,6 +19643,33 @@
       "score": 23,
       "source_page": "https://commons.wikimedia.org/wiki/File:Illustration_of_a_black_hole_and_its_surrounding_disk.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Illustration_of_a_black_hole_and_its_surrounding_disk.jpg/1280px-Illustration_of_a_black_hole_and_its_surrounding_disk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-21-S02": {
+      "cached_at": "2026-11-29T09:37:56.031797+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-21-S02.jpg",
+      "query": "artist's impression of the Oort Cloud surrounding the solar system",
+      "score": 27,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Comet_Tsuchinshan-ATLAS_Arrives_from_Afar_(153444).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Comet_Tsuchinshan-ATLAS_Arrives_from_Afar_%28153444%29.jpg/1280px-Comet_Tsuchinshan-ATLAS_Arrives_from_Afar_%28153444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-21-S03": {
+      "cached_at": "2026-11-29T09:38:20.538375+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-21-S03.jpg",
+      "query": "illustration of the somatosensory cortex showing its location in the brain",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dissociative_identity_disorder_neuroscience_brain_imaging_(no_description).png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dissociative_identity_disorder_neuroscience_brain_imaging_%28no_description%29.png/1280px-Dissociative_identity_disorder_neuroscience_brain_imaging_%28no_description%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-21-S09": {
+      "cached_at": "2026-11-29T09:40:26.980897+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-21-S09.jpg",
+      "query": "artist's impression of a black hole",
+      "score": 43,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Launch_Your_Creativity_with_Space_Crafts_(SVS14681_-_bath_bomb_card).png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Launch_Your_Creativity_with_Space_Crafts_%28SVS14681_-_bath_bomb_card%29.png/1280px-Launch_Your_Creativity_with_Space_Crafts_%28SVS14681_-_bath_bomb_card%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -19534,6 +19696,10 @@
     "00a7927e328a9f053b2e54f9": {
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S09"
+    },
+    "011f186a942ff044ddb21e9b": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S05"
     },
     "01563b4d97d00fc0b5a81828": {
       "date": "2026-10-15",
@@ -19578,6 +19744,10 @@
     "04d377b8935fac4fd05da53d": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S05"
+    },
+    "05109910aa03932d1b661ed9": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S07"
     },
     "05edae8cf685e5bbaef8f884": {
       "date": "2026-11-10",
@@ -19923,6 +20093,10 @@
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S10"
     },
+    "1a6ac2c2adbacc6f57e60431": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S03"
+    },
     "1a7f00077b840c7e5b4b8215": {
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S19"
@@ -19962,6 +20136,10 @@
     "1c2dbf55fd96355c6b5243fd": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S07"
+    },
+    "1c50cb79b7cea3cd5cf4f5f8": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S10"
     },
     "1c9468dca706d3281907c664": {
       "date": "2026-11-19",
@@ -21867,6 +22045,10 @@
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S02"
     },
+    "8c66f062311a4b9d77a51e71": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S08"
+    },
     "8c690b9a7ae4618301640b8e": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S19"
@@ -22002,6 +22184,10 @@
     "9453257820f68c4d5541aee9": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S02"
+    },
+    "94686d29819cbeedd2091282": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S01"
     },
     "94a7a9209b87507bf42e45ce": {
       "date": "2026-10-11",
@@ -23039,6 +23225,10 @@
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S18"
     },
+    "d2097aa26635493ea81ce055": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S09"
+    },
     "d24e666f12aa1b84f892b350": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S19"
@@ -23339,9 +23529,17 @@
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S12"
     },
+    "e3cea8bb33cc3d941e9cd267": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S06"
+    },
     "e3fb228b451cb72beb3feaa4": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S13"
+    },
+    "e41113f5ae620d7a7e5d0f97": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S02"
     },
     "e473dbf8ac4b93fd0af173ec": {
       "date": "2026-11-02",
@@ -23698,6 +23896,10 @@
     "fa53d3c5d5967a591a4ecdc09795dd72ceb32059": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S08"
+    },
+    "fa5e25fc189596b774662531": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S04"
     },
     "fa6a139b384e6586d6af06a2bf7b606d5c54be06": {
       "date": "2026-09-28",
@@ -25808,6 +26010,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-21",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-11-29T09:40:30.445770+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
