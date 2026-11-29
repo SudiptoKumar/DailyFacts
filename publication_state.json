@@ -14121,6 +14121,25 @@
           "published_count": 10,
           "started_at": "2026-11-28T09:35:21.792393+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-20-S11",
+            "FACT-2026-11-20-S12",
+            "FACT-2026-11-20-S13",
+            "FACT-2026-11-20-S14",
+            "FACT-2026-11-20-S15",
+            "FACT-2026-11-20-S16",
+            "FACT-2026-11-20-S17",
+            "FACT-2026-11-20-S18",
+            "FACT-2026-11-20-S19",
+            "FACT-2026-11-20-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-11-29T19:06:37.696494+00:00",
+          "published_count": 10,
+          "started_at": "2026-11-29T19:04:41.508612+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -14231,6 +14250,116 @@
           "image_source": "Generated card",
           "message_id": 1196,
           "published_at": "2026-11-28T09:38:11.670649+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S11": {
+          "batch": 2,
+          "claim_key": "f71f43ad71b08a079923798f",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_WALL_OF_CHINA.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1217,
+          "published_at": "2026-11-29T19:04:48.595080+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S12": {
+          "batch": 2,
+          "claim_key": "e4b607fc364ce4da93a2d45a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1218,
+          "published_at": "2026-11-29T19:04:54.446128+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S13": {
+          "batch": 2,
+          "claim_key": "b528612feac28a3bdfbf3b3d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1219,
+          "published_at": "2026-11-29T19:04:58.111671+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S14": {
+          "batch": 2,
+          "claim_key": "52893ea3c65e24635a5c4235",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1220,
+          "published_at": "2026-11-29T19:05:01.732654+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S15": {
+          "batch": 2,
+          "claim_key": "dd796456a5f3fee4b272cabc",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:NASA_Spacecraft_Image_Shows_Location_of_Iranian_Earthquake_(8643296590).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1221,
+          "published_at": "2026-11-29T19:05:08.890512+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S16": {
+          "batch": 2,
+          "claim_key": "e89a303320c5a1c4a421864e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1222,
+          "published_at": "2026-11-29T19:05:16.588797+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S17": {
+          "batch": 2,
+          "claim_key": "0a03c9b602e82e8b6f7d2be6",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1223,
+          "published_at": "2026-11-29T19:05:39.271684+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S18": {
+          "batch": 2,
+          "claim_key": "223e835b7eaa7cb6ae307319",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Copan_Museum,_Altar_Q,_dynastic_rulers_(15771343718).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1224,
+          "published_at": "2026-11-29T19:05:43.732378+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S19": {
+          "batch": 2,
+          "claim_key": "02906801378a4c165e328327",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1225,
+          "published_at": "2026-11-29T19:06:31.572532+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-20-S20": {
+          "batch": 2,
+          "claim_key": "3b84e0c40ec2b731ac92fc33",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1226,
+          "published_at": "2026-11-29T19:06:37.681153+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -19644,6 +19773,33 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Illustration_of_a_black_hole_and_its_surrounding_disk.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Illustration_of_a_black_hole_and_its_surrounding_disk.jpg/1280px-Illustration_of_a_black_hole_and_its_surrounding_disk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-20-S11": {
+      "cached_at": "2026-11-29T19:04:46.769694+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-20-S11.jpg",
+      "query": "Great Wall of China height measurement",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_WALL_OF_CHINA.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/THE_GREAT_WALL_OF_CHINA.jpg/1280px-THE_GREAT_WALL_OF_CHINA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-20-S15": {
+      "cached_at": "2026-11-29T19:05:06.344683+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-20-S15.jpg",
+      "query": "map showing epicenters of over 24,000 earthquakes from 1960 to 1990",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:NASA_Spacecraft_Image_Shows_Location_of_Iranian_Earthquake_(8643296590).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/NASA_Spacecraft_Image_Shows_Location_of_Iranian_Earthquake_%288643296590%29.jpg/1280px-NASA_Spacecraft_Image_Shows_Location_of_Iranian_Earthquake_%288643296590%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-20-S18": {
+      "cached_at": "2026-11-29T19:05:41.670327+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-20-S18.jpg",
+      "query": "Maya dynastic vases depicting Snake Dynasty coronations",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Copan_Museum,_Altar_Q,_dynastic_rulers_(15771343718).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Copan_Museum%2C_Altar_Q%2C_dynastic_rulers_%2815771343718%29.jpg/1280px-Copan_Museum%2C_Altar_Q%2C_dynastic_rulers_%2815771343718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-11-21-S02": {
       "cached_at": "2026-11-29T09:37:56.031797+00:00",
       "credit": "Wikimedia Commons",
@@ -19716,6 +19872,10 @@
     "027ebc34021c265c457c6206": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S17"
+    },
+    "02906801378a4c165e328327": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S19"
     },
     "02b8bc9d61e98405c5e88b00": {
       "date": "2026-10-19",
@@ -19808,6 +19968,10 @@
     "09cbaca23b94d554b9728dc8": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S03"
+    },
+    "0a03c9b602e82e8b6f7d2be6": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S17"
     },
     "0a5a575d881351e619c1d7c8": {
       "date": "2026-11-06",
@@ -20213,6 +20377,10 @@
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S06"
     },
+    "223e835b7eaa7cb6ae307319": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S18"
+    },
     "22656882c34e6bc46ec63f20": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S10"
@@ -20601,6 +20769,10 @@
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S10"
     },
+    "3b84e0c40ec2b731ac92fc33": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S20"
+    },
     "3ba83ea8a082cde30aea6d38": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S11"
@@ -20980,6 +21152,10 @@
     "5255734bea5e5cec63022989": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S06"
+    },
+    "52893ea3c65e24635a5c4235": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S14"
     },
     "529dce4b59c53d315df0db48": {
       "date": "2026-10-25",
@@ -22733,6 +22909,10 @@
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S17"
     },
+    "b528612feac28a3bdfbf3b3d": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S13"
+    },
     "b56abc75db45e5af3b5e1047": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S15"
@@ -23421,6 +23601,10 @@
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S05"
     },
+    "dd796456a5f3fee4b272cabc": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S15"
+    },
     "dd7edc121b444a7f2e69208a": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S17"
@@ -23549,6 +23733,10 @@
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S05"
     },
+    "e4b607fc364ce4da93a2d45a": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S12"
+    },
     "e4ce2b082e52e4562f099a64": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S11"
@@ -23616,6 +23804,10 @@
     "e86bd62b3c244b1259fbe47a": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S17"
+    },
+    "e89a303320c5a1c4a421864e": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S16"
     },
     "e98bb8163d72dea99fb38ff1": {
       "date": "2026-10-27",
@@ -23848,6 +24040,10 @@
     "f7076ea345bace95429b33f4": {
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S10"
+    },
+    "f71f43ad71b08a079923798f": {
+      "date": "2026-11-20",
+      "fact_id": "FACT-2026-11-20-S11"
     },
     "f74c3e89fdaf920ee3344b01": {
       "date": "2026-10-06",
@@ -26026,6 +26222,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-20",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-11-29T19:06:37.696510+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
