@@ -14499,6 +14499,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-22": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-22-S01",
+            "FACT-2026-11-22-S02",
+            "FACT-2026-11-22-S03",
+            "FACT-2026-11-22-S04",
+            "FACT-2026-11-22-S05",
+            "FACT-2026-11-22-S06",
+            "FACT-2026-11-22-S07",
+            "FACT-2026-11-22-S08",
+            "FACT-2026-11-22-S09",
+            "FACT-2026-11-22-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-11-30T10:49:15.422891+00:00",
+          "published_count": 10,
+          "started_at": "2026-11-30T10:46:28.231235+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-22-S01": {
+          "batch": 1,
+          "claim_key": "7963453e86b754498524e332",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1227,
+          "published_at": "2026-11-30T10:46:39.074654+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S02": {
+          "batch": 1,
+          "claim_key": "56f19d60c629d4d770783f00",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Solar_System_to_Scale_to_a_Football_Field.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1228,
+          "published_at": "2026-11-30T10:46:43.626187+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S03": {
+          "batch": 1,
+          "claim_key": "cd13d8eda157ee2c2acfe370",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:The_brain_as_an_organ_of_mind_(1896)_(14780823401).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1229,
+          "published_at": "2026-11-30T10:47:09.203012+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S04": {
+          "batch": 1,
+          "claim_key": "d68d2144d3d3b6711d059099",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1230,
+          "published_at": "2026-11-30T10:47:15.208933+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S05": {
+          "batch": 1,
+          "claim_key": "59ff3f6ead4f115e2fda26de",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1231,
+          "published_at": "2026-11-30T10:47:18.852453+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S06": {
+          "batch": 1,
+          "claim_key": "dc848fe396e871671f49ba0c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1232,
+          "published_at": "2026-11-30T10:48:00.717792+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S07": {
+          "batch": 1,
+          "claim_key": "5d845b431c8016ae9a8cb683",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Spartans_stay_sharp_in_Afghanistan_140213-A-DV447-385.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1233,
+          "published_at": "2026-11-30T10:49:06.383645+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S08": {
+          "batch": 1,
+          "claim_key": "ca26b592d61cd095d743b877",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1234,
+          "published_at": "2026-11-30T10:49:10.725976+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S09": {
+          "batch": 1,
+          "claim_key": "50a0c23a1cee96dc34205383",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Illustration_of_an_Isolated_Black_Hole_(2022-001).tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1235,
+          "published_at": "2026-11-30T10:49:13.464842+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S10": {
+          "batch": 1,
+          "claim_key": "9cabcc5369a18cce5a91852d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1236,
+          "published_at": "2026-11-30T10:49:15.402808+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -19826,6 +19961,42 @@
       "score": 43,
       "source_page": "https://commons.wikimedia.org/wiki/File:Launch_Your_Creativity_with_Space_Crafts_(SVS14681_-_bath_bomb_card).png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Launch_Your_Creativity_with_Space_Crafts_%28SVS14681_-_bath_bomb_card%29.png/1280px-Launch_Your_Creativity_with_Space_Crafts_%28SVS14681_-_bath_bomb_card%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S02": {
+      "cached_at": "2026-11-30T10:46:42.322029+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S02.jpg",
+      "query": "illustration of the Oort Cloud surrounding the Sun",
+      "score": 31,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Solar_System_to_Scale_to_a_Football_Field.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Solar_System_to_Scale_to_a_Football_Field.jpg/1280px-Solar_System_to_Scale_to_a_Football_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S03": {
+      "cached_at": "2026-11-30T10:47:07.888666+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S03.jpg",
+      "query": "illustration of the occipital lobes of a human brain",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_brain_as_an_organ_of_mind_(1896)_(14780823401).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_brain_as_an_organ_of_mind_%281896%29_%2814780823401%29.jpg/1280px-The_brain_as_an_organ_of_mind_%281896%29_%2814780823401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S07": {
+      "cached_at": "2026-11-30T10:49:04.970055+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S07.jpg",
+      "query": "U.S. Navy SEALs mission eastern Afghanistan January 2002",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Spartans_stay_sharp_in_Afghanistan_140213-A-DV447-385.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Spartans_stay_sharp_in_Afghanistan_140213-A-DV447-385.jpg/1280px-Spartans_stay_sharp_in_Afghanistan_140213-A-DV447-385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S09": {
+      "cached_at": "2026-11-30T10:49:12.186904+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S09.jpg",
+      "query": "black hole space illustration",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Illustration_of_an_Isolated_Black_Hole_(2022-001).tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Illustration_of_an_Isolated_Black_Hole_%282022-001%29.tiff/lossy-page1-1280px-Illustration_of_an_Isolated_Black_Hole_%282022-001%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -21109,6 +21280,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S11"
     },
+    "50a0c23a1cee96dc34205383": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S09"
+    },
     "50b1a9a2dcd45d74a2743488": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S20"
@@ -21225,6 +21400,10 @@
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S08"
     },
+    "56f19d60c629d4d770783f00": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S02"
+    },
     "56f5a3c17101f59f5314f137": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S01"
@@ -21284,6 +21463,10 @@
     "59f01444a88d81b5403fe64c": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S08"
+    },
+    "59ff3f6ead4f115e2fda26de": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S05"
     },
     "5a2b75132d17d0e23adfc0fe": {
       "date": "2026-10-15",
@@ -21384,6 +21567,10 @@
     "5d77158b671e57a295e844db": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S10"
+    },
+    "5d845b431c8016ae9a8cb683": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S07"
     },
     "5d9bd765428e1fcbce312cd0": {
       "date": "2026-10-27",
@@ -21928,6 +22115,10 @@
     "79589c7462440105b067762263fe3fdf7c05cbed": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S04"
+    },
+    "7963453e86b754498524e332": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S01"
     },
     "79cecc12004180a2d75cc909": {
       "date": "2026-11-08",
@@ -22496,6 +22687,10 @@
     "9c6d3637c037573e0feaee7c": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S14"
+    },
+    "9cabcc5369a18cce5a91852d": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S10"
     },
     "9d287aa24e05e857d7167940": {
       "date": "2026-10-10",
@@ -23281,6 +23476,10 @@
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S18"
     },
+    "ca26b592d61cd095d743b877": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S08"
+    },
     "ca7792f962d36852207a069b": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S06"
@@ -23320,6 +23519,10 @@
     "cd12f5d4672f6b5752238a6a": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S16"
+    },
+    "cd13d8eda157ee2c2acfe370": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S03"
     },
     "cd2bef8e4462fef33ab2634d": {
       "date": "2026-11-07",
@@ -23481,6 +23684,10 @@
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S06"
     },
+    "d68d2144d3d3b6711d059099": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S04"
+    },
     "d71b65e84ed63ba03b6ccd9e": {
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S13"
@@ -23584,6 +23791,10 @@
     "dc1f11c3bbbb7ede9ca0bc97": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S14"
+    },
+    "dc848fe396e871671f49ba0c": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S06"
     },
     "dc8e2da99746318279cf919a": {
       "date": "2026-10-28",
@@ -26238,6 +26449,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-22",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-11-30T10:49:15.422902+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
