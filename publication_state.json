@@ -14763,6 +14763,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-23": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-23-S01",
+            "FACT-2026-11-23-S02",
+            "FACT-2026-11-23-S03",
+            "FACT-2026-11-23-S04",
+            "FACT-2026-11-23-S05",
+            "FACT-2026-11-23-S06",
+            "FACT-2026-11-23-S07",
+            "FACT-2026-11-23-S08",
+            "FACT-2026-11-23-S09",
+            "FACT-2026-11-23-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-01T18:19:52.171330+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-01T18:16:36.034140+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-23-S01": {
+          "batch": 1,
+          "claim_key": "c034f5cc47f0c6589b203044",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:United_States_Geological_Survey",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1247,
+          "published_at": "2026-12-01T18:17:10.054368+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S02": {
+          "batch": 1,
+          "claim_key": "ddd4429e45a08736c6e580b7",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Distances_of_Farfarout_and_Other_Solar_System_Objects_(noirlab2108b).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1248,
+          "published_at": "2026-12-01T18:17:56.564595+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S03": {
+          "batch": 1,
+          "claim_key": "0568f0c07542e52ea5ce3e48",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_NL.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1249,
+          "published_at": "2026-12-01T18:18:02.792741+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S04": {
+          "batch": 1,
+          "claim_key": "9ba1311675abe9e612e5edbf",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Other_Race_Effect_Evidence.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1250,
+          "published_at": "2026-12-01T18:18:09.125728+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S05": {
+          "batch": 1,
+          "claim_key": "25e0f45711fe47b597059185",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus_(blue_whale)_2_(31032678226).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1251,
+          "published_at": "2026-12-01T18:18:15.585135+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S06": {
+          "batch": 1,
+          "claim_key": "3190c98473e00ca9e66fd076",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Nine-Mile-Bledsoe-tn1.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1252,
+          "published_at": "2026-12-01T18:19:26.737634+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S07": {
+          "batch": 1,
+          "claim_key": "27de51a1d9caf7fd38914901",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Marines_Stand_Vigilant_at_U.S._Embassy_in_Haiti_DVIDS251146.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1253,
+          "published_at": "2026-12-01T18:19:35.772755+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S08": {
+          "batch": 1,
+          "claim_key": "7210e4abf01540d7acc0ed6c",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Compact_fluorescent_light_bulbs",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1254,
+          "published_at": "2026-12-01T18:19:42.775233+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S09": {
+          "batch": 1,
+          "claim_key": "760e1cc25aa93e3e53e14758",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Blackhole.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1255,
+          "published_at": "2026-12-01T18:19:47.017447+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S10": {
+          "batch": 1,
+          "claim_key": "87b4e0d531791f046e18a90b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1256,
+          "published_at": "2026-12-01T18:19:52.148211+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -20135,6 +20270,96 @@
       "score": 18,
       "source_page": "https://commons.wikimedia.org/wiki/File:Illustration_of_an_Isolated_Black_Hole_(2022-001).tiff",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Illustration_of_an_Isolated_Black_Hole_%282022-001%29.tiff/lossy-page1-1280px-Illustration_of_an_Isolated_Black_Hole_%282022-001%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S01": {
+      "cached_at": "2026-12-01T18:17:08.028177+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S01.jpg",
+      "query": "USGS GeoMAC website 2000-2020",
+      "score": 4,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:United_States_Geological_Survey",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Usgs-headquarters.jpeg/960px-Usgs-headquarters.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S02": {
+      "cached_at": "2026-12-01T18:17:54.798662+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S02.jpg",
+      "query": "illustration of Earth orbiting the Sun showing one astronomical unit",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Distances_of_Farfarout_and_Other_Solar_System_Objects_(noirlab2108b).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Distances_of_Farfarout_and_Other_Solar_System_Objects_%28noirlab2108b%29.jpg/1280px-Distances_of_Farfarout_and_Other_Solar_System_Objects_%28noirlab2108b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S03": {
+      "cached_at": "2026-12-01T18:18:01.205742+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S03.jpg",
+      "query": "human brain occipital lobe",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_NL.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lobes_of_the_brain_NL.svg/1280px-Lobes_of_the_brain_NL.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S04": {
+      "cached_at": "2026-12-01T18:18:07.540597+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S04.jpg",
+      "query": "illustration of brain showing proactive interference in memory",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Other_Race_Effect_Evidence.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Other_Race_Effect_Evidence.png/1280px-Other_Race_Effect_Evidence.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S05": {
+      "cached_at": "2026-12-01T18:18:13.707156+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S05.jpg",
+      "query": "female blue whale 190 tonnes Southern Ocean",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus_(blue_whale)_2_(31032678226).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Balaenoptera_musculus_%28blue_whale%29_2_%2831032678226%29.jpg/1280px-Balaenoptera_musculus_%28blue_whale%29_2_%2831032678226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S06": {
+      "cached_at": "2026-12-01T18:19:24.925679+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S06.jpg",
+      "query": "plateau landscape",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nine-Mile-Bledsoe-tn1.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nine-Mile-Bledsoe-tn1.jpg/1280px-Nine-Mile-Bledsoe-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S07": {
+      "cached_at": "2026-12-01T18:19:33.923486+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S07.jpg",
+      "query": "U.S. Marines securing a convoy in Port-au-Prince, Haiti, March 5 2004",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Marines_Stand_Vigilant_at_U.S._Embassy_in_Haiti_DVIDS251146.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Marines_Stand_Vigilant_at_U.S._Embassy_in_Haiti_DVIDS251146.jpg/960px-Marines_Stand_Vigilant_at_U.S._Embassy_in_Haiti_DVIDS251146.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S08": {
+      "cached_at": "2026-12-01T18:19:41.202053+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S08.jpg",
+      "query": "Edward Hammer 1976 compact fluorescent light spiral prototype",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Compact_fluorescent_light_bulbs",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/02_Spiral_CFL_Bulb_2010-03-08_%28black_back%29.jpg/960px-02_Spiral_CFL_Bulb_2010-03-08_%28black_back%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S09": {
+      "cached_at": "2026-12-01T18:19:45.685027+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S09.jpg",
+      "query": "illustration of a black hole with surrounding space showing gravitational field lines",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blackhole.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Blackhole.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-23-S10": {
+      "cached_at": "2026-12-01T18:19:50.211648+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S10.jpg",
+      "query": "Maya jade earspool featuring four bird-like deities with directional symbols on their foreheads",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg/960px-Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -20217,6 +20442,10 @@
     "05109910aa03932d1b661ed9": {
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S07"
+    },
+    "0568f0c07542e52ea5ce3e48": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S03"
     },
     "05edae8cf685e5bbaef8f884": {
       "date": "2026-11-10",
@@ -20730,6 +20959,10 @@
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S17"
     },
+    "25e0f45711fe47b597059185": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S05"
+    },
     "265f7059a84281c126c5512b": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S13"
@@ -20769,6 +21002,10 @@
     "27d5908525d5431bc0e1e337": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S08"
+    },
+    "27de51a1d9caf7fd38914901": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S07"
     },
     "27dfdfd689261add8fe2c101": {
       "date": "2026-11-15",
@@ -20921,6 +21158,10 @@
     "30f8e939db6f7b69ee89362b": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S15"
+    },
+    "3190c98473e00ca9e66fd076": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S06"
     },
     "31d7955267824849a1efb2a4": {
       "date": "2026-10-27",
@@ -22118,6 +22359,10 @@
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S07"
     },
+    "7210e4abf01540d7acc0ed6c": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S08"
+    },
     "723a356bbb1d03ca873850cf": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S10"
@@ -22229,6 +22474,10 @@
     "75bdd4f3394040d46adcfcba": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S19"
+    },
+    "760e1cc25aa93e3e53e14758": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S09"
     },
     "76975def62b83fdf91ae61cc": {
       "date": "2026-11-12",
@@ -22485,6 +22734,10 @@
     "87b07f846df8ddd84cea5c39": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S11"
+    },
+    "87b4e0d531791f046e18a90b": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S10"
     },
     "8847078b76f41c2bdaa07143": {
       "date": "2026-10-19",
@@ -22833,6 +23086,10 @@
     "9b091c70bd9be5790e4a6231": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S04"
+    },
+    "9ba1311675abe9e612e5edbf": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S04"
     },
     "9ba4b6b1de2d5ca6116c0633": {
       "date": "2026-10-02",
@@ -23486,6 +23743,10 @@
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S06"
     },
+    "c034f5cc47f0c6589b203044": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S01"
+    },
     "c04723a19ecff6f78a50198f": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S05"
@@ -23993,6 +24254,10 @@
     "dd7edc121b444a7f2e69208a": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S17"
+    },
+    "ddd4429e45a08736c6e580b7": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S02"
     },
     "dde24a96a2d9a3446d3b811cecc71a2890e09f71": {
       "date": "2026-09-26",
@@ -26659,6 +26924,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-23",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-01T18:19:52.171351+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
