@@ -14385,6 +14385,25 @@
           "published_count": 10,
           "started_at": "2026-11-29T09:37:41.088376+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-21-S11",
+            "FACT-2026-11-21-S12",
+            "FACT-2026-11-21-S13",
+            "FACT-2026-11-21-S14",
+            "FACT-2026-11-21-S15",
+            "FACT-2026-11-21-S16",
+            "FACT-2026-11-21-S17",
+            "FACT-2026-11-21-S18",
+            "FACT-2026-11-21-S19",
+            "FACT-2026-11-21-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-01T00:00:40.591017+00:00",
+          "published_count": 10,
+          "started_at": "2026-11-30T23:57:56.351960+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -14495,6 +14514,116 @@
           "image_source": "Generated card",
           "message_id": 1216,
           "published_at": "2026-11-29T09:40:30.425559+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S11": {
+          "batch": 2,
+          "claim_key": "9325cbd2735647c8298ff3f1",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Otter_Creek_Bridge_-5._Detail_of_the_interior_abutment_wall._Wingwall,_and_facade_thickness._-_Blue_Ridge_Parkway,_Between_Shenandoah_National_Park_and_Great_Smoky_Mountains,_HAER_NC,11-ASHV.V,2-27.tif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1237,
+          "published_at": "2026-11-30T23:58:01.651057+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S12": {
+          "batch": 2,
+          "claim_key": "5a8110386ea2b25108245b60",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1238,
+          "published_at": "2026-11-30T23:58:06.310977+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S13": {
+          "batch": 2,
+          "claim_key": "60b7987876028f4e69ea780c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1239,
+          "published_at": "2026-11-30T23:58:32.488537+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S14": {
+          "batch": 2,
+          "claim_key": "9c8b98531ca1d5d1e6bf662e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1240,
+          "published_at": "2026-11-30T23:59:16.689398+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S15": {
+          "batch": 2,
+          "claim_key": "f1a6083c7182ce412948d19c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1241,
+          "published_at": "2026-11-30T23:59:22.563196+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S16": {
+          "batch": 2,
+          "claim_key": "6ad6e6db5a618ddbbfc2ff42",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1242,
+          "published_at": "2026-11-30T23:59:25.732418+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S17": {
+          "batch": 2,
+          "claim_key": "831b0ffa6fbe8634d0accd75",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1243,
+          "published_at": "2026-11-30T23:59:27.821167+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S18": {
+          "batch": 2,
+          "claim_key": "15047d5a01f06d575885216a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1244,
+          "published_at": "2026-12-01T00:00:32.601186+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S19": {
+          "batch": 2,
+          "claim_key": "496df2fc8d7234773f46691f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1245,
+          "published_at": "2026-12-01T00:00:37.544921+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-21-S20": {
+          "batch": 2,
+          "claim_key": "a2387fcc6d761809e16de088",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1246,
+          "published_at": "2026-12-01T00:00:40.570586+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -19962,6 +20091,15 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Launch_Your_Creativity_with_Space_Crafts_(SVS14681_-_bath_bomb_card).png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Launch_Your_Creativity_with_Space_Crafts_%28SVS14681_-_bath_bomb_card%29.png/1280px-Launch_Your_Creativity_with_Space_Crafts_%28SVS14681_-_bath_bomb_card%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-21-S11": {
+      "cached_at": "2026-11-30T23:57:59.988585+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-21-S11.jpg",
+      "query": "Great Wall of China showing its thickness up to 9.8 meters",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Otter_Creek_Bridge_-5._Detail_of_the_interior_abutment_wall._Wingwall,_and_facade_thickness._-_Blue_Ridge_Parkway,_Between_Shenandoah_National_Park_and_Great_Smoky_Mountains,_HAER_NC,11-ASHV.V,2-27.tif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Otter_Creek_Bridge_-5._Detail_of_the_interior_abutment_wall._Wingwall%2C_and_facade_thickness._-_Blue_Ridge_Parkway%2C_Between_Shenandoah_National_Park_and_Great_Smoky_Mountains%2C_HAER_NC%2C11-ASHV.V%2C2-27.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-11-22-S02": {
       "cached_at": "2026-11-30T10:46:42.322029+00:00",
       "credit": "Wikimedia Commons",
@@ -20355,6 +20493,10 @@
     "14fa761f545eccbde719f558": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S13"
+    },
+    "15047d5a01f06d575885216a": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S18"
     },
     "1523c7707c9b975875a8f986": {
       "date": "2026-10-07",
@@ -21152,6 +21294,10 @@
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S12"
     },
+    "496df2fc8d7234773f46691f": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S19"
+    },
     "49b9010f1f66c6d0d534b163": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S10"
@@ -21480,6 +21626,10 @@
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S04"
     },
+    "5a8110386ea2b25108245b60": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S12"
+    },
     "5a938265dd9d66952a6f7a61": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S13"
@@ -21648,6 +21798,10 @@
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S08"
     },
+    "60b7987876028f4e69ea780c": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S13"
+    },
     "61788c73212ced85dffa5165": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S08"
@@ -21807,6 +21961,10 @@
     "6aa5d37b19aebd1936f2b38d": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S09"
+    },
+    "6ad6e6db5a618ddbbfc2ff42": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S16"
     },
     "6afed29aff440a7e6c49edb5": {
       "date": "2026-10-30",
@@ -22260,6 +22418,10 @@
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S05"
     },
+    "831b0ffa6fbe8634d0accd75": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S17"
+    },
     "831d5716c4a219cba6e267e5": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S16"
@@ -22500,6 +22662,10 @@
       "date": "2026-11-02",
       "fact_id": "FACT-2026-11-02-S05"
     },
+    "9325cbd2735647c8298ff3f1": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S11"
+    },
     "9331b3ae373496b53711781b": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S02"
@@ -22688,6 +22854,10 @@
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S14"
     },
+    "9c8b98531ca1d5d1e6bf662e": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S14"
+    },
     "9cabcc5369a18cce5a91852d": {
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S10"
@@ -22783,6 +22953,10 @@
     "a1fd9d431e919e6cd42dcfe2": {
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S12"
+    },
+    "a2387fcc6d761809e16de088": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S20"
     },
     "a241270ca36fb5bd7f6ce574": {
       "date": "2026-10-19",
@@ -24143,6 +24317,10 @@
     "f1721b5f45bea14078bfd1af": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S15"
+    },
+    "f1a6083c7182ce412948d19c": {
+      "date": "2026-11-21",
+      "fact_id": "FACT-2026-11-21-S15"
     },
     "f1cfb056fe4930e995d26736": {
       "date": "2026-11-16",
@@ -26465,6 +26643,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-21",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-01T00:00:40.591053+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
