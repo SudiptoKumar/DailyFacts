@@ -14649,6 +14649,25 @@
           "published_count": 10,
           "started_at": "2026-11-30T10:46:28.231235+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-22-S11",
+            "FACT-2026-11-22-S12",
+            "FACT-2026-11-22-S13",
+            "FACT-2026-11-22-S14",
+            "FACT-2026-11-22-S15",
+            "FACT-2026-11-22-S16",
+            "FACT-2026-11-22-S17",
+            "FACT-2026-11-22-S18",
+            "FACT-2026-11-22-S19",
+            "FACT-2026-11-22-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-02T08:37:55.786452+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-02T08:36:37.111919+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -14760,6 +14779,105 @@
           "message_id": 1236,
           "published_at": "2026-11-30T10:49:15.402808+00:00",
           "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S11": {
+          "batch": 2,
+          "claim_key": "ec2fdd956a49f5df9b8302ea",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Shanhaiguan_great_wall.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1257,
+          "published_at": "2026-12-02T08:36:44.563626+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S12": {
+          "batch": 2,
+          "claim_key": "94a4b0bc744cccc3d9298f83",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Foundation_species_enhance_food_web_complexity.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1258,
+          "published_at": "2026-12-02T08:36:51.433531+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S13": {
+          "batch": 2,
+          "claim_key": "10970e373d99b7f107b34510",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:1796_Spanish_Colonial_8_Reales_(25575356177).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1259,
+          "published_at": "2026-12-02T08:37:00.172539+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S14": {
+          "batch": 2,
+          "claim_key": "1912a24250b56d376b465f80",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Marshall%27s_patent_freezer.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1260,
+          "published_at": "2026-12-02T08:37:06.981128+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S15": {
+          "batch": 2,
+          "claim_key": "836eeb91ab69311a77cea363",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jupiter_from_August_19,_2020.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1261,
+          "published_at": "2026-12-02T08:37:13.881521+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S17": {
+          "batch": 2,
+          "claim_key": "4f84f0dcd53be2492ba35810",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:ISS-40_Thunderheads_near_Borneo.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1262,
+          "published_at": "2026-12-02T08:37:18.232939+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S18": {
+          "batch": 2,
+          "claim_key": "d49af24c2242a55cbb5ffaf8",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Chochol%C3%A1_Municipality",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1263,
+          "published_at": "2026-12-02T08:37:46.987792+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S19": {
+          "batch": 2,
+          "claim_key": "01170c2406a4522d22efcd26",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Income_statement",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1264,
+          "published_at": "2026-12-02T08:37:51.241628+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-22-S20": {
+          "batch": 2,
+          "claim_key": "f302b597826c5907d1a85485",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:New-York_Historical_Society_Bolton_Dickens_%26_Co_business_ledger_page_1857.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1265,
+          "published_at": "2026-12-02T08:37:55.761652+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -20271,6 +20389,87 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Illustration_of_an_Isolated_Black_Hole_(2022-001).tiff",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Illustration_of_an_Isolated_Black_Hole_%282022-001%29.tiff/lossy-page1-1280px-Illustration_of_an_Isolated_Black_Hole_%282022-001%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-22-S11": {
+      "cached_at": "2026-12-02T08:36:42.261577+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S11.jpg",
+      "query": "Great Wall of China stretching from Shanhaiguan to Yumenguan and Yangguan",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Shanhaiguan_great_wall.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Shanhaiguan_great_wall.jpg/1280px-Shanhaiguan_great_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S12": {
+      "cached_at": "2026-12-02T08:36:49.558157+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S12.jpg",
+      "query": "ecosystem food web diagram",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Foundation_species_enhance_food_web_complexity.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Foundation_species_enhance_food_web_complexity.png/1280px-Foundation_species_enhance_food_web_complexity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S13": {
+      "cached_at": "2026-12-02T08:36:57.878426+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S13.jpg",
+      "query": "Coinage Act of 1792 Spanish milled dollar",
+      "score": 6,
+      "source_page": "https://commons.wikimedia.org/wiki/File:1796_Spanish_Colonial_8_Reales_(25575356177).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/1796_Spanish_Colonial_8_Reales_%2825575356177%29.jpg/1280px-1796_Spanish_Colonial_8_Reales_%2825575356177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S14": {
+      "cached_at": "2026-12-02T08:37:04.715579+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S14.jpg",
+      "query": "vintage vacuum ice cream freezer device",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Marshall%27s_patent_freezer.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Marshall%27s_patent_freezer.png/960px-Marshall%27s_patent_freezer.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S15": {
+      "cached_at": "2026-12-02T08:37:12.581148+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S15.jpg",
+      "query": "Dynamic Planet map Mercator projection scale 1:30,000,000",
+      "score": 31,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jupiter_from_August_19,_2020.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jupiter_from_August_19%2C_2020.jpg/1280px-Jupiter_from_August_19%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S17": {
+      "cached_at": "2026-12-02T08:37:16.440141+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S17.jpg",
+      "query": "comparison of a tornadic waterspout descending from a thunderstorm and a fair weather waterspout forming upward from the water surface",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:ISS-40_Thunderheads_near_Borneo.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/ISS-40_Thunderheads_near_Borneo.jpg/1280px-ISS-40_Thunderheads_near_Borneo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S18": {
+      "cached_at": "2026-12-02T08:37:45.248268+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S18.jpg",
+      "query": "Chocholá bowl carved underworld scene woodpecker red glyph owl white glyph",
+      "score": 1,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Chochol%C3%A1_Municipality",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chochol%C3%A1%2C_Yucat%C3%A1n._-_panoramio.jpg/1280px-Chochol%C3%A1%2C_Yucat%C3%A1n._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-22-S19": {
+      "cached_at": "2026-12-02T08:37:49.412267+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S19.jpg",
+      "query": "illustration of a financial statement highlighting net income after deducting expenses and taxes",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Income_statement",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%9E%D1%82%D1%87%D1%91%D1%82_%D0%BE_%D1%84%D0%B8%D0%BD_%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D0%B0%D1%85.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-22-S20": {
+      "cached_at": "2026-12-02T08:37:53.999778+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-22-S20.jpg",
+      "query": "Thomas Jefferson Papers ledger showing active traders",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:New-York_Historical_Society_Bolton_Dickens_%26_Co_business_ledger_page_1857.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/New-York_Historical_Society_Bolton_Dickens_%26_Co_business_ledger_page_1857.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
     "FACT-2026-11-23-S01": {
       "cached_at": "2026-12-01T18:17:08.028177+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -20386,6 +20585,10 @@
     "00a7927e328a9f053b2e54f9": {
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S09"
+    },
+    "01170c2406a4522d22efcd26": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S19"
     },
     "011f186a942ff044ddb21e9b": {
       "date": "2026-11-21",
@@ -20643,6 +20846,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S06"
     },
+    "10970e373d99b7f107b34510": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S13"
+    },
     "114643e083b0c0d07e233143": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S04"
@@ -20778,6 +20985,10 @@
     "18dca1277ab82096ea568abf": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S04"
+    },
+    "1912a24250b56d376b465f80": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S14"
     },
     "191836a271873fd2d4d68772": {
       "date": "2026-11-17",
@@ -21638,6 +21849,10 @@
     "4f5321292798a15756ecb270": {
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S14"
+    },
+    "4f84f0dcd53be2492ba35810": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S17"
     },
     "4f8a27f977c4359c02009100": {
       "date": "2026-10-16",
@@ -22679,6 +22894,10 @@
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S04"
     },
+    "836eeb91ab69311a77cea363": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S15"
+    },
     "83ba6f46726322ea4bb8cfed": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S13"
@@ -22974,6 +23193,10 @@
     "94686d29819cbeedd2091282": {
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S01"
+    },
+    "94a4b0bc744cccc3d9298f83": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S12"
     },
     "94a7a9209b87507bf42e45ce": {
       "date": "2026-10-11",
@@ -24095,6 +24318,10 @@
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S16"
     },
+    "d49af24c2242a55cbb5ffaf8": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S18"
+    },
     "d4ae13c59c130a980aefaa44": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S15"
@@ -24523,6 +24750,10 @@
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S17"
     },
+    "ec2fdd956a49f5df9b8302ea": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S11"
+    },
     "ec4b56edbf5511684de1c1b8": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S01"
@@ -24590,6 +24821,10 @@
     "f1cfb056fe4930e995d26736": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S12"
+    },
+    "f302b597826c5907d1a85485": {
+      "date": "2026-11-22",
+      "fact_id": "FACT-2026-11-22-S20"
     },
     "f371873a73d19c4a414a8afc": {
       "date": "2026-11-05",
@@ -26940,6 +27175,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-22",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-02T08:37:55.786517+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
