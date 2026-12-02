@@ -15016,6 +15016,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-24": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-24-S01",
+            "FACT-2026-11-24-S02",
+            "FACT-2026-11-24-S03",
+            "FACT-2026-11-24-S04",
+            "FACT-2026-11-24-S05",
+            "FACT-2026-11-24-S06",
+            "FACT-2026-11-24-S07",
+            "FACT-2026-11-24-S08",
+            "FACT-2026-11-24-S09",
+            "FACT-2026-11-24-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-02T23:35:41.251185+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-02T23:32:15.256616+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-24-S01": {
+          "batch": 1,
+          "claim_key": "248ad12ba9cff44eab1fce09",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Alpine_Fault_SRTM.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1266,
+          "published_at": "2026-12-02T23:32:36.594374+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S02": {
+          "batch": 1,
+          "claim_key": "b2fec216e48741fa3ea32ed7",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PIA17046_-_Voyager_1_Goes_Interstellar.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1267,
+          "published_at": "2026-12-02T23:32:42.697935+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S03": {
+          "batch": 1,
+          "claim_key": "73c26ebb344c579be7ed4dd0",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Auditory_Pathway.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1268,
+          "published_at": "2026-12-02T23:33:14.421553+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S04": {
+          "batch": 1,
+          "claim_key": "5a45a567f3e17e65f1be35c9",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Long_Short-Term_Memory.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1269,
+          "published_at": "2026-12-02T23:33:21.309733+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S05": {
+          "batch": 1,
+          "claim_key": "2bba63ad8f836b959fae7d5e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus_size_comparison_for_Wikipedia.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1270,
+          "published_at": "2026-12-02T23:34:08.226027+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S06": {
+          "batch": 1,
+          "claim_key": "afb06ed4410be641676af43c",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Physical_features_of_the_Des_Plaines_Valley_(1909)_(14595651019).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1271,
+          "published_at": "2026-12-02T23:34:15.481929+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S07": {
+          "batch": 1,
+          "claim_key": "92ae167e545a179d3f4d385e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1272,
+          "published_at": "2026-12-02T23:34:26.428972+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S08": {
+          "batch": 1,
+          "claim_key": "4a4493fb16acb1b3ccab38ec",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:CompactFluorescentLightBulb.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1273,
+          "published_at": "2026-12-02T23:34:31.672117+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S09": {
+          "batch": 1,
+          "claim_key": "481c364306a30c4f72ec57c3",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_closest_black_hole_to_Earth_and_its_Sun-like_companion_star.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1274,
+          "published_at": "2026-12-02T23:34:35.943466+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S10": {
+          "batch": 1,
+          "claim_key": "1dff4cf355da09e95a6c0118",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1275,
+          "published_at": "2026-12-02T23:35:41.232891+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -20559,6 +20694,87 @@
       "score": 14,
       "source_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg/960px-Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S01": {
+      "cached_at": "2026-12-02T23:32:34.805995+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S01.jpg",
+      "query": "three-dimensional fault surface Earth",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alpine_Fault_SRTM.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Alpine_Fault_SRTM.jpg/1280px-Alpine_Fault_SRTM.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S02": {
+      "cached_at": "2026-12-02T23:32:40.555070+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S02.jpg",
+      "query": "Oort Cloud",
+      "score": 27,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PIA17046_-_Voyager_1_Goes_Interstellar.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/PIA17046_-_Voyager_1_Goes_Interstellar.svg/1280px-PIA17046_-_Voyager_1_Goes_Interstellar.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S03": {
+      "cached_at": "2026-12-02T23:33:12.655534+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S03.jpg",
+      "query": "illustration of the brain's temporal lobes highlighting music and auditory processing",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Auditory_Pathway.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Auditory_Pathway.png/1280px-Auditory_Pathway.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S04": {
+      "cached_at": "2026-12-02T23:33:19.762433+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S04.jpg",
+      "query": "illustration of brain showing long-term memory storage",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Long_Short-Term_Memory.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Long_Short-Term_Memory.png/1280px-Long_Short-Term_Memory.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S05": {
+      "cached_at": "2026-12-02T23:34:06.732056+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S05.jpg",
+      "query": "190-tonne blue whale measuring 27.6 meters length",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus_size_comparison_for_Wikipedia.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Balaenoptera_musculus_size_comparison_for_Wikipedia.png/1280px-Balaenoptera_musculus_size_comparison_for_Wikipedia.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S06": {
+      "cached_at": "2026-12-02T23:34:13.395511+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S06.jpg",
+      "query": "valley landscape",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Physical_features_of_the_Des_Plaines_Valley_(1909)_(14595651019).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Physical_features_of_the_Des_Plaines_Valley_%281909%29_%2814595651019%29.jpg/1280px-Physical_features_of_the_Des_Plaines_Valley_%281909%29_%2814595651019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S08": {
+      "cached_at": "2026-12-02T23:34:29.752137+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S08.jpg",
+      "query": "mid-1980s compact fluorescent lamp with price tag showing $25 to $35",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:CompactFluorescentLightBulb.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/CompactFluorescentLightBulb.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-24-S09": {
+      "cached_at": "2026-12-02T23:34:34.154023+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S09.jpg",
+      "query": "Gaia BH1 black hole illustration",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_closest_black_hole_to_Earth_and_its_Sun-like_companion_star.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Artist%27s_impression_of_the_closest_black_hole_to_Earth_and_its_Sun-like_companion_star.jpg/1280px-Artist%27s_impression_of_the_closest_black_hole_to_Earth_and_its_Sun-like_companion_star.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S10": {
+      "cached_at": "2026-12-02T23:35:39.083760+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S10.jpg",
+      "query": "Maya underworld scene great serpent with open mouth holding a deceased lord in its jaws",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg/1280px-Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -21066,6 +21282,10 @@
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S03"
     },
+    "1dff4cf355da09e95a6c0118": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S10"
+    },
     "1e2c55d4f0cd2ff2e40fbadc": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S06"
@@ -21165,6 +21385,10 @@
     "24383544d477defdcad2a6ce": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S20"
+    },
+    "248ad12ba9cff44eab1fce09": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S01"
     },
     "256f5c0df8e3e55c2be45497": {
       "date": "2026-10-11",
@@ -21277,6 +21501,10 @@
     "2bb89f777e25e2ea76e4e23b": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S10"
+    },
+    "2bba63ad8f836b959fae7d5e": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S05"
     },
     "2be13b3f09419eba877dbda9": {
       "date": "2026-11-18",
@@ -21734,6 +21962,10 @@
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S19"
     },
+    "481c364306a30c4f72ec57c3": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S09"
+    },
     "483f55b9b8de6fd7f7187b20": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S11"
@@ -21761,6 +21993,10 @@
     "4a34aa0ebdfc12eea029b4c1": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S14"
+    },
+    "4a4493fb16acb1b3ccab38ec": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S08"
     },
     "4ad59fdfc7f1ba408afe42ee": {
       "date": "2026-10-23",
@@ -22077,6 +22313,10 @@
     "5a43d679752512c3f0491282": {
       "date": "2026-11-13",
       "fact_id": "FACT-2026-11-13-S16"
+    },
+    "5a45a567f3e17e65f1be35c9": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S04"
     },
     "5a7f572997bf1252374dd909": {
       "date": "2026-11-16",
@@ -22614,6 +22854,10 @@
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S06"
     },
+    "73c26ebb344c579be7ed4dd0": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S03"
+    },
     "73c8119b281e4754833b77a2": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S14"
@@ -23133,6 +23377,10 @@
     "925e044bcb9aee8f0daf5a1f": {
       "date": "2026-11-02",
       "fact_id": "FACT-2026-11-02-S05"
+    },
+    "92ae167e545a179d3f4d385e": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S07"
     },
     "9325cbd2735647c8298ff3f1": {
       "date": "2026-11-21",
@@ -23658,6 +23906,10 @@
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S10"
     },
+    "afb06ed4410be641676af43c": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S06"
+    },
     "afeffbd69fc9f7737a9fcc54": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S19"
@@ -23705,6 +23957,10 @@
     "b2b0140cefb23f9806b45180": {
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S12"
+    },
+    "b2fec216e48741fa3ea32ed7": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S02"
     },
     "b34b8c731cc9bda72262cf7a": {
       "date": "2026-11-05",
@@ -27191,6 +27447,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-24",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-02T23:35:41.251200+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
