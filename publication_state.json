@@ -14902,6 +14902,25 @@
           "published_count": 10,
           "started_at": "2026-12-01T18:16:36.034140+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-23-S11",
+            "FACT-2026-11-23-S12",
+            "FACT-2026-11-23-S13",
+            "FACT-2026-11-23-S14",
+            "FACT-2026-11-23-S15",
+            "FACT-2026-11-23-S16",
+            "FACT-2026-11-23-S17",
+            "FACT-2026-11-23-S18",
+            "FACT-2026-11-23-S19",
+            "FACT-2026-11-23-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-03T13:13:48.727477+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-03T13:11:54.350888+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -15012,6 +15031,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1256,
           "published_at": "2026-12-01T18:19:52.148211+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S11": {
+          "batch": 2,
+          "claim_key": "a5bb77499a6009612d1e4204",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:The_Precincts_Walls,_the_last_limit_of_the_city_built_shortly_after_the_great_destruction_by_the_Goths_in_the_middle_of_the_3rd_century_AD,_Histria,_Moesia_Inferior,_Romania_(41607573225).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1276,
+          "published_at": "2026-12-03T13:11:59.583497+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S12": {
+          "batch": 2,
+          "claim_key": "44e6fe52dbde7cc821aae8cd",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Birds_and_nature_(1904)_(14771615553).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1277,
+          "published_at": "2026-12-03T13:12:05.203966+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S13": {
+          "batch": 2,
+          "claim_key": "b0bca45075dcff375814cedb",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:483_CE_Khoh_copper_plate_inscription,_Shaivism,_king_Hastin,_Sanskrit.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1278,
+          "published_at": "2026-12-03T13:12:09.885582+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S14": {
+          "batch": 2,
+          "claim_key": "832584e5c7c53561fcab7b0e",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Henry_A._Ellis_Hemmer_for_Sewing_-_Machine_-_DPLA_-_5439ab1e2d7a72e67857fe9d647f1a9e_(page_1).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1279,
+          "published_at": "2026-12-03T13:12:17.323678+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S15": {
+          "batch": 2,
+          "claim_key": "df5f856e7bd4d37fba6e07a8",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Pluto_map.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1280,
+          "published_at": "2026-12-03T13:12:22.739851+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S16": {
+          "batch": 2,
+          "claim_key": "ad779a9b3465cef65365993c",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Palenque_glyphs-edit1.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1281,
+          "published_at": "2026-12-03T13:12:27.160944+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S17": {
+          "batch": 2,
+          "claim_key": "54f5b42d4f112394b48b31e1",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:BenFranklin_Waterspout_1806.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1282,
+          "published_at": "2026-12-03T13:12:50.917810+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S18": {
+          "batch": 2,
+          "claim_key": "78028a5be14a31249d17f031",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Terracotta_mastos_(drinking_cup_in_the_form_of_a_breast)_MET_DP-1500-002.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1283,
+          "published_at": "2026-12-03T13:12:54.303564+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S19": {
+          "batch": 2,
+          "claim_key": "0fa2640e6496674233299005",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Stock_exchange",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1284,
+          "published_at": "2026-12-03T13:13:42.388997+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-23-S20": {
+          "batch": 2,
+          "claim_key": "46404e93967e94036c6d40c2",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:William_Jarvis_Thomas_Jefferson.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1285,
+          "published_at": "2026-12-03T13:13:48.692960+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -20695,6 +20824,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg/960px-Mayan_-_Stucco_Portrait_Head_-_Walters_20092026_-_Three_Quarter_Right.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-11-23-S11": {
+      "cached_at": "2026-12-03T13:11:58.051029+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S11.jpg",
+      "query": "sections of the Great Wall that have been destroyed",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Precincts_Walls,_the_last_limit_of_the_city_built_shortly_after_the_great_destruction_by_the_Goths_in_the_middle_of_the_3rd_century_AD,_Histria,_Moesia_Inferior,_Romania_(41607573225).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Precincts_Walls%2C_the_last_limit_of_the_city_built_shortly_after_the_great_destruction_by_the_Goths_in_the_middle_of_the_3rd_century_AD%2C_Histria%2C_Moesia_Inferior%2C_Romania_%2841607573225%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S12": {
+      "cached_at": "2026-12-03T13:12:03.446147+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S12.jpg",
+      "query": "plants providing cover and nesting habitat for animals",
+      "score": 30,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Birds_and_nature_(1904)_(14771615553).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Birds_and_nature_%281904%29_%2814771615553%29.jpg/1280px-Birds_and_nature_%281904%29_%2814771615553%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S13": {
+      "cached_at": "2026-12-03T13:12:08.439431+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S13.jpg",
+      "query": "1792 United States copper half cent and cent coin",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:483_CE_Khoh_copper_plate_inscription,_Shaivism,_king_Hastin,_Sanskrit.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/483_CE_Khoh_copper_plate_inscription%2C_Shaivism%2C_king_Hastin%2C_Sanskrit.jpg/1280px-483_CE_Khoh_copper_plate_inscription%2C_Shaivism%2C_king_Hastin%2C_Sanskrit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S14": {
+      "cached_at": "2026-12-03T13:12:15.729265+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S14.jpg",
+      "query": "bobbinless sewing machine invented by Henry",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Henry_A._Ellis_Hemmer_for_Sewing_-_Machine_-_DPLA_-_5439ab1e2d7a72e67857fe9d647f1a9e_(page_1).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Henry_A._Ellis_Hemmer_for_Sewing_-_Machine_-_DPLA_-_5439ab1e2d7a72e67857fe9d647f1a9e_%28page_1%29.jpg/1280px-Henry_A._Ellis_Hemmer_for_Sewing_-_Machine_-_DPLA_-_5439ab1e2d7a72e67857fe9d647f1a9e_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S15": {
+      "cached_at": "2026-12-03T13:12:20.977531+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S15.jpg",
+      "query": "This Dynamic Planet 58 x 41 map printed 1994",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pluto_map.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pluto_map.jpg/1280px-Pluto_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S16": {
+      "cached_at": "2026-12-03T13:12:25.723446+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S16.jpg",
+      "query": "Maya glyphic script on stone and ceramic artifacts",
+      "score": 9,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Palenque_glyphs-edit1.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Palenque_glyphs-edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-23-S17": {
+      "cached_at": "2026-12-03T13:12:49.075356+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S17.jpg",
+      "query": "fair weather waterspout over calm sea",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:BenFranklin_Waterspout_1806.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BenFranklin_Waterspout_1806.jpg/960px-BenFranklin_Waterspout_1806.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S18": {
+      "cached_at": "2026-12-03T13:12:52.995648+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S18.jpg",
+      "query": "Vase with Stylized Flowers drinking cup glyph",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terracotta_mastos_(drinking_cup_in_the_form_of_a_breast)_MET_DP-1500-002.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Terracotta_mastos_%28drinking_cup_in_the_form_of_a_breast%29_MET_DP-1500-002.jpg/1280px-Terracotta_mastos_%28drinking_cup_in_the_form_of_a_breast%29_MET_DP-1500-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S19": {
+      "cached_at": "2026-12-03T13:13:40.967054+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S19.jpg",
+      "query": "collage of stocks, bonds, commodities, real estate, and other investment assets representing a portfolio",
+      "score": 6,
+      "source_page": "https://commons.wikimedia.org/wiki/Stock_exchange",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg/1280px-NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-23-S20": {
+      "cached_at": "2026-12-03T13:13:47.311096+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-23-S20.jpg",
+      "query": "18th century trading ledger from Thomas Jefferson papers",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:William_Jarvis_Thomas_Jefferson.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/William_Jarvis_Thomas_Jefferson.jpg/1280px-William_Jarvis_Thomas_Jefferson.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
     "FACT-2026-11-24-S01": {
       "cached_at": "2026-12-02T23:32:34.805995+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -21033,6 +21252,10 @@
     "0f9a07815d2f5f527261981f": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S18"
+    },
+    "0fa2640e6496674233299005": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S19"
     },
     "0fa4b89f69418de8c5c5d911": {
       "date": "2026-10-20",
@@ -21906,6 +22129,10 @@
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S02"
     },
+    "44e6fe52dbde7cc821aae8cd": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S12"
+    },
     "44eb9fb3f29faaa8a220651d672d8dde5c2547c7": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S02"
@@ -21929,6 +22156,10 @@
     "459c5c1c9a08fe8a254a40f2": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S05"
+    },
+    "46404e93967e94036c6d40c2": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S20"
     },
     "464676f7c5745ad7af690fd9": {
       "date": "2026-10-29",
@@ -22209,6 +22440,10 @@
     "54d758cb1d8cad2e82913ff5": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S09"
+    },
+    "54f5b42d4f112394b48b31e1": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S17"
     },
     "551e3486f1ddbf5bd510bec2": {
       "date": "2026-11-05",
@@ -22966,6 +23201,10 @@
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S18"
     },
+    "78028a5be14a31249d17f031": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S18"
+    },
     "7826a95a2ebc2d2cce931eb4": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S12"
@@ -23133,6 +23372,10 @@
     "831d5716c4a219cba6e267e5": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S16"
+    },
+    "832584e5c7c53561fcab7b0e": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S14"
     },
     "832e1662097fa31b38a42e22": {
       "date": "2026-11-06",
@@ -23750,6 +23993,10 @@
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S06"
     },
+    "a5bb77499a6009612d1e4204": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S11"
+    },
     "a5f4cddb44d5f4892993a135": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S20"
@@ -23862,6 +24109,10 @@
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S20"
     },
+    "ad779a9b3465cef65365993c": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S16"
+    },
     "adaaf19ff85c407284ac1ad4": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S10"
@@ -23925,6 +24176,10 @@
     "b088f788cf6286c5c7a3a38c": {
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S11"
+    },
+    "b0bca45075dcff375814cedb": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S13"
     },
     "b18f12d26a390c388c46ae33": {
       "date": "2026-10-02",
@@ -24761,6 +25016,10 @@
     "df31b4a5d69478227a1d188e": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S17"
+    },
+    "df5f856e7bd4d37fba6e07a8": {
+      "date": "2026-11-23",
+      "fact_id": "FACT-2026-11-23-S15"
     },
     "dfa039b896985ef52e2ecf11": {
       "date": "2026-10-31",
@@ -27463,6 +27722,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-23",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-03T13:13:48.727497+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
