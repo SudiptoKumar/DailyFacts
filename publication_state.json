@@ -15166,6 +15166,25 @@
           "published_count": 10,
           "started_at": "2026-12-02T23:32:15.256616+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-24-S11",
+            "FACT-2026-11-24-S12",
+            "FACT-2026-11-24-S13",
+            "FACT-2026-11-24-S14",
+            "FACT-2026-11-24-S15",
+            "FACT-2026-11-24-S16",
+            "FACT-2026-11-24-S17",
+            "FACT-2026-11-24-S18",
+            "FACT-2026-11-24-S19",
+            "FACT-2026-11-24-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-04T19:41:28.607246+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-04T19:39:35.187371+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -15276,6 +15295,105 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1275,
           "published_at": "2026-12-02T23:35:41.232891+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S11": {
+          "batch": 2,
+          "claim_key": "218f283c719b983c272f2c9b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:JeanneCalmentaged40.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1296,
+          "published_at": "2026-12-04T19:39:41.510135+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S12": {
+          "batch": 2,
+          "claim_key": "8d3e8a5077f63d29bb85bbae",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Pollination_Diagram.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1297,
+          "published_at": "2026-12-04T19:39:47.610642+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S13": {
+          "batch": 2,
+          "claim_key": "7b920ab988377be700715ce8",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:NNC-US-1792-25C-Pattern_Quarter_Dollar_(J-12).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1298,
+          "published_at": "2026-12-04T19:39:52.409668+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S14": {
+          "batch": 2,
+          "claim_key": "3ad42d0820a50729827aadcb",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:%22Lady_Edison%22_with_latest_invention-_an_air_baby_doll_that_can_be_bathed._Miss_Beulah_Louise_Henry,_of_North_Carolina_and_a_direct_descendent_of_Patrick_Henry,_is_often_called_the_%22Lady_LCCN2016888541.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1299,
+          "published_at": "2026-12-04T19:39:56.019288+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S15": {
+          "batch": 2,
+          "claim_key": "4f9a2804a93daef5f9a8ad48",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:World_outline_map_-_Europe_and_Africa.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1300,
+          "published_at": "2026-12-04T19:40:06.621262+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S16": {
+          "batch": 2,
+          "claim_key": "c3176bba0cdf259346aca195",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Maya_(guatemala),_vaso_cilindrico_con_creatura_fantastica_e_colonna_di_segni_k%27an_%27prezioso%27,_periodo_classico_recente,_600-800_dc_ca._01.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1301,
+          "published_at": "2026-12-04T19:40:12.552930+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S18": {
+          "batch": 2,
+          "claim_key": "3a9b78449cf0b81081bcea74",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Vase_of_Tutankhamun1.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1302,
+          "published_at": "2026-12-04T19:40:37.750911+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S19": {
+          "batch": 2,
+          "claim_key": "8e03bcef445011d3ed5bf487",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Flow_of_Funds.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1303,
+          "published_at": "2026-12-04T19:40:42.823616+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-24-S20": {
+          "batch": 2,
+          "claim_key": "da1c6f29f0bb7e990b7524e4",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Monticello_veggie_garden.JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1304,
+          "published_at": "2026-12-04T19:41:28.591257+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -21130,6 +21248,87 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg/1280px-Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-24-S11": {
+      "cached_at": "2026-12-04T19:39:39.656099+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S11.jpg",
+      "query": "portrait of Jeanne Louise Calment",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:JeanneCalmentaged40.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/JeanneCalmentaged40.jpg/960px-JeanneCalmentaged40.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S12": {
+      "cached_at": "2026-12-04T19:39:46.246855+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S12.jpg",
+      "query": "insects birds bats pollinating flowers",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pollination_Diagram.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pollination_Diagram.svg/1280px-Pollination_Diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S13": {
+      "cached_at": "2026-12-04T19:39:50.924918+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S13.jpg",
+      "query": "historical United States silver coins half dime dime quarter half dollar dollar 1792",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:NNC-US-1792-25C-Pattern_Quarter_Dollar_(J-12).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/NNC-US-1792-25C-Pattern_Quarter_Dollar_%28J-12%29.jpg/1280px-NNC-US-1792-25C-Pattern_Quarter_Dollar_%28J-12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S14": {
+      "cached_at": "2026-12-04T19:39:54.406426+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S14.jpg",
+      "query": "inflatable air baby doll resembling a basketball",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:%22Lady_Edison%22_with_latest_invention-_an_air_baby_doll_that_can_be_bathed._Miss_Beulah_Louise_Henry,_of_North_Carolina_and_a_direct_descendent_of_Patrick_Henry,_is_often_called_the_%22Lady_LCCN2016888541.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%22Lady_Edison%22_with_latest_invention-_an_air_baby_doll_that_can_be_bathed._Miss_Beulah_Louise_Henry%2C_of_North_Carolina_and_a_direct_descendent_of_Patrick_Henry%2C_is_often_called_the_%22Lady_LCCN2016888541.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S15": {
+      "cached_at": "2026-12-04T19:40:04.640450+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S15.jpg",
+      "query": "USGS outline maps of the world",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:World_outline_map_-_Europe_and_Africa.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/World_outline_map_-_Europe_and_Africa.jpg/960px-World_outline_map_-_Europe_and_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S16": {
+      "cached_at": "2026-12-04T19:40:10.794412+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S16.jpg",
+      "query": "Late Classic Maya vase with eleven figures, Guatemalan Highlands, A.D. 600–900, showing illegible pseudoglyphic inscriptions",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Maya_(guatemala),_vaso_cilindrico_con_creatura_fantastica_e_colonna_di_segni_k%27an_%27prezioso%27,_periodo_classico_recente,_600-800_dc_ca._01.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Maya_%28guatemala%29%2C_vaso_cilindrico_con_creatura_fantastica_e_colonna_di_segni_k%27an_%27prezioso%27%2C_periodo_classico_recente%2C_600-800_dc_ca._01.jpg/960px-Maya_%28guatemala%29%2C_vaso_cilindrico_con_creatura_fantastica_e_colonna_di_segni_k%27an_%27prezioso%27%2C_periodo_classico_recente%2C_600-800_dc_ca._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S18": {
+      "cached_at": "2026-12-04T19:40:36.140600+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S18.jpg",
+      "query": "Vase with stylized flowers outer rim nine-glyph dedicatory formula",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vase_of_Tutankhamun1.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tutankhamun%27s_Alabaster_Jar.jpg/960px-Tutankhamun%27s_Alabaster_Jar.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S19": {
+      "cached_at": "2026-12-04T19:40:41.549779+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S19.jpg",
+      "query": "illustration of a stack of cash with a label 'Principal' and arrows indicating borrowing and investing",
+      "score": 3,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Flow_of_Funds.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flow_of_Funds.svg/1280px-Flow_of_Funds.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-24-S20": {
+      "cached_at": "2026-12-04T19:41:26.935521+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-24-S20.jpg",
+      "query": "Wormley gardener Monticello",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Monticello_veggie_garden.JPG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Monticello_veggie_garden.JPG/1280px-Monticello_veggie_garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
     "FACT-2026-11-25-S01": {
       "cached_at": "2026-12-04T02:40:15.115677+00:00",
       "credit": "Wikimedia Commons",
@@ -21790,6 +21989,10 @@
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S03"
     },
+    "218f283c719b983c272f2c9b": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S11"
+    },
     "21ddf2aad53317a531d4c7a1": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S05"
@@ -22194,6 +22397,10 @@
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S13"
     },
+    "3a9b78449cf0b81081bcea74": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S18"
+    },
     "3aac9c8d62d1f0f046b85e82": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S08"
@@ -22201,6 +22408,10 @@
     "3ac1597cda36c766e7a1dcdc": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S19"
+    },
+    "3ad42d0820a50729827aadcb": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S14"
     },
     "3ad96e2fd5b4c102258e6e43": {
       "date": "2026-11-05",
@@ -22553,6 +22764,10 @@
     "4f8a27f977c4359c02009100": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S12"
+    },
+    "4f9a2804a93daef5f9a8ad48": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S15"
     },
     "4f9f6907f62ca69ccf1f976b": {
       "date": "2026-10-07",
@@ -23498,6 +23713,10 @@
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S16"
     },
+    "7b920ab988377be700715ce8": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S13"
+    },
     "7b9e539bcc47954b3a54fb0d": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S04"
@@ -23798,6 +24017,10 @@
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S16"
     },
+    "8d3e8a5077f63d29bb85bbae": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S12"
+    },
     "8db95c3f6bfcba047bbd2835": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S04"
@@ -23805,6 +24028,10 @@
     "8dfb4aab01be9f3c0d8a185f": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S03"
+    },
+    "8e03bcef445011d3ed5bf487": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S19"
     },
     "8e323b9d1007995dd8170b7a": {
       "date": "2026-10-15",
@@ -24774,6 +25001,10 @@
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S11"
     },
+    "c3176bba0cdf259346aca195": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S16"
+    },
     "c32df8a90295687f28baf51c": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S03"
@@ -25169,6 +25400,10 @@
     "da18d90caae860c21d3dac27": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S04"
+    },
+    "da1c6f29f0bb7e990b7524e4": {
+      "date": "2026-11-24",
+      "fact_id": "FACT-2026-11-24-S20"
     },
     "da7e7d2c511d409fd0cc56c9": {
       "date": "2026-11-01",
@@ -28019,6 +28254,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-24",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-04T19:41:28.607295+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
