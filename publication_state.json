@@ -15280,6 +15280,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-25": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-25-S01",
+            "FACT-2026-11-25-S02",
+            "FACT-2026-11-25-S03",
+            "FACT-2026-11-25-S04",
+            "FACT-2026-11-25-S05",
+            "FACT-2026-11-25-S06",
+            "FACT-2026-11-25-S07",
+            "FACT-2026-11-25-S08",
+            "FACT-2026-11-25-S09",
+            "FACT-2026-11-25-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-04T02:43:20.599752+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-04T02:39:51.716525+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-25-S01": {
+          "batch": 1,
+          "claim_key": "654b422d18fa8df397cf4e09",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Fault_in_Pottsville_Group_shales_(Trinway_West_0_roadcut,_Muskingum_County,_Ohio,_USA)_1_(36184356293).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1286,
+          "published_at": "2026-12-04T02:40:17.060407+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S02": {
+          "batch": 1,
+          "claim_key": "d4fe64e9d86c7333d0d9eacc",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PIA12375.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1287,
+          "published_at": "2026-12-04T02:40:41.689801+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S03": {
+          "batch": 1,
+          "claim_key": "8b261877b5dfb327fc133dc6",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Amyg.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1288,
+          "published_at": "2026-12-04T02:40:47.471481+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S04": {
+          "batch": 1,
+          "claim_key": "b77331a420d16a6a0d687e46",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Schematic_memory.JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1289,
+          "published_at": "2026-12-04T02:41:35.501781+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S05": {
+          "batch": 1,
+          "claim_key": "f89efe2a3704f7a68c4c4d3f",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Size_comparison_of_blue_whale_and_the_Mayflower.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1290,
+          "published_at": "2026-12-04T02:42:42.491022+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S06": {
+          "batch": 1,
+          "claim_key": "1ae79abb6b23ae312cd2d468",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Mountain_ranges",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1291,
+          "published_at": "2026-12-04T02:42:55.503145+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S07": {
+          "batch": 1,
+          "claim_key": "c56a3fa47ca179770af818e1",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:1767_Colonies_Fran%C3%A7ois_12_Diniers_with_RF_Counterstamp.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1292,
+          "published_at": "2026-12-04T02:43:01.658981+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S08": {
+          "batch": 1,
+          "claim_key": "800e345abb4e5168e6be36f0",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:CFL-home.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1293,
+          "published_at": "2026-12-04T02:43:09.339060+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S09": {
+          "batch": 1,
+          "claim_key": "d343e0fc7098df1bf896be62",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_Cygnus_X-1.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1294,
+          "published_at": "2026-12-04T02:43:14.657847+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S10": {
+          "batch": 1,
+          "claim_key": "6064befe9fc0f74a32fc219e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1295,
+          "published_at": "2026-12-04T02:43:20.582776+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -20994,6 +21129,96 @@
       "score": 21,
       "source_page": "https://commons.wikimedia.org/wiki/File:Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg/1280px-Vessel_with_Water_Lily_and_Underworld_Imagery_LACMA_M.2009.93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S01": {
+      "cached_at": "2026-12-04T02:40:15.115677+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S01.jpg",
+      "query": "fault line surface intersection",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fault_in_Pottsville_Group_shales_(Trinway_West_0_roadcut,_Muskingum_County,_Ohio,_USA)_1_(36184356293).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Fault_in_Pottsville_Group_shales_%28Trinway_West_0_roadcut%2C_Muskingum_County%2C_Ohio%2C_USA%29_1_%2836184356293%29.jpg/1280px-Fault_in_Pottsville_Group_shales_%28Trinway_West_0_roadcut%2C_Muskingum_County%2C_Ohio%2C_USA%29_1_%2836184356293%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S02": {
+      "cached_at": "2026-12-04T02:40:40.089250+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S02.jpg",
+      "query": "heliosphere bubble formed by solar wind",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PIA12375.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PIA12375.jpg/1280px-PIA12375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S03": {
+      "cached_at": "2026-12-04T02:40:45.900930+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S03.jpg",
+      "query": "temporal lobe underside brain memory formation",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Amyg.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Amyg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-25-S04": {
+      "cached_at": "2026-12-04T02:41:33.923878+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S04.jpg",
+      "query": "illustration of a semantic network diagram representing memory organization",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schematic_memory.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Schematic_memory.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-25-S05": {
+      "cached_at": "2026-12-04T02:42:41.261565+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S05.jpg",
+      "query": "blue whale measuring 33.57 meters in the ocean",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Size_comparison_of_blue_whale_and_the_Mayflower.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Size_comparison_of_blue_whale_and_the_Mayflower.svg/1280px-Size_comparison_of_blue_whale_and_the_Mayflower.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S06": {
+      "cached_at": "2026-12-04T02:42:53.758537+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S06.jpg",
+      "query": "mountain range",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Mountain_ranges",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Himalayas.jpg/1280px-Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S07": {
+      "cached_at": "2026-12-04T02:42:59.801392+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S07.jpg",
+      "query": "18th century foreign and domestic coins circulating in early America",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:1767_Colonies_Fran%C3%A7ois_12_Diniers_with_RF_Counterstamp.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/1767_Colonies_Fran%C3%A7ois_12_Diniers_with_RF_Counterstamp.jpg/1280px-1767_Colonies_Fran%C3%A7ois_12_Diniers_with_RF_Counterstamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S08": {
+      "cached_at": "2026-12-04T02:43:07.660872+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S08.jpg",
+      "query": "compact fluorescent lamp",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:CFL-home.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CFL-home.jpg/1280px-CFL-home.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S09": {
+      "cached_at": "2026-12-04T02:43:12.821006+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S09.jpg",
+      "query": "artist's illustration of Gaia BH1 black hole",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_Cygnus_X-1.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Artist%27s_impression_of_Cygnus_X-1.jpg/1280px-Artist%27s_impression_of_Cygnus_X-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S10": {
+      "cached_at": "2026-12-04T02:43:18.673989+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S10.jpg",
+      "query": "ancient ceramic vessel featuring two prominent birds, one linked to Teotihuacán military symbolism and the other representing a Maya sky god in bird form",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg/1280px-Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -21468,6 +21693,10 @@
     "1abaa63bf328a56aa3567c23": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S14"
+    },
+    "1ae79abb6b23ae312cd2d468": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S06"
     },
     "1b0ae1be9cb9069da1cab35e": {
       "date": "2026-10-04",
@@ -22721,6 +22950,10 @@
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S12"
     },
+    "6064befe9fc0f74a32fc219e": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S10"
+    },
     "607c8a4424ff9a9155697cca": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S04"
@@ -22820,6 +23053,10 @@
     "64d9966f3acd98f00365aef1": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S09"
+    },
+    "654b422d18fa8df397cf4e09": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S01"
     },
     "6597b1091eb18ae988383c0a": {
       "date": "2026-10-08",
@@ -23313,6 +23550,10 @@
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S06"
     },
+    "800e345abb4e5168e6be36f0": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S08"
+    },
     "8031501e26a99ef49154a49c": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S01"
@@ -23528,6 +23769,10 @@
     "8ac1830609f1ebfb36c6dcdd": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S06"
+    },
+    "8b261877b5dfb327fc133dc6": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S03"
     },
     "8c027ac853f5102c2f787eae": {
       "date": "2026-10-25",
@@ -24325,6 +24570,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S03"
     },
+    "b77331a420d16a6a0d687e46": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S04"
+    },
     "b7840dfb05fb34407e1aa384": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S05"
@@ -24569,6 +24818,10 @@
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S10"
     },
+    "c56a3fa47ca179770af818e1": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S07"
+    },
     "c580e1cdfd48f3e0b9fa5623": {
       "date": "2026-11-13",
       "fact_id": "FACT-2026-11-13-S12"
@@ -24801,6 +25054,10 @@
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S01"
     },
+    "d343e0fc7098df1bf896be62": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S09"
+    },
     "d3c0c3671ef74e033cdccf59": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S09"
@@ -24840,6 +25097,10 @@
     "d4b8a35a6447b62053dbd8aa": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S20"
+    },
+    "d4fe64e9d86c7333d0d9eacc": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S02"
     },
     "d563cd936e4497e6fa4fef1e": {
       "date": "2026-10-28",
@@ -25476,6 +25737,10 @@
     "f8294fe0546db57e6b75dd30": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S18"
+    },
+    "f89efe2a3704f7a68c4c4d3f": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S05"
     },
     "f8bc4a2a1eefcdbbf9a06b01": {
       "date": "2026-10-28",
@@ -27738,6 +28003,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-25",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-04T02:43:20.599773+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
