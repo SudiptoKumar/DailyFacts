@@ -15533,6 +15533,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-26": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-26-S01",
+            "FACT-2026-11-26-S02",
+            "FACT-2026-11-26-S03",
+            "FACT-2026-11-26-S04",
+            "FACT-2026-11-26-S05",
+            "FACT-2026-11-26-S06",
+            "FACT-2026-11-26-S07",
+            "FACT-2026-11-26-S08",
+            "FACT-2026-11-26-S09",
+            "FACT-2026-11-26-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-05T10:00:08.530820+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-05T09:56:45.778891+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-26-S01": {
+          "batch": 1,
+          "claim_key": "df7bf8f7e9d77acffa593111",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Overview_Seismic_Waves.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1305,
+          "published_at": "2026-12-05T09:57:04.791843+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S02": {
+          "batch": 1,
+          "claim_key": "ae480a80c725b64463de6b45",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1306,
+          "published_at": "2026-12-05T09:57:30.859799+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S03": {
+          "batch": 1,
+          "claim_key": "f02c63a709d240653d7d82ae",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Rotating_brain_colored.gif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1307,
+          "published_at": "2026-12-05T09:58:18.237655+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S04": {
+          "batch": 1,
+          "claim_key": "be940dea03ebaf6ffeb752ec",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1308,
+          "published_at": "2026-12-05T09:59:28.252430+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S05": {
+          "batch": 1,
+          "claim_key": "64083b010987376fd19d41d5",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Kobo_is_the_skeleton_of_a_juvenile_blue_whale.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1309,
+          "published_at": "2026-12-05T09:59:34.892127+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S06": {
+          "batch": 1,
+          "claim_key": "14cffad35281bfa1f32b0a65",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Crater_Highlands,_Tanzania.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1310,
+          "published_at": "2026-12-05T09:59:39.899246+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S07": {
+          "batch": 1,
+          "claim_key": "cc319bcc6c8986fb2554002b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:SPANISH_PILLAR_DOLLAR,_PIECE_OF_EIGHT,_CHARLES_IV_of_SPAIN_1803_a_-_Flickr_-_woody1778a.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1311,
+          "published_at": "2026-12-05T09:59:44.500485+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S08": {
+          "batch": 1,
+          "claim_key": "b5c40284777e94f5b4c4ea58",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dimmable_compact_fluorescent_light_bulb.JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1312,
+          "published_at": "2026-12-05T09:59:54.670480+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S09": {
+          "batch": 1,
+          "claim_key": "57f221af285549f7f07ce67b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Markarian_231,_host_galaxy_of_double_black_hole.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1313,
+          "published_at": "2026-12-05T09:59:59.904139+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S10": {
+          "batch": 1,
+          "claim_key": "b29b26cabc971070542fd95a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mexico_or_Central_America,_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1314,
+          "published_at": "2026-12-05T10:00:08.504126+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -21418,6 +21553,87 @@
       "score": 14,
       "source_page": "https://commons.wikimedia.org/wiki/File:Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg/1280px-Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S01": {
+      "cached_at": "2026-12-05T09:57:02.965630+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S01.jpg",
+      "query": "illustration of seismic waves radiating from a large earthquake, showing distant fault lines potentially affected",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Overview_Seismic_Waves.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Overview_Seismic_Waves.jpg/1280px-Overview_Seismic_Waves.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S02": {
+      "cached_at": "2026-12-05T09:57:29.057441+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S02.jpg",
+      "query": "termination shock solar wind interstellar gases",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Voyager_1_entering_heliosheath_region.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Voyager_1_entering_heliosheath_region.jpg/1280px-Voyager_1_entering_heliosheath_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S03": {
+      "cached_at": "2026-12-05T09:58:16.457993+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S03.jpg",
+      "query": "illustration of the hypothalamus in the brain",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rotating_brain_colored.gif",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Rotating_brain_colored.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-26-S05": {
+      "cached_at": "2026-12-05T09:59:33.260649+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S05.jpg",
+      "query": "blue whale newborn calf",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kobo_is_the_skeleton_of_a_juvenile_blue_whale.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Kobo_is_the_skeleton_of_a_juvenile_blue_whale.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-26-S06": {
+      "cached_at": "2026-12-05T09:59:37.718873+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S06.jpg",
+      "query": "mountain tectonic plates interaction",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Crater_Highlands,_Tanzania.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Crater_Highlands%2C_Tanzania.jpg/1280px-Crater_Highlands%2C_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S07": {
+      "cached_at": "2026-12-05T09:59:42.621560+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S07.jpg",
+      "query": "Spanish milled dollar coin",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:SPANISH_PILLAR_DOLLAR,_PIECE_OF_EIGHT,_CHARLES_IV_of_SPAIN_1803_a_-_Flickr_-_woody1778a.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/SPANISH_PILLAR_DOLLAR%2C_PIECE_OF_EIGHT%2C_CHARLES_IV_of_SPAIN_1803_a_-_Flickr_-_woody1778a.jpg/1280px-SPANISH_PILLAR_DOLLAR%2C_PIECE_OF_EIGHT%2C_CHARLES_IV_of_SPAIN_1803_a_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S08": {
+      "cached_at": "2026-12-05T09:59:53.137588+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S08.jpg",
+      "query": "compact fluorescent lamp (CFL) bulb",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dimmable_compact_fluorescent_light_bulb.JPG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dimmable_compact_fluorescent_light_bulb.JPG/1280px-Dimmable_compact_fluorescent_light_bulb.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S09": {
+      "cached_at": "2026-12-05T09:59:58.242654+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S09.jpg",
+      "query": "QSO J0313-1806 galaxy black hole",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Markarian_231,_host_galaxy_of_double_black_hole.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hubble_Interacting_Galaxy_UGC_8058_%282008-04-24%29.jpg/1280px-Hubble_Interacting_Galaxy_UGC_8058_%282008-04-24%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S10": {
+      "cached_at": "2026-12-05T10:00:06.560612+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S10.jpg",
+      "query": "Maya vessel showing a ruler in a throne room being dressed for a ceremony by three attendants",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mexico_or_Central_America,_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mexico_or_Central_America%2C_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Mexico_or_Central_America%2C_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -21788,6 +22004,10 @@
     "14c207597251560df66a9fb6": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S19"
+    },
+    "14cffad35281bfa1f32b0a65": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S06"
     },
     "14fa761f545eccbde719f558": {
       "date": "2026-10-25",
@@ -22945,6 +23165,10 @@
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S05"
     },
+    "57f221af285549f7f07ce67b": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S09"
+    },
     "57f57bdb7991bd770af0c75a": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S09"
@@ -23244,6 +23468,10 @@
     "63ed18f8d7156ae6fcf6cde6": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S15"
+    },
+    "64083b010987376fd19d41d5": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S05"
     },
     "642aaae66cdb675d17d311b8": {
       "date": "2026-10-25",
@@ -24601,6 +24829,10 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S09"
     },
+    "ae480a80c725b64463de6b45": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S02"
+    },
     "ae82f1e7fe27ed976a1c02e1": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S11"
@@ -24681,6 +24913,10 @@
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S11"
     },
+    "b29b26cabc971070542fd95a": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S10"
+    },
     "b2b0140cefb23f9806b45180": {
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S12"
@@ -24756,6 +24992,10 @@
     "b5b9f0f9c9153193aa003b92": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S15"
+    },
+    "b5c40284777e94f5b4c4ea58": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S08"
     },
     "b5d65e009e37ff803422541a": {
       "date": "2026-11-15",
@@ -24932,6 +25172,10 @@
     "be79833d01d00a3689395284": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S03"
+    },
+    "be940dea03ebaf6ffeb752ec": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S04"
     },
     "be9a2b0ea3b87f0ab0d97da4": {
       "date": "2026-10-17",
@@ -25164,6 +25408,10 @@
     "cbf49b67a7fc9535734ee9fa": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S16"
+    },
+    "cc319bcc6c8986fb2554002b": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S07"
     },
     "ccce54acdf5164a4f28524c0": {
       "date": "2026-11-09",
@@ -25517,6 +25765,10 @@
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S15"
     },
+    "df7bf8f7e9d77acffa593111": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S01"
+    },
     "dfa039b896985ef52e2ecf11": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S10"
@@ -25816,6 +26068,10 @@
     "ef76d2a9675b152aa7ec62d0": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S18"
+    },
+    "f02c63a709d240653d7d82ae": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S03"
     },
     "f069b24f88baaf7f8341de85": {
       "date": "2026-11-15",
@@ -28270,6 +28526,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-26",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-05T10:00:08.530836+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
