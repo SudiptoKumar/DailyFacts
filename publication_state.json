@@ -15419,6 +15419,25 @@
           "published_count": 10,
           "started_at": "2026-12-04T02:39:51.716525+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-25-S11",
+            "FACT-2026-11-25-S12",
+            "FACT-2026-11-25-S13",
+            "FACT-2026-11-25-S14",
+            "FACT-2026-11-25-S15",
+            "FACT-2026-11-25-S16",
+            "FACT-2026-11-25-S17",
+            "FACT-2026-11-25-S18",
+            "FACT-2026-11-25-S19",
+            "FACT-2026-11-25-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-05T19:11:25.403460+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-05T19:09:21.597837+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -15529,6 +15548,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1295,
           "published_at": "2026-12-04T02:43:20.582776+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S11": {
+          "batch": 2,
+          "claim_key": "eb156763aa65b838b9dab383",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jeanne_Calment_1895.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1315,
+          "published_at": "2026-12-05T19:09:28.249375+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S12": {
+          "batch": 2,
+          "claim_key": "589a2bf9f540e923c3a0302b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Uinta_ground_squirrel_sleeping_in_nest_-_DPLA_-_2c8a9f146137234156c5e2ab5e58dc44.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1316,
+          "published_at": "2026-12-05T19:09:35.984062+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S13": {
+          "batch": 2,
+          "claim_key": "b47b37a4caa8444488e2e058",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:1796_quarter_eagle_obv.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1317,
+          "published_at": "2026-12-05T19:09:41.014935+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S14": {
+          "batch": 2,
+          "claim_key": "0c59debf2065cd317cc59038",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Galliot_and_Fusta_of_Java_de_Bry.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1318,
+          "published_at": "2026-12-05T19:09:45.696476+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S15": {
+          "batch": 2,
+          "claim_key": "8548d165202d277cec72533e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:World_outline_map_-_Asia-Pacific.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1319,
+          "published_at": "2026-12-05T19:09:54.397446+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S16": {
+          "batch": 2,
+          "claim_key": "74933189bef57da6681b91be",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Princeton_Vase",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1320,
+          "published_at": "2026-12-05T19:09:59.410465+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S17": {
+          "batch": 2,
+          "claim_key": "a9039f2dfbfe686a4c6020eb",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Moskstraumen_current.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1321,
+          "published_at": "2026-12-05T19:10:25.451119+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S18": {
+          "batch": 2,
+          "claim_key": "bd2c20f16a018902fa273805",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Maya_disks,_Mexico,_c._550-950_C.E.,_jade_inset_with_amazonite,_long-term_loan_to_the_Dayton_Art_Institute.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1322,
+          "published_at": "2026-12-05T19:10:31.135884+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S19": {
+          "batch": 2,
+          "claim_key": "8042729322307d768b80ce9d",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Profit_max_marginal_small.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1323,
+          "published_at": "2026-12-05T19:10:36.577714+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-25-S20": {
+          "batch": 2,
+          "claim_key": "dcb9dde82cbff73de2d3cfec",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Mary_Randolph",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1324,
+          "published_at": "2026-12-05T19:11:25.380853+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -21554,6 +21683,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg/1280px-Maya_vase_cormorants_Soleil_de_nuit_lot55_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-11-25-S11": {
+      "cached_at": "2026-12-05T19:09:26.633579+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S11.jpg",
+      "query": "portrait of Jeanne Louise Calment",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jeanne_Calment_1895.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Jeanne_Calment_1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-25-S12": {
+      "cached_at": "2026-12-05T19:09:34.307385+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S12.jpg",
+      "query": "rodents dispersing seeds",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Uinta_ground_squirrel_sleeping_in_nest_-_DPLA_-_2c8a9f146137234156c5e2ab5e58dc44.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Uinta_ground_squirrel_sleeping_in_nest_-_DPLA_-_2c8a9f146137234156c5e2ab5e58dc44.jpg/1280px-Uinta_ground_squirrel_sleeping_in_nest_-_DPLA_-_2c8a9f146137234156c5e2ab5e58dc44.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S13": {
+      "cached_at": "2026-12-05T19:09:39.242073+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S13.jpg",
+      "query": "illustration of 1792 quarter eagle, half eagle, and eagle gold coins",
+      "score": 9,
+      "source_page": "https://commons.wikimedia.org/wiki/File:1796_quarter_eagle_obv.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/1796_quarter_eagle_obv.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-25-S14": {
+      "cached_at": "2026-12-05T19:09:43.844076+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S14.jpg",
+      "query": "historical illustration of wind-powered, animal-powered, and human-powered water vessels before the 18th century",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Galliot_and_Fusta_of_Java_de_Bry.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Galliot_and_Fusta_of_Java_de_Bry.jpg/1280px-Galliot_and_Fusta_of_Java_de_Bry.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S15": {
+      "cached_at": "2026-12-05T19:09:52.463160+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S15.jpg",
+      "query": "USGS outline world maps printed in two colors using the Van der Grinten projection centered on the Americas",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:World_outline_map_-_Asia-Pacific.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/World_outline_map_-_Asia-Pacific.jpg/960px-World_outline_map_-_Asia-Pacific.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S16": {
+      "cached_at": "2026-12-05T19:09:57.307292+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S16.jpg",
+      "query": "Maya vase six figures glyphs ruler on throne greeting visitors attendant behind Guatemalan Lowlands",
+      "score": 32,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Princeton_Vase",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/God_L_with_the_Hero_Twins.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-25-S17": {
+      "cached_at": "2026-12-05T19:10:23.911075+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S17.jpg",
+      "query": "maelstrom whirlpool Dutch etymology",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Moskstraumen_current.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Moskstraumen_current.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-25-S18": {
+      "cached_at": "2026-12-05T19:10:29.482437+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S18.jpg",
+      "query": "Maya jade earspool with cinnabar-highlighted hieroglyphs",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Maya_disks,_Mexico,_c._550-950_C.E.,_jade_inset_with_amazonite,_long-term_loan_to_the_Dayton_Art_Institute.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Maya_disks%2C_Mexico%2C_c._550-950_C.E.%2C_jade_inset_with_amazonite%2C_long-term_loan_to_the_Dayton_Art_Institute.jpg/1280px-Maya_disks%2C_Mexico%2C_c._550-950_C.E.%2C_jade_inset_with_amazonite%2C_long-term_loan_to_the_Dayton_Art_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S19": {
+      "cached_at": "2026-12-05T19:10:35.235039+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S19.jpg",
+      "query": "illustration of profit concept showing revenue minus cost",
+      "score": 9,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Profit_max_marginal_small.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Profit_max_marginal_small.svg/1280px-Profit_max_marginal_small.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-25-S20": {
+      "cached_at": "2026-12-05T19:11:23.570789+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-25-S20.jpg",
+      "query": "Wormley selling food items to Miss Randolph in early 19th‑century setting",
+      "score": -3,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Mary_Randolph",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mrs._David_Meade_Randolph%2C_head-and-shoulders_portrait%2C_right_profile_LCCN2007677865.jpg/1280px-Mrs._David_Meade_Randolph%2C_head-and-shoulders_portrait%2C_right_profile_LCCN2007677865.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
     "FACT-2026-11-26-S01": {
       "cached_at": "2026-12-05T09:57:02.965630+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -21816,6 +22035,10 @@
     "0c2b4769d4dc4448b7e836a6": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S07"
+    },
+    "0c59debf2065cd317cc59038": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S14"
     },
     "0c5a790f496e6a5219ffca84": {
       "date": "2026-10-30",
@@ -23181,6 +23404,10 @@
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S05"
     },
+    "589a2bf9f540e923c3a0302b": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S12"
+    },
     "58b6495dd4f5bfafc8b6c9a4": {
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S16"
@@ -23809,6 +24036,10 @@
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S13"
     },
+    "74933189bef57da6681b91be": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S16"
+    },
     "749ca7d75bb82d1a3fb79136": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S02"
@@ -24005,6 +24236,10 @@
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S01"
     },
+    "8042729322307d768b80ce9d": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S19"
+    },
     "8080cd2dfb461ce7e505dd1c": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S19"
@@ -24092,6 +24327,10 @@
     "8544c4ab4607ac295b507080": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S16"
+    },
+    "8548d165202d277cec72533e": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S15"
     },
     "855e585137b43648f7992101": {
       "date": "2026-10-11",
@@ -24761,6 +25000,10 @@
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S03"
     },
+    "a9039f2dfbfe686a4c6020eb": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S17"
+    },
     "a91d3784bbe2c2a35d1143db": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S11"
@@ -24965,6 +25208,10 @@
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S18"
     },
+    "b47b37a4caa8444488e2e058": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S13"
+    },
     "b4a0d390735d0e6d0f18b3df": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S09"
@@ -25136,6 +25383,10 @@
     "bd1891d8f5c655bdde8105d0": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S09"
+    },
+    "bd2c20f16a018902fa273805": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S18"
     },
     "bd5b4da8b61c738703bcec63": {
       "date": "2026-10-20",
@@ -25721,6 +25972,10 @@
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S13"
     },
+    "dcb9dde82cbff73de2d3cfec": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S20"
+    },
     "dd5b5e7f456fcdc523fb14f1": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S07"
@@ -25996,6 +26251,10 @@
     "eb0459d62222c76f21f6f097": {
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S11"
+    },
+    "eb156763aa65b838b9dab383": {
+      "date": "2026-11-25",
+      "fact_id": "FACT-2026-11-25-S11"
     },
     "eb278d132d9381d83d045eb5": {
       "date": "2026-10-06",
@@ -28542,6 +28801,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-25",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-05T19:11:25.403481+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
