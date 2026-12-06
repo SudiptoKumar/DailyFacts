@@ -15683,6 +15683,25 @@
           "published_count": 10,
           "started_at": "2026-12-05T09:56:45.778891+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-26-S11",
+            "FACT-2026-11-26-S12",
+            "FACT-2026-11-26-S13",
+            "FACT-2026-11-26-S14",
+            "FACT-2026-11-26-S15",
+            "FACT-2026-11-26-S16",
+            "FACT-2026-11-26-S17",
+            "FACT-2026-11-26-S18",
+            "FACT-2026-11-26-S19",
+            "FACT-2026-11-26-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-06T19:09:21.537884+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-06T19:07:27.360412+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -15794,6 +15813,116 @@
           "message_id": 1314,
           "published_at": "2026-12-05T10:00:08.504126+00:00",
           "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S11": {
+          "batch": 2,
+          "claim_key": "9c2a7f72aba1ba5432c18539",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jeanne_Calment_age_20.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1335,
+          "published_at": "2026-12-06T19:07:33.079367+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S12": {
+          "batch": 2,
+          "claim_key": "e397d23359fa4a58b4dc71a6",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Young_Virginia_Opossum.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1336,
+          "published_at": "2026-12-06T19:07:39.082746+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S13": {
+          "batch": 2,
+          "claim_key": "13b3e21484ae3a5bfb6a322a",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(chain)_(obverse).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1337,
+          "published_at": "2026-12-06T19:07:43.643908+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S14": {
+          "batch": 2,
+          "claim_key": "15b2436244ddede18ea0fe2a",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:SteamEngine_Boulton%26Watt_1784.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1338,
+          "published_at": "2026-12-06T19:07:47.391407+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S15": {
+          "batch": 2,
+          "claim_key": "bfcf6cdca6dd3e917e8da4aa",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Outline_map_of_Slovenia,_Croatia,_and_Bosnia_and_Hercegovina._LOC_2005626534.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1339,
+          "published_at": "2026-12-06T19:07:53.099479+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S16": {
+          "batch": 2,
+          "claim_key": "cd097226992a6bf6ac70fad3",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Maya_cylinder_vase_Soleil_de_nuit_lot61_n2.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1340,
+          "published_at": "2026-12-06T19:07:57.514173+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S17": {
+          "batch": 2,
+          "claim_key": "4a5a2e9d95d6d3fc32215d13",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Maelstrom_and_the_Tides_of_the_Ocean.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1341,
+          "published_at": "2026-12-06T19:08:23.464278+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S18": {
+          "batch": 2,
+          "claim_key": "efc41efb8822410180d2343d",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Piasa_Swastika.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1342,
+          "published_at": "2026-12-06T19:08:28.452319+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S19": {
+          "batch": 2,
+          "claim_key": "7e28988f500b5bc5302e34cf",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:U.S._Hourly_Wages_-_Real_or_Adjusted_for_Inflation_1964-2014.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1343,
+          "published_at": "2026-12-06T19:09:14.984387+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-26-S20": {
+          "batch": 2,
+          "claim_key": "e9db35f7dc7ccf83bacc3f86",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1344,
+          "published_at": "2026-12-06T19:09:21.516996+00:00",
+          "send_mode": "card_rich",
           "status": "published"
         }
       }
@@ -21989,6 +22118,87 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Mexico_or_Central_America,_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mexico_or_Central_America%2C_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Mexico_or_Central_America%2C_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-26-S11": {
+      "cached_at": "2026-12-06T19:07:31.626727+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S11.jpg",
+      "query": "Jeanne Louise Calment portrait",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jeanne_Calment_age_20.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Jeanne_Calment_age_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-26-S12": {
+      "cached_at": "2026-12-06T19:07:37.700389+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S12.jpg",
+      "query": "animals seeking shelter in the shade of leafy plants",
+      "score": 3,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Young_Virginia_Opossum.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Young_Virginia_Opossum.jpg/1280px-Young_Virginia_Opossum.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S13": {
+      "cached_at": "2026-12-06T19:07:42.075673+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S13.jpg",
+      "query": "first United States circulating coins 1793",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(chain)_(obverse).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/NNC-US-1793-1C-Flowing_Hair_Cent_%28chain%29_%28obverse%29.jpg/1280px-NNC-US-1793-1C-Flowing_Hair_Cent_%28chain%29_%28obverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S14": {
+      "cached_at": "2026-12-06T19:07:45.839512+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S14.jpg",
+      "query": "steam engine pistons with boiling water",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:SteamEngine_Boulton%26Watt_1784.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/SteamEngine_Boulton%26Watt_1784.png/1280px-SteamEngine_Boulton%26Watt_1784.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S15": {
+      "cached_at": "2026-12-06T19:07:51.672120+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S15.jpg",
+      "query": "48-by-33 inch USGS outline map showing national boundaries, country names, capitals and major cities",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Outline_map_of_Slovenia,_Croatia,_and_Bosnia_and_Hercegovina._LOC_2005626534.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Outline_map_of_Slovenia%2C_Croatia%2C_and_Bosnia_and_Hercegovina._LOC_2005626534.jpg/1280px-Outline_map_of_Slovenia%2C_Croatia%2C_and_Bosnia_and_Hercegovina._LOC_2005626534.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S16": {
+      "cached_at": "2026-12-06T19:07:55.882660+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S16.jpg",
+      "query": "Maya vase ruler seated cross-legged on throne with dwarf behind him",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Maya_cylinder_vase_Soleil_de_nuit_lot61_n2.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Maya_cylinder_vase_Soleil_de_nuit_lot61_n2.jpg/960px-Maya_cylinder_vase_Soleil_de_nuit_lot61_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S17": {
+      "cached_at": "2026-12-06T19:08:22.103741+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S17.jpg",
+      "query": "maelstrom ocean vortex",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Maelstrom_and_the_Tides_of_the_Ocean.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Olaus_Magnus_-_On_the_Maelstrom_and_the_Tides_of_the_Ocean.jpg/1280px-Olaus_Magnus_-_On_the_Maelstrom_and_the_Tides_of_the_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S18": {
+      "cached_at": "2026-12-06T19:08:27.240493+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S18.jpg",
+      "query": "Earspool with Four Incised Glyphs showing four bird-like deities with directional symbols on their foreheads",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Piasa_Swastika.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Piasa_Swastika.svg/1280px-Piasa_Swastika.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-26-S19": {
+      "cached_at": "2026-12-06T19:09:13.816609+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-26-S19.jpg",
+      "query": "illustration of real return concept showing investment earnings after taxes and inflation",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:U.S._Hourly_Wages_-_Real_or_Adjusted_for_Inflation_1964-2014.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/U.S._Hourly_Wages_-_Real_or_Adjusted_for_Inflation_1964-2014.png/1280px-U.S._Hourly_Wages_-_Real_or_Adjusted_for_Inflation_1964-2014.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
     "FACT-2026-11-27-S01": {
       "cached_at": "2026-12-06T09:38:43.153258+00:00",
       "credit": "Wikimedia Commons",
@@ -22441,6 +22651,10 @@
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S16"
     },
+    "13b3e21484ae3a5bfb6a322a": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S13"
+    },
     "1417e1fd02c454222276c15d": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S01"
@@ -22472,6 +22686,10 @@
     "15a3bfe91aabb3a2553eab94": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S08"
+    },
+    "15b2436244ddede18ea0fe2a": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S14"
     },
     "15fd60b6827336571329c2ab": {
       "date": "2026-10-11",
@@ -23340,6 +23558,10 @@
     "4a4493fb16acb1b3ccab38ec": {
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S08"
+    },
+    "4a5a2e9d95d6d3fc32215d13": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S17"
     },
     "4ad59fdfc7f1ba408afe42ee": {
       "date": "2026-10-23",
@@ -24453,6 +24675,10 @@
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S01"
     },
+    "7e28988f500b5bc5302e34cf": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S19"
+    },
     "7e40e82e129c264a4fa89a47": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S10"
@@ -25000,6 +25226,10 @@
     "9c20c2a2966c35e6abb1caf1ad2c0c228b1393c9": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S07"
+    },
+    "9c2a7f72aba1ba5432c18539": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S11"
     },
     "9c2b9276a4161978572955a3": {
       "date": "2026-11-16",
@@ -25701,6 +25931,10 @@
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S15"
     },
+    "bfcf6cdca6dd3e917e8da4aa": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S15"
+    },
     "bfe30ba1b1d3f2f9bd0c3de9": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S06"
@@ -25928,6 +26162,10 @@
     "ccce54acdf5164a4f28524c0": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S07"
+    },
+    "cd097226992a6bf6ac70fad3": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S16"
     },
     "cd12f5d4672f6b5752238a6a": {
       "date": "2026-10-29",
@@ -26369,6 +26607,10 @@
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S12"
     },
+    "e397d23359fa4a58b4dc71a6": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S12"
+    },
     "e3cea8bb33cc3d941e9cd267": {
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S06"
@@ -26476,6 +26718,10 @@
     "e9c5512229899c1be20ae4e0": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S17"
+    },
+    "e9db35f7dc7ccf83bacc3f86": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S20"
     },
     "ea0b398ebf97af8c39a65bbb": {
       "date": "2026-11-02",
@@ -26588,6 +26834,10 @@
     "ef76d2a9675b152aa7ec62d0": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S18"
+    },
+    "efc41efb8822410180d2343d": {
+      "date": "2026-11-26",
+      "fact_id": "FACT-2026-11-26-S18"
     },
     "f02c63a709d240653d7d82ae": {
       "date": "2026-11-26",
@@ -29098,6 +29348,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-26",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-06T19:09:21.537900+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
