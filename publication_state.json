@@ -15797,6 +15797,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-27": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-27-S01",
+            "FACT-2026-11-27-S02",
+            "FACT-2026-11-27-S03",
+            "FACT-2026-11-27-S04",
+            "FACT-2026-11-27-S05",
+            "FACT-2026-11-27-S06",
+            "FACT-2026-11-27-S07",
+            "FACT-2026-11-27-S08",
+            "FACT-2026-11-27-S09",
+            "FACT-2026-11-27-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-06T09:41:12.990522+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-06T09:38:12.779501+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-27-S01": {
+          "batch": 1,
+          "claim_key": "f4fef027a353ee31e1c9c67e",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Iceberg_calving_process.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1325,
+          "published_at": "2026-12-06T09:38:44.372793+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S02": {
+          "batch": 1,
+          "claim_key": "aee7a567257f3c4331d5f348",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PIA22921-Voyager2-Position-20181210.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1326,
+          "published_at": "2026-12-06T09:38:48.523035+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S03": {
+          "batch": 1,
+          "claim_key": "773614354182c7f9c9881398",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Thalamus_image.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1327,
+          "published_at": "2026-12-06T09:39:34.561850+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S04": {
+          "batch": 1,
+          "claim_key": "9799ecd888497873e76bc721",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Brain_memory.JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1328,
+          "published_at": "2026-12-06T09:39:40.744433+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S05": {
+          "batch": 1,
+          "claim_key": "7c8b0bf67d05a7b22c9d4736",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1329,
+          "published_at": "2026-12-06T09:39:45.674804+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S06": {
+          "batch": 1,
+          "claim_key": "22f425fab13ff261c7e4e4b8",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Elementary_physical_geography_(1907)_(14771975085).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1330,
+          "published_at": "2026-12-06T09:40:51.910345+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S07": {
+          "batch": 1,
+          "claim_key": "52b0ff1d691378fed2db814e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:SPANISH_PIECE_OF_EIGHT,_CARLOS_IV_MEXICO_MINT_1805_-8_REALES_b_-_Flickr_-_woody1778a.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1331,
+          "published_at": "2026-12-06T09:40:58.346869+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S08": {
+          "batch": 1,
+          "claim_key": "52cbc316517936864470c825",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Electronic-Component-Red-LED.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1332,
+          "published_at": "2026-12-06T09:41:03.901541+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S09": {
+          "batch": 1,
+          "claim_key": "c52af8d01583eed01b81a34c",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:SDSS_0836%2B0054,_1030%2B0524_%26_1306%2B0356-_Chandra_Finds_Well-Established_Black_Holes_In_Distant_Quasars_(2002-highzqso).tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1333,
+          "published_at": "2026-12-06T09:41:08.418826+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S10": {
+          "batch": 1,
+          "claim_key": "aeaebd7b22a34c9e0e0e7186",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1334,
+          "published_at": "2026-12-06T09:41:12.963902+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -21853,6 +21988,96 @@
       "score": 20,
       "source_page": "https://commons.wikimedia.org/wiki/File:Mexico_or_Central_America,_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mexico_or_Central_America%2C_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Mexico_or_Central_America%2C_Maya_stye_-_Cylindrical_Vessel_with_Palace_Scene_-_1967.203_-_Cleveland_Museum_of_Art.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S01": {
+      "cached_at": "2026-12-06T09:38:43.153258+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S01.jpg",
+      "query": "illustration of seismic waves triggering an earthquake in a vulnerable region",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Iceberg_calving_process.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Iceberg_calving_process.png/1280px-Iceberg_calving_process.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S02": {
+      "cached_at": "2026-12-06T09:38:47.047505+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S02.jpg",
+      "query": "illustration of the Sun with the termination shock at 80 to 100 astronomical units",
+      "score": 30,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PIA22921-Voyager2-Position-20181210.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/PIA22921-Voyager2-Position-20181210.jpg/1280px-PIA22921-Voyager2-Position-20181210.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S03": {
+      "cached_at": "2026-12-06T09:39:33.347299+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S03.jpg",
+      "query": "illustration of the thalamus in the brain",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Thalamus_image.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Thalamus_image.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-27-S04": {
+      "cached_at": "2026-12-06T09:39:39.315379+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S04.jpg",
+      "query": "illustration of a human brain highlighting areas involved in conscious recall and explicit memory",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brain_memory.JPG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Brain_memory.JPG/1280px-Brain_memory.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S05": {
+      "cached_at": "2026-12-06T09:39:44.171766+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S05.jpg",
+      "query": "newborn blue whale calf",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Balaenoptera_musculus.jpg/1280px-Balaenoptera_musculus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S06": {
+      "cached_at": "2026-12-06T09:40:50.265924+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S06.jpg",
+      "query": "world map with mountains rivers oceans plains",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Elementary_physical_geography_(1907)_(14771975085).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Elementary_physical_geography_%281907%29_%2814771975085%29.jpg/1280px-Elementary_physical_geography_%281907%29_%2814771975085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S07": {
+      "cached_at": "2026-12-06T09:40:56.775388+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S07.jpg",
+      "query": "Spanish milled dollar coin cut into fractional pieces",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:SPANISH_PIECE_OF_EIGHT,_CARLOS_IV_MEXICO_MINT_1805_-8_REALES_b_-_Flickr_-_woody1778a.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SPANISH_PIECE_OF_EIGHT%2C_CARLOS_IV_MEXICO_MINT_1805_-8_REALES_b_-_Flickr_-_woody1778a.jpg/1280px-SPANISH_PIECE_OF_EIGHT%2C_CARLOS_IV_MEXICO_MINT_1805_-8_REALES_b_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S08": {
+      "cached_at": "2026-12-06T09:41:02.681559+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S08.jpg",
+      "query": "LED semiconductor light emission",
+      "score": 9,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Electronic-Component-Red-LED.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Electronic-Component-Red-LED.jpg/1280px-Electronic-Component-Red-LED.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S09": {
+      "cached_at": "2026-12-06T09:41:07.259199+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S09.jpg",
+      "query": "distant black hole 13 billion light years",
+      "score": 58,
+      "source_page": "https://commons.wikimedia.org/wiki/File:SDSS_0836%2B0054,_1030%2B0524_%26_1306%2B0356-_Chandra_Finds_Well-Established_Black_Holes_In_Distant_Quasars_(2002-highzqso).tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/SDSS_0836%2B0054%2C_1030%2B0524_%26_1306%2B0356-_Chandra_Finds_Well-Established_Black_Holes_In_Distant_Quasars_%282002-highzqso%29.tiff/lossy-page1-1280px-SDSS_0836%2B0054%2C_1030%2B0524_%26_1306%2B0356-_Chandra_Finds_Well-Established_Black_Holes_In_Distant_Quasars_%282002-highzqso%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S10": {
+      "cached_at": "2026-12-06T09:41:11.266063+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S10.jpg",
+      "query": "Maya palace scene vessel dwarf entertaining king bodyguard fan bearer",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg/1280px-Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -22455,6 +22680,10 @@
     "22656882c34e6bc46ec63f20": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S10"
+    },
+    "22f425fab13ff261c7e4e4b8": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S06"
     },
     "22fd1129e26abd8209a29007": {
       "date": "2026-10-04",
@@ -23292,6 +23521,14 @@
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S15"
     },
+    "52b0ff1d691378fed2db814e": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S07"
+    },
+    "52cbc316517936864470c825": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S08"
+    },
     "52ef6c853e784285a5ccb5e9": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S12"
@@ -24100,6 +24337,10 @@
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S02"
     },
+    "773614354182c7f9c9881398": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S03"
+    },
     "7757707bd1af410f80b1b1e1": {
       "date": "2026-11-13",
       "fact_id": "FACT-2026-11-13-S17"
@@ -24191,6 +24432,10 @@
     "7c70d694badb8c519a074652": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S12"
+    },
+    "7c8b0bf67d05a7b22c9d4736": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S05"
     },
     "7d3458da2e6f79e7c8baec47": {
       "date": "2026-10-23",
@@ -24672,6 +24917,10 @@
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S14"
     },
+    "9799ecd888497873e76bc721": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S04"
+    },
     "986c545295a910d5387d71a2": {
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S06"
@@ -25088,6 +25337,10 @@
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S03"
     },
+    "aeaebd7b22a34c9e0e0e7186": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S10"
+    },
     "aed63ee8707746ef115a23fdb7683a23ab2e6191": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S10"
@@ -25095,6 +25348,10 @@
     "aedd38c929963c3211977c74": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S19"
+    },
+    "aee7a567257f3c4331d5f348": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S02"
     },
     "af0ebc1512ff0a4079433029c8ed6cd184b778a5": {
       "date": "2026-09-24",
@@ -25543,6 +25800,10 @@
     "c482e75f8916471ff64e259f": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S10"
+    },
+    "c52af8d01583eed01b81a34c": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S09"
     },
     "c56a3fa47ca179770af818e1": {
       "date": "2026-11-25",
@@ -26399,6 +26660,10 @@
     "f4c2e095705eadc0a502a8c7": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S03"
+    },
+    "f4fef027a353ee31e1c9c67e": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S01"
     },
     "f507849580c28ac6fb85da7a": {
       "date": "2026-10-17",
@@ -28817,6 +29082,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-27",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-06T09:41:12.990536+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
