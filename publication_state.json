@@ -16061,6 +16061,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-28": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-28-S01",
+            "FACT-2026-11-28-S02",
+            "FACT-2026-11-28-S03",
+            "FACT-2026-11-28-S04",
+            "FACT-2026-11-28-S05",
+            "FACT-2026-11-28-S06",
+            "FACT-2026-11-28-S07",
+            "FACT-2026-11-28-S08",
+            "FACT-2026-11-28-S09",
+            "FACT-2026-11-28-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-07T10:45:50.455439+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-07T10:42:53.311593+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-28-S01": {
+          "batch": 1,
+          "claim_key": "b8fd658b5115664c6ed0c44e",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:A_Growth_Spurt_for_Home_Reef_(153941_-_20250202_lrg).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1345,
+          "published_at": "2026-12-07T10:43:23.328918+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S02": {
+          "batch": 1,
+          "claim_key": "938fac47e9f91d514c3e8a9e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PIA17046_-_Voyager_1_Goes_Interstellar.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1346,
+          "published_at": "2026-12-07T10:44:10.032999+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S03": {
+          "batch": 1,
+          "claim_key": "95032b66d26f42c5c31e2172",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hippocampus.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1347,
+          "published_at": "2026-12-07T10:44:15.549815+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S04": {
+          "batch": 1,
+          "claim_key": "f7511735824fa458dd6bea54",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Modafinil_Improves_Episodic_Memory_Cognition_in_Patients_With_Remitted_Depression.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1348,
+          "published_at": "2026-12-07T10:44:18.696374+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S05": {
+          "batch": 1,
+          "claim_key": "300885bcc3bd08c547d3b427",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Blue_Whale_population,_Pengo.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1349,
+          "published_at": "2026-12-07T10:44:22.514233+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S06": {
+          "batch": 1,
+          "claim_key": "ead33619703e2418543d10f8",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Tectonic_plates_boundaries_World_map_Wt_180degE_centered-en.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1350,
+          "published_at": "2026-12-07T10:45:30.162020+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S07": {
+          "batch": 1,
+          "claim_key": "cc4e8a0c045b17352a3036e0",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:1778_in_Georgia_(U.S._state)",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1351,
+          "published_at": "2026-12-07T10:45:37.477126+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S08": {
+          "batch": 1,
+          "claim_key": "0f56fde07dffde73b84ab9fa",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:LED_label.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1352,
+          "published_at": "2026-12-07T10:45:42.504752+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S09": {
+          "batch": 1,
+          "claim_key": "dd7403c70e8fab8dd0435dda",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ton618.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1353,
+          "published_at": "2026-12-07T10:45:46.778898+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S10": {
+          "batch": 1,
+          "claim_key": "2dddba28083964b83d80ac12",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1354,
+          "published_at": "2026-12-07T10:45:50.429034+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -22288,6 +22423,96 @@
       "score": 20,
       "source_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg/1280px-Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S01": {
+      "cached_at": "2026-12-07T10:43:21.948495+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S01.jpg",
+      "query": "volcanic eruption within a tectonic plate interior",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_Growth_Spurt_for_Home_Reef_(153941_-_20250202_lrg).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/A_Growth_Spurt_for_Home_Reef_%28153941_-_20250202_lrg%29.jpg/1280px-A_Growth_Spurt_for_Home_Reef_%28153941_-_20250202_lrg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S02": {
+      "cached_at": "2026-12-07T10:44:08.503909+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S02.jpg",
+      "query": "Voyager 1 spacecraft traveling beyond the solar system",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PIA17046_-_Voyager_1_Goes_Interstellar.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/PIA17046_-_Voyager_1_Goes_Interstellar.jpg/1280px-PIA17046_-_Voyager_1_Goes_Interstellar.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S03": {
+      "cached_at": "2026-12-07T10:44:14.204800+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S03.jpg",
+      "query": "illustration of the hippocampus within the human brain, highlighting its location in the medial temporal lobe",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hippocampus.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hippocampus.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-28-S04": {
+      "cached_at": "2026-12-07T10:44:17.498658+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S04.jpg",
+      "query": "illustration of episodic memory showing a person recalling a specific event",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Modafinil_Improves_Episodic_Memory_Cognition_in_Patients_With_Remitted_Depression.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Modafinil_Improves_Episodic_Memory_Cognition_in_Patients_With_Remitted_Depression.jpg/1280px-Modafinil_Improves_Episodic_Memory_Cognition_in_Patients_With_Remitted_Depression.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S05": {
+      "cached_at": "2026-12-07T10:44:21.093462+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S05.jpg",
+      "query": "blue whale pregnant gestation",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blue_Whale_population,_Pengo.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Blue_Whale_population%2C_Pengo.svg/1280px-Blue_Whale_population%2C_Pengo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S06": {
+      "cached_at": "2026-12-07T10:45:28.570310+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S06.jpg",
+      "query": "Dynamic Planet map showing Earth's physiographic features, volcanoes, earthquake epicenters, impact craters, and tectonic plate movements",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tectonic_plates_boundaries_World_map_Wt_180degE_centered-en.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tectonic_plates_boundaries_World_map_Wt_180degE_centered-en.svg/1280px-Tectonic_plates_boundaries_World_map_Wt_180degE_centered-en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S07": {
+      "cached_at": "2026-12-07T10:45:36.091237+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S07.jpg",
+      "query": "historical United States state-issued coins during the Articles of Confederation era",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:1778_in_Georgia_(U.S._state)",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/ISS006-E-25158_-_View_of_The_State_of_Georgia.jpg/1280px-ISS006-E-25158_-_View_of_The_State_of_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S08": {
+      "cached_at": "2026-12-07T10:45:41.128583+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S08.jpg",
+      "query": "close-up of a tiny LED less than one square millimeter in size",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:LED_label.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/LED_label.jpg/960px-LED_label.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S09": {
+      "cached_at": "2026-12-07T10:45:45.507908+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S09.jpg",
+      "query": "TON 618 black hole",
+      "score": 40,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ton618.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ton618.png/1280px-Ton618.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S10": {
+      "cached_at": "2026-12-07T10:45:49.115977+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S10.jpg",
+      "query": "Mixtec Codex Vindobonensis illustration showing the Primordial Twins",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png/1280px-Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -22538,6 +22763,10 @@
     "0f5679de7ca23a5a6b855eb6": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S01"
+    },
+    "0f56fde07dffde73b84ab9fa": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S08"
     },
     "0f5e02e0f829dcc92e27755b": {
       "date": "2026-11-04",
@@ -23095,6 +23324,10 @@
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S16"
     },
+    "2dddba28083964b83d80ac12": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S10"
+    },
     "2ef0c4560d088f9bed27038b": {
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S15"
@@ -23122,6 +23355,10 @@
     "2ff501c5705824275a6ed277": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S05"
+    },
+    "300885bcc3bd08c547d3b427": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S05"
     },
     "30b0900017f674ead29ff767": {
       "date": "2026-10-04",
@@ -25051,6 +25288,10 @@
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S08"
     },
+    "938fac47e9f91d514c3e8a9e": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S02"
+    },
     "93c389074f171949b441e9a7": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S03"
@@ -25102,6 +25343,10 @@
     "94a7a9209b87507bf42e45ce": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S08"
+    },
+    "95032b66d26f42c5c31e2172": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S03"
     },
     "9512fc2cc8b42de4862e6e2a": {
       "date": "2026-10-28",
@@ -25799,6 +26044,10 @@
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S05"
     },
+    "b8fd658b5115664c6ed0c44e": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S01"
+    },
     "b91b8b1569b6e6ab1f142025": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S02"
@@ -26159,6 +26408,10 @@
       "date": "2026-11-26",
       "fact_id": "FACT-2026-11-26-S07"
     },
+    "cc4e8a0c045b17352a3036e0": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S07"
+    },
     "ccce54acdf5164a4f28524c0": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S07"
@@ -26483,6 +26736,10 @@
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S05"
     },
+    "dd7403c70e8fab8dd0435dda": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S09"
+    },
     "dd796456a5f3fee4b272cabc": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S15"
@@ -26751,6 +27008,10 @@
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S08"
     },
+    "ead33619703e2418543d10f8": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S06"
+    },
     "eaf6da6b00806c9b81d310f6": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S08"
@@ -26978,6 +27239,10 @@
     "f74c3e89fdaf920ee3344b01": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S16"
+    },
+    "f7511735824fa458dd6bea54": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S04"
     },
     "f7630601e9d17486286f9190": {
       "date": "2026-11-12",
@@ -29364,6 +29629,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-28",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-07T10:45:50.455457+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
