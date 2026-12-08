@@ -15947,6 +15947,25 @@
           "published_count": 10,
           "started_at": "2026-12-06T09:38:12.779501+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-27-S11",
+            "FACT-2026-11-27-S12",
+            "FACT-2026-11-27-S13",
+            "FACT-2026-11-27-S14",
+            "FACT-2026-11-27-S15",
+            "FACT-2026-11-27-S16",
+            "FACT-2026-11-27-S17",
+            "FACT-2026-11-27-S18",
+            "FACT-2026-11-27-S19",
+            "FACT-2026-11-27-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-08T00:26:37.210577+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-08T00:24:33.030942+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -16057,6 +16076,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1334,
           "published_at": "2026-12-06T09:41:12.963902+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S11": {
+          "batch": 2,
+          "claim_key": "6fb3a55af14185d371326df2",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Arles",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1355,
+          "published_at": "2026-12-08T00:24:43.025019+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S12": {
+          "batch": 2,
+          "claim_key": "da0778f4221b33dcfae70a50",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Two_Ponds_Wildlife_Refuge_Sunrise_(16341912725).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1356,
+          "published_at": "2026-12-08T00:24:49.485532+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S13": {
+          "batch": 2,
+          "claim_key": "f74fcc345b7015747e28d7e7",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Roman_Coin,_Albrighton_Hoard_Coin_11_(FindID_901509-1103567).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1357,
+          "published_at": "2026-12-08T00:24:53.362250+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S14": {
+          "batch": 2,
+          "claim_key": "5096c7f30c73c8af2783e012",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Fitch_Steamboat-JSG.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1358,
+          "published_at": "2026-12-08T00:24:57.432046+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S15": {
+          "batch": 2,
+          "claim_key": "b3ed80227a2cd32944b8851c",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Map_of_the_world_by_the_US_Gov_as_of_2016_no_legend.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1359,
+          "published_at": "2026-12-08T00:25:03.597893+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S16": {
+          "batch": 2,
+          "claim_key": "b85f609a1c39257090bc2664",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Maya_artefacts",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1360,
+          "published_at": "2026-12-08T00:25:13.359711+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S17": {
+          "batch": 2,
+          "claim_key": "9f827c57260dcae52523a7f9",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Cetaceans_of_the_Channel_Islands_National_Marine_Sanctuary_-_prepared_for_National_Oceanic_and_Atmospheric_Administration,_Channel_Islands_National_Marine_Sanctuary_and_NOAA,_National_Marine_Fisheries_(20580125122).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1361,
+          "published_at": "2026-12-08T00:25:39.278537+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S18": {
+          "batch": 2,
+          "claim_key": "1b53c74bb4e67da22327cf77",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:God_K_K%27awiil.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1362,
+          "published_at": "2026-12-08T00:25:44.497671+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S19": {
+          "batch": 2,
+          "claim_key": "fc3c36496b2e8e4cf2db6af3",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Circular_flow_of_income_and_expenditure.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1363,
+          "published_at": "2026-12-08T00:26:30.813490+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-27-S20": {
+          "batch": 2,
+          "claim_key": "c6df4a05d77a8020a4c55b35",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jefferson_fish_pond_at_Monticello.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1364,
+          "published_at": "2026-12-08T00:26:37.190686+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -22424,6 +22553,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg/1280px-Mayan_-_Dwarf_Figurine_-_Walters_20092036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-11-27-S11": {
+      "cached_at": "2026-12-08T00:24:41.199572+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S11.jpg",
+      "query": "Jeanne Calment nursing home Arles 1997",
+      "score": -16,
+      "source_page": "https://commons.wikimedia.org/wiki/Arles",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2360.Blick_vom_Ufer_der_Rhone_auf_Arles-Provence.JPG/1280px-2360.Blick_vom_Ufer_der_Rhone_auf_Arles-Provence.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S12": {
+      "cached_at": "2026-12-08T00:24:47.652439+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S12.jpg",
+      "query": "sunlight illuminating a natural landscape",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Two_Ponds_Wildlife_Refuge_Sunrise_(16341912725).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Two_Ponds_Wildlife_Refuge_Sunrise_%2816341912725%29.jpg/1280px-Two_Ponds_Wildlife_Refuge_Sunrise_%2816341912725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S13": {
+      "cached_at": "2026-12-08T00:24:51.706535+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S13.jpg",
+      "query": "first circulating copper cents minted by US Mint",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Roman_Coin,_Albrighton_Hoard_Coin_11_(FindID_901509-1103567).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Roman_Coin%2C_Albrighton_Hoard_Coin_11_%28FindID_901509-1103567%29.jpg/1280px-Roman_Coin%2C_Albrighton_Hoard_Coin_11_%28FindID_901509-1103567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S14": {
+      "cached_at": "2026-12-08T00:24:55.653577+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S14.jpg",
+      "query": "John Fitch and James Rumsey early steam-powered boat designs",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fitch_Steamboat-JSG.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Fitch_Steamboat-JSG.jpg/1280px-Fitch_Steamboat-JSG.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S15": {
+      "cached_at": "2026-12-08T00:25:01.905753+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S15.jpg",
+      "query": "25-by-18 inch USGS outline map showing national boundaries and country names",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Map_of_the_world_by_the_US_Gov_as_of_2016_no_legend.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Map_of_the_world_by_the_US_Gov_as_of_2016_no_legend.svg/1280px-Map_of_the_world_by_the_US_Gov_as_of_2016_no_legend.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S16": {
+      "cached_at": "2026-12-08T00:25:11.532914+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S16.jpg",
+      "query": "Maya shell cup with six engraved hieroglyphs, AD 200-400",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Maya_artefacts",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/El_Castillo%2C_Chich%C3%A9n_Itz%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-27-S17": {
+      "cached_at": "2026-12-08T00:25:37.249227+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S17.jpg",
+      "query": "NOAA National Ocean Service ocean facts illustration",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cetaceans_of_the_Channel_Islands_National_Marine_Sanctuary_-_prepared_for_National_Oceanic_and_Atmospheric_Administration,_Channel_Islands_National_Marine_Sanctuary_and_NOAA,_National_Marine_Fisheries_(20580125122).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cetaceans_of_the_Channel_Islands_National_Marine_Sanctuary_-_prepared_for_National_Oceanic_and_Atmospheric_Administration%2C_Channel_Islands_National_Marine_Sanctuary_and_NOAA%2C_National_Marine_Fisheries_%2820580125122%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-27-S18": {
+      "cached_at": "2026-12-08T00:25:42.615894+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S18.jpg",
+      "query": "Maya underworld serpent illustration with open mouth",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:God_K_K%27awiil.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/God_K_K%27awiil.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-27-S19": {
+      "cached_at": "2026-12-08T00:26:29.352174+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S19.jpg",
+      "query": "illustration of revenue concept, showing money flow from sales to a company",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Circular_flow_of_income_and_expenditure.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Circular_flow_of_income_and_expenditure.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-27-S20": {
+      "cached_at": "2026-12-08T00:26:35.312140+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-27-S20.jpg",
+      "query": "Monticello kitchen enslaved workers ledger livestock products",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jefferson_fish_pond_at_Monticello.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jefferson_fish_pond_at_Monticello.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
     "FACT-2026-11-28-S01": {
       "cached_at": "2026-12-07T10:43:21.948495+00:00",
       "credit": "Wikimedia Commons",
@@ -23015,6 +23234,10 @@
     "1b0ae1be9cb9069da1cab35e": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S20"
+    },
+    "1b53c74bb4e67da22327cf77": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S18"
     },
     "1b79456b5666c84111b54cd7": {
       "date": "2026-10-01",
@@ -23924,6 +24147,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S11"
     },
+    "5096c7f30c73c8af2783e012": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S14"
+    },
     "50a0c23a1cee96dc34205383": {
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S09"
@@ -24611,6 +24838,10 @@
     "6f497c2fea0f21963a7285a8": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S01"
+    },
+    "6fb3a55af14185d371326df2": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S11"
     },
     "7013e4af3dd1368dc08700f8": {
       "date": "2026-11-12",
@@ -25552,6 +25783,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S08"
     },
+    "9f827c57260dcae52523a7f9": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S17"
+    },
     "9faf089ac1953eef85cf29b9": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S04"
@@ -25904,6 +26139,10 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S19"
     },
+    "b3ed80227a2cd32944b8851c": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S15"
+    },
     "b4082df2fcaaf6ad26ae8de5": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S04"
@@ -26035,6 +26274,10 @@
     "b8273e43e091549ac4aa38187697d1e3d65df7b2": {
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S04"
+    },
+    "b85f609a1c39257090bc2664": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S16"
     },
     "b8ef883f6c7f477bf395f080": {
       "date": "2026-11-04",
@@ -26323,6 +26566,10 @@
     "c6ad26efef463a4830edea82": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S13"
+    },
+    "c6df4a05d77a8020a4c55b35": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S20"
     },
     "c6e8303887a3f18428f22207": {
       "date": "2026-11-14",
@@ -26647,6 +26894,10 @@
     "d9aff0113eddcd9e999d1894": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S10"
+    },
+    "da0778f4221b33dcfae70a50": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S12"
     },
     "da18d90caae860c21d3dac27": {
       "date": "2026-10-31",
@@ -27240,6 +27491,10 @@
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S16"
     },
+    "f74fcc345b7015747e28d7e7": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S13"
+    },
     "f7511735824fa458dd6bea54": {
       "date": "2026-11-28",
       "fact_id": "FACT-2026-11-28-S04"
@@ -27315,6 +27570,10 @@
     "fc02996fa608f5900e397a03": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S03"
+    },
+    "fc3c36496b2e8e4cf2db6af3": {
+      "date": "2026-11-27",
+      "fact_id": "FACT-2026-11-27-S19"
     },
     "fc8f121cfd56696cf5454ffbf3f965a1b200689d": {
       "date": "2026-09-24",
@@ -29645,6 +29904,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-27",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-08T00:26:37.210599+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
