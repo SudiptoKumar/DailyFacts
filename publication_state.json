@@ -16325,6 +16325,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-29": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-29-S01",
+            "FACT-2026-11-29-S02",
+            "FACT-2026-11-29-S03",
+            "FACT-2026-11-29-S04",
+            "FACT-2026-11-29-S05",
+            "FACT-2026-11-29-S06",
+            "FACT-2026-11-29-S07",
+            "FACT-2026-11-29-S08",
+            "FACT-2026-11-29-S09",
+            "FACT-2026-11-29-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-08T12:36:28.531141+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-08T12:33:21.711048+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-29-S01": {
+          "batch": 1,
+          "claim_key": "14573e341e96a5f3dfdb98ad",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hotspot(geology)-1.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1365,
+          "published_at": "2026-12-08T12:33:35.332109+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S02": {
+          "batch": 1,
+          "claim_key": "85d72a1b0a6d6d1c511ade12",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Voyager_speed_and_distance_from_Sun.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1366,
+          "published_at": "2026-12-08T12:33:40.628497+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S03": {
+          "batch": 1,
+          "claim_key": "9c8ea34078cd2387fa161b8c",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Basal_ganglia_circuits.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1367,
+          "published_at": "2026-12-08T12:34:05.479179+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S04": {
+          "batch": 1,
+          "claim_key": "5d493f32f44631acfcd6c48d",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Memory.gif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1368,
+          "published_at": "2026-12-08T12:34:11.384317+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S05": {
+          "batch": 1,
+          "claim_key": "431926890b66b012c268fafb",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_humpback_whale_and_calf_(30550424163).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1369,
+          "published_at": "2026-12-08T12:35:57.318254+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S06": {
+          "batch": 1,
+          "claim_key": "fff49641ac70010e5f5654cd",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Physical_Features_of_North_America_map_by_Tom_Patterson_v._1.01,_meters.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1370,
+          "published_at": "2026-12-08T12:36:05.851007+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S07": {
+          "batch": 1,
+          "claim_key": "f409c69afffc0e92f4f5d265",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Gallery/National_Numismatic_Collection/Coins/US",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1371,
+          "published_at": "2026-12-08T12:36:13.241485+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S08": {
+          "batch": 1,
+          "claim_key": "b6e973d198aeb2ace65ee745",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:3x_AA_to_D_battery_converter,_MY_DAY_vintage_flashlight,_Sofirn_SP36_flashlight.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1372,
+          "published_at": "2026-12-08T12:36:18.822802+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S09": {
+          "batch": 1,
+          "claim_key": "b79841fecec22ef934757a79",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Phoenix_A_compared_to_Ton_618_and_the_Orbit_of_Neptune.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1373,
+          "published_at": "2026-12-08T12:36:22.548328+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S10": {
+          "batch": 1,
+          "claim_key": "24ca929870aa8a9e13ad973f",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1374,
+          "published_at": "2026-12-08T12:36:28.505434+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -22732,6 +22867,96 @@
       "score": 12,
       "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png/1280px-Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S01": {
+      "cached_at": "2026-12-08T12:33:33.791204+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S01.jpg",
+      "query": "volcanic hotspot eruption over millions of years",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hotspot(geology)-1.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hotspot%28geology%29-1.svg/960px-Hotspot%28geology%29-1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S02": {
+      "cached_at": "2026-12-08T12:33:39.234895+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S02.jpg",
+      "query": "Voyager 2 spacecraft crossing the termination shock and moving into interstellar space",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Voyager_speed_and_distance_from_Sun.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voyager_speed_and_distance_from_Sun.svg/1280px-Voyager_speed_and_distance_from_Sun.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S03": {
+      "cached_at": "2026-12-08T12:34:03.906915+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S03.jpg",
+      "query": "illustration of basal ganglia in the human brain",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Basal_ganglia_circuits.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Basal_ganglia_circuits.svg/1280px-Basal_ganglia_circuits.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S04": {
+      "cached_at": "2026-12-08T12:34:10.062569+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S04.jpg",
+      "query": "illustration of semantic memory concept",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Memory.gif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Memory.gif/1280px-Memory.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S05": {
+      "cached_at": "2026-12-08T12:35:55.732073+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S05.jpg",
+      "query": "blue whale calf swimming in ocean during its first year",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_humpback_whale_and_calf_(30550424163).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/HIHWNMS_-_humpback_whale_and_calf_%2830550424163%29.jpg/1280px-HIHWNMS_-_humpback_whale_and_calf_%2830550424163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S06": {
+      "cached_at": "2026-12-08T12:36:04.123396+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S06.jpg",
+      "query": "illustration of a map showing color shading and relief shading",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Physical_Features_of_North_America_map_by_Tom_Patterson_v._1.01,_meters.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Physical_Features_of_North_America_map_by_Tom_Patterson_v._1.01%2C_meters.jpg/1280px-Physical_Features_of_North_America_map_by_Tom_Patterson_v._1.01%2C_meters.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S07": {
+      "cached_at": "2026-12-08T12:36:11.454401+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S07.jpg",
+      "query": "historical United States coins minted by the U.S. Mint",
+      "score": 3,
+      "source_page": "https://commons.wikimedia.org/wiki/Gallery/National_Numismatic_Collection/Coins/US",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1804_Silver_Dollar_%28Class_I%29_obverse.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-29-S08": {
+      "cached_at": "2026-12-08T12:36:17.310661+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S08.jpg",
+      "query": "LED light emitting in a specific direction, no reflectors",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:3x_AA_to_D_battery_converter,_MY_DAY_vintage_flashlight,_Sofirn_SP36_flashlight.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/3x_AA_to_D_battery_converter%2C_MY_DAY_vintage_flashlight%2C_Sofirn_SP36_flashlight.jpg/1280px-3x_AA_to_D_battery_converter%2C_MY_DAY_vintage_flashlight%2C_Sofirn_SP36_flashlight.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S09": {
+      "cached_at": "2026-12-08T12:36:21.253168+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S09.jpg",
+      "query": "TON 618 black hole",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Phoenix_A_compared_to_Ton_618_and_the_Orbit_of_Neptune.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Phoenix_A_compared_to_Ton_618_and_the_Orbit_of_Neptune.jpg/1280px-Phoenix_A_compared_to_Ton_618_and_the_Orbit_of_Neptune.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S10": {
+      "cached_at": "2026-12-08T12:36:26.977806+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S10.jpg",
+      "query": "Codex Vindobonensis illustration of Mixtec spirits of crops fire smoke forests",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png/1280px-Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -23107,6 +23332,10 @@
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S01"
     },
+    "14573e341e96a5f3dfdb98ad": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S01"
+    },
     "14ac6559cad52d8020e4991d": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S12"
@@ -23386,6 +23615,10 @@
     "248ad12ba9cff44eab1fce09": {
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S01"
+    },
+    "24ca929870aa8a9e13ad973f": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S10"
     },
     "256f5c0df8e3e55c2be45497": {
       "date": "2026-10-11",
@@ -23886,6 +24119,10 @@
     "4276775d40449b6b5402bcb9": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S05"
+    },
+    "431926890b66b012c268fafb": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S05"
     },
     "432a461bc5008f5789b7e770": {
       "date": "2026-10-24",
@@ -24450,6 +24687,10 @@
     "5d1b257c714ff151f26ab5a2": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S10"
+    },
+    "5d493f32f44631acfcd6c48d": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S04"
     },
     "5d5239a26bd2b0481f43724d": {
       "date": "2026-11-01",
@@ -25275,6 +25516,10 @@
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S03"
     },
+    "85d72a1b0a6d6d1c511ade12": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S02"
+    },
     "8611c8a0fda25b7c5337c94f": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S05"
@@ -25722,6 +25967,10 @@
     "9c8b98531ca1d5d1e6bf662e": {
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S14"
+    },
+    "9c8ea34078cd2387fa161b8c": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S03"
     },
     "9cabcc5369a18cce5a91852d": {
       "date": "2026-11-22",
@@ -26235,6 +26484,10 @@
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S18"
     },
+    "b6e973d198aeb2ace65ee745": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S08"
+    },
     "b6f73d35aa5606ccab7b44ed": {
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S01"
@@ -26262,6 +26515,10 @@
     "b7840dfb05fb34407e1aa384": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S05"
+    },
+    "b79841fecec22ef934757a79": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S09"
     },
     "b7f9ed7a0e87f33f76ca72a1": {
       "date": "2026-11-08",
@@ -27403,6 +27660,10 @@
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S19"
     },
+    "f409c69afffc0e92f4f5d265": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S07"
+    },
     "f43e620a1854f07f966a3b5b": {
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S15"
@@ -27614,6 +27875,10 @@
     "ffb47721918700d173276fc7": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S07"
+    },
+    "fff49641ac70010e5f5654cd": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S06"
     }
   },
   "runs": [
@@ -29920,6 +30185,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-29",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-08T12:36:28.531159+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
