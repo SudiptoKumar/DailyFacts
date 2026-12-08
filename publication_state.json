@@ -16211,6 +16211,25 @@
           "published_count": 10,
           "started_at": "2026-12-07T10:42:53.311593+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-28-S11",
+            "FACT-2026-11-28-S12",
+            "FACT-2026-11-28-S13",
+            "FACT-2026-11-28-S14",
+            "FACT-2026-11-28-S15",
+            "FACT-2026-11-28-S16",
+            "FACT-2026-11-28-S17",
+            "FACT-2026-11-28-S18",
+            "FACT-2026-11-28-S19",
+            "FACT-2026-11-28-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-08T22:18:23.608519+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-08T22:16:16.581417+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -16321,6 +16340,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1354,
           "published_at": "2026-12-07T10:45:50.429034+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S11": {
+          "batch": 2,
+          "claim_key": "e3160df9683b6ebd36fe377e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:JeanneCalmentaged40.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1375,
+          "published_at": "2026-12-08T22:16:26.252695+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S12": {
+          "batch": 2,
+          "claim_key": "fd64af44429aeca36cd0850c",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ruby-Throated_hummingbird_on_red_flower.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1376,
+          "published_at": "2026-12-08T22:16:33.398845+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S13": {
+          "batch": 2,
+          "claim_key": "fdf5122929c4136285e1c7a4",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Queen_size_bed_in_Wolf_Creek_Inn.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1377,
+          "published_at": "2026-12-08T22:16:37.668301+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S14": {
+          "batch": 2,
+          "claim_key": "0d6fbbf837deadd53de63a51",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ships_Through_the_Ages_-_Robert_Fulton%27s_Clermont.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1378,
+          "published_at": "2026-12-08T22:16:42.409379+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S15": {
+          "batch": 2,
+          "claim_key": "a712c49c334414850e637121",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Political_map_of_the_world,_February_1995._LOC_2011589549.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1379,
+          "published_at": "2026-12-08T22:16:49.879619+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S16": {
+          "batch": 2,
+          "claim_key": "58fc255d75da253c809bf6f9",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Veracruz_Ullamaliztli_yoke_front_NHMLA.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1380,
+          "published_at": "2026-12-08T22:16:56.311976+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S17": {
+          "batch": 2,
+          "claim_key": "377e0bb177ecb73dbb5097b7",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:North_atlantic_deep_water-de.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1381,
+          "published_at": "2026-12-08T22:17:22.639542+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S18": {
+          "batch": 2,
+          "claim_key": "d911ec4dfc4d355bfc2b122a",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Fundacion_La_Ruta_Maya_Tripod_showing_a_lord_seated_on_a_throne.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1382,
+          "published_at": "2026-12-08T22:17:30.151904+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S19": {
+          "batch": 2,
+          "claim_key": "bc89dcdc5ebce0ec54dcaea0",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Risk_in_Banking.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1383,
+          "published_at": "2026-12-08T22:17:36.140723+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-28-S20": {
+          "batch": 2,
+          "claim_key": "a6a6f8deb7101444959b064f",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Cotton_pickers_and_overseer_around_1850.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1384,
+          "published_at": "2026-12-08T22:18:23.587650+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -22868,6 +22997,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png/1280px-Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-11-28-S11": {
+      "cached_at": "2026-12-08T22:16:24.298500+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S11.jpg",
+      "query": "portrait of Jeanne Louise Calment, oldest living person in 1988",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:JeanneCalmentaged40.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/JeanneCalmentaged40.jpg/960px-JeanneCalmentaged40.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S12": {
+      "cached_at": "2026-12-08T22:16:31.650527+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S12.jpg",
+      "query": "hummingbird sipping nectar from a flower",
+      "score": 9,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ruby-Throated_hummingbird_on_red_flower.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ruby-Throated_hummingbird_on_red_flower.jpg/1280px-Ruby-Throated_hummingbird_on_red_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S13": {
+      "cached_at": "2026-12-08T22:16:35.813911+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S13.jpg",
+      "query": "early US cents larger than modern quarter",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Queen_size_bed_in_Wolf_Creek_Inn.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queen_size_bed_in_Wolf_Creek_Inn.jpg/1280px-Queen_size_bed_in_Wolf_Creek_Inn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S14": {
+      "cached_at": "2026-12-08T22:16:40.672116+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S14.jpg",
+      "query": "John Fitch early steamboat showing paddlewheels",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ships_Through_the_Ages_-_Robert_Fulton%27s_Clermont.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ships_Through_the_Ages_-_Robert_Fulton%27s_Clermont.jpg/1280px-Ships_Through_the_Ages_-_Robert_Fulton%27s_Clermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S15": {
+      "cached_at": "2026-12-08T22:16:48.082394+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S15.jpg",
+      "query": "USGS political world map 1992 CIA",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Political_map_of_the_world,_February_1995._LOC_2011589549.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Political_map_of_the_world%2C_February_1995._LOC_2011589549.jpg/1280px-Political_map_of_the_world%2C_February_1995._LOC_2011589549.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S16": {
+      "cached_at": "2026-12-08T22:16:54.569252+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S16.jpg",
+      "query": "Maya granite ballgame yoke carved as a toad, Veracruz, AD 200-400",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Veracruz_Ullamaliztli_yoke_front_NHMLA.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Veracruz_Ullamaliztli_yoke_front_NHMLA.png/1280px-Veracruz_Ullamaliztli_yoke_front_NHMLA.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S17": {
+      "cached_at": "2026-12-08T22:17:21.013289+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S17.jpg",
+      "query": "visual representation of the Atlantic Meridional Overturning Circulation (AMOC) in the Atlantic Ocean",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:North_atlantic_deep_water-de.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/North_atlantic_deep_water-de.svg/1280px-North_atlantic_deep_water-de.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S18": {
+      "cached_at": "2026-12-08T22:17:28.006023+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S18.jpg",
+      "query": "Vase with Lords in the Mouths of Serpents showing a lord seated in a serpent’s open jaws",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fundacion_La_Ruta_Maya_Tripod_showing_a_lord_seated_on_a_throne.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fundacion_La_Ruta_Maya_Tripod_showing_a_lord_seated_on_a_throne.jpg/1280px-Fundacion_La_Ruta_Maya_Tripod_showing_a_lord_seated_on_a_throne.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S19": {
+      "cached_at": "2026-12-08T22:17:34.341046+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S19.jpg",
+      "query": "financial risk concept illustration",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Risk_in_Banking.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Risk_in_Banking.jpg/960px-Risk_in_Banking.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-28-S20": {
+      "cached_at": "2026-12-08T22:18:21.465913+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-28-S20.jpg",
+      "query": "overseers' wives and enslaved people selling chickens eggs honey plantation",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cotton_pickers_and_overseer_around_1850.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cotton_pickers_and_overseer_around_1850.jpg/1280px-Cotton_pickers_and_overseer_around_1850.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
     "FACT-2026-11-29-S01": {
       "cached_at": "2026-12-08T12:33:33.791204+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -23175,6 +23394,10 @@
     "0cf491b4cffdbec3feb95452": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S03"
+    },
+    "0d6fbbf837deadd53de63a51": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S14"
     },
     "0dd34dd3ee4af520507dafd3": {
       "date": "2026-10-19",
@@ -23924,6 +24147,10 @@
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S02"
     },
+    "377e0bb177ecb73dbb5097b7": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S17"
+    },
     "379ac48c889d0ea24d722ebd": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S09"
@@ -24579,6 +24806,10 @@
     "58f18870366af901b5b0b86749fb7532ba0be1d9": {
       "date": "2026-09-28",
       "fact_id": "FACT-2026-09-28-S07"
+    },
+    "58fc255d75da253c809bf6f9": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S16"
     },
     "5969753817d869837c19ebdd": {
       "date": "2026-10-07",
@@ -26160,6 +26391,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S10"
     },
+    "a6a6f8deb7101444959b064f": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S20"
+    },
     "a6be0fa969f8f35c1f566f28": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S10"
@@ -26171,6 +26406,10 @@
     "a710bea29af143fa0ee35394": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S01"
+    },
+    "a712c49c334414850e637121": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S15"
     },
     "a73996ce14a7356bfb2e2b0f": {
       "date": "2026-10-09",
@@ -26611,6 +26850,10 @@
     "bc5730b2af895ec2ed1cac0d3e957b5ffd2279fc": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S10"
+    },
+    "bc89dcdc5ebce0ec54dcaea0": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S19"
     },
     "bcc8d16ffb8b729b60171ad2": {
       "date": "2026-10-29",
@@ -27144,6 +27387,10 @@
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S19"
     },
+    "d911ec4dfc4d355bfc2b122a": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S18"
+    },
     "d925da74fc085153180551d6": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S10"
@@ -27363,6 +27610,10 @@
     "e2ad52f6fbbef647ee38880a": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S07"
+    },
+    "e3160df9683b6ebd36fe377e": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S11"
     },
     "e32370c886cad6d8faae0abf": {
       "date": "2026-10-21",
@@ -27848,9 +28099,17 @@
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S11"
     },
+    "fd64af44429aeca36cd0850c": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S12"
+    },
     "fdcb76b11d87fa2f9ca62175": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S16"
+    },
+    "fdf5122929c4136285e1c7a4": {
+      "date": "2026-11-28",
+      "fact_id": "FACT-2026-11-28-S13"
     },
     "fe11dbc2878a22ba2f00f41f": {
       "date": "2026-10-20",
@@ -30201,6 +30460,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-28",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-08T22:18:23.608537+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
