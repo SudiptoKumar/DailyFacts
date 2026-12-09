@@ -16589,6 +16589,130 @@
           "status": "published"
         }
       }
+    },
+    "2026-11-30": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-30-S01",
+            "FACT-2026-11-30-S02",
+            "FACT-2026-11-30-S03",
+            "FACT-2026-11-30-S04",
+            "FACT-2026-11-30-S05",
+            "FACT-2026-11-30-S06",
+            "FACT-2026-11-30-S07",
+            "FACT-2026-11-30-S08",
+            "FACT-2026-11-30-S09",
+            "FACT-2026-11-30-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-09T13:56:03.223575+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-09T13:53:53.154061+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-11-30-S01": {
+          "batch": 1,
+          "claim_key": "0034e7cfbeb8479d3e916617",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ring_of_Fire_-_Feuerring.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1385,
+          "published_at": "2026-12-09T13:54:11.749431+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S03": {
+          "batch": 1,
+          "claim_key": "248b084b21e926b409f07912",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850452).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1386,
+          "published_at": "2026-12-09T13:54:18.186762+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S04": {
+          "batch": 1,
+          "claim_key": "30dd814173fc507df154b153",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:ImplicitAssociationTest.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1387,
+          "published_at": "2026-12-09T13:54:45.410242+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S05": {
+          "batch": 1,
+          "claim_key": "9255df9e6b9c8b7e9acac66f",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Lineus_longissimus",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1388,
+          "published_at": "2026-12-09T13:54:50.460676+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S06": {
+          "batch": 1,
+          "claim_key": "b6e105ef9fe01467d21817fb",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Spreading_ridges_volcanoes_map-en.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1389,
+          "published_at": "2026-12-09T13:54:55.749962+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S07": {
+          "batch": 1,
+          "claim_key": "b0ff2d43846aae131eee48ea",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Fugio_cent.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1390,
+          "published_at": "2026-12-09T13:55:49.889307+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S08": {
+          "batch": 1,
+          "claim_key": "2b0b5774a9be6d158d351b54",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Blackbody_efficacy_1000-16000K.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1391,
+          "published_at": "2026-12-09T13:55:55.558364+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S09": {
+          "batch": 1,
+          "claim_key": "0949a2f58b9960fd342595c4",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hubble_Helps_Find_Smallest_Known_Galaxy_Containing_a_Supermassive_Black_Hole_(15084150039).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1392,
+          "published_at": "2026-12-09T13:55:59.101007+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S10": {
+          "batch": 1,
+          "claim_key": "f73137d02a9ccfcbf9625960",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1393,
+          "published_at": "2026-12-09T13:56:03.207123+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -23176,12 +23300,97 @@
       "score": 14,
       "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png/1280px-Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S01": {
+      "cached_at": "2026-12-09T13:54:10.084173+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S01.jpg",
+      "query": "volcanic island chain showing age progression across a tectonic plate",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ring_of_Fire_-_Feuerring.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ring_of_Fire_-_Feuerring.jpg/1280px-Ring_of_Fire_-_Feuerring.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S03": {
+      "cached_at": "2026-12-09T13:54:16.576782+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S03.jpg",
+      "query": "microscopic illustration of a neuron",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850452).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nervous_Tissue_Spinal_Cord_Motor_Neuron_%2841850850452%29.jpg/1280px-Nervous_Tissue_Spinal_Cord_Motor_Neuron_%2841850850452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S04": {
+      "cached_at": "2026-12-09T13:54:42.099923+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S04.jpg",
+      "query": "illustration of implicit memory process",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:ImplicitAssociationTest.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/ImplicitAssociationTest.svg/1280px-ImplicitAssociationTest.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S05": {
+      "cached_at": "2026-12-09T13:54:48.347348+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S05.jpg",
+      "query": "bootlace worm Lineus longissimus",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Lineus_longissimus",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Lineus_longissimus.jpg/960px-Lineus_longissimus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S06": {
+      "cached_at": "2026-12-09T13:54:54.341106+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S06.jpg",
+      "query": "map showing over 1500 volcanoes active in the last 10,000 years",
+      "score": 7,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Spreading_ridges_volcanoes_map-en.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Spreading_ridges_volcanoes_map-en.svg/1280px-Spreading_ridges_volcanoes_map-en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S07": {
+      "cached_at": "2026-12-09T13:55:40.050186+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S07.jpg",
+      "query": "Fugio cent 1787 copper coin",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fugio_cent.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fugio_cent.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-30-S08": {
+      "cached_at": "2026-12-09T13:55:54.074170+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S08.jpg",
+      "query": "light bulb 100% efficient luminous efficacy 683 lm/W illustration",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blackbody_efficacy_1000-16000K.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Blackbody_efficacy_1000-16000K.svg/1280px-Blackbody_efficacy_1000-16000K.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S09": {
+      "cached_at": "2026-12-09T13:55:57.315000+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S09.jpg",
+      "query": "illustration of a black hole with 3.8 solar masses",
+      "score": 44,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hubble_Helps_Find_Smallest_Known_Galaxy_Containing_a_Supermassive_Black_Hole_(15084150039).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hubble_Helps_Find_Smallest_Known_Galaxy_Containing_a_Supermassive_Black_Hole_%2815084150039%29.jpg/1280px-Hubble_Helps_Find_Smallest_Known_Galaxy_Containing_a_Supermassive_Black_Hole_%2815084150039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S10": {
+      "cached_at": "2026-12-09T13:56:01.112096+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S10.jpg",
+      "query": "Codex Vindobonensis original Vienna National Library",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/God_the_Geometer.jpg/960px-God_the_Geometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
     "0034ae5b541e891ea879955e": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S09"
+    },
+    "0034e7cfbeb8479d3e916617": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S01"
     },
     "0058fc60ef5840a7d840fe4e": {
       "date": "2026-11-02",
@@ -23302,6 +23511,10 @@
     "08fd9ded508888f6c509fa37": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S18"
+    },
+    "0949a2f58b9960fd342595c4": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S09"
     },
     "0967945b5ea0ec4a9fddbd98": {
       "date": "2026-10-07",
@@ -23839,6 +24052,10 @@
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S01"
     },
+    "248b084b21e926b409f07912": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S03"
+    },
     "24ca929870aa8a9e13ad973f": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S10"
@@ -23942,6 +24159,10 @@
     "2a9f9943b07bcb5e594ee8c6": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S19"
+    },
+    "2b0b5774a9be6d158d351b54": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S08"
     },
     "2b277d652d5c4c8e776247e5": {
       "date": "2026-11-08",
@@ -24050,6 +24271,10 @@
     "30b314c5076a1681b310cb46": {
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S12"
+    },
+    "30dd814173fc507df154b153": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S04"
     },
     "30e3a7b17ddbb9af67f605ca": {
       "date": "2026-11-14",
@@ -25967,6 +26192,10 @@
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S14"
     },
+    "9255df9e6b9c8b7e9acac66f": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S05"
+    },
     "925c5f694b4cb3035cf69dda": {
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S20"
@@ -26583,6 +26812,10 @@
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S13"
     },
+    "b0ff2d43846aae131eee48ea": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S07"
+    },
     "b18f12d26a390c388c46ae33": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S02"
@@ -26722,6 +26955,10 @@
     "b6a2a07bf975dd6d3a457867": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S18"
+    },
+    "b6e105ef9fe01467d21817fb": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S06"
     },
     "b6e973d198aeb2ace65ee745": {
       "date": "2026-11-29",
@@ -27998,6 +28235,10 @@
     "f71f43ad71b08a079923798f": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S11"
+    },
+    "f73137d02a9ccfcbf9625960": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S10"
     },
     "f74c3e89fdaf920ee3344b01": {
       "date": "2026-10-06",
@@ -30476,6 +30717,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-11-30",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-09T13:56:03.223627+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
