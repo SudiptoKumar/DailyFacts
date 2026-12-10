@@ -16475,6 +16475,25 @@
           "published_count": 10,
           "started_at": "2026-12-08T12:33:21.711048+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-29-S11",
+            "FACT-2026-11-29-S12",
+            "FACT-2026-11-29-S13",
+            "FACT-2026-11-29-S14",
+            "FACT-2026-11-29-S15",
+            "FACT-2026-11-29-S16",
+            "FACT-2026-11-29-S17",
+            "FACT-2026-11-29-S18",
+            "FACT-2026-11-29-S19",
+            "FACT-2026-11-29-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-10T01:24:13.260171+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-10T01:22:09.939976+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -16585,6 +16604,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1374,
           "published_at": "2026-12-08T12:36:28.505434+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S11": {
+          "batch": 2,
+          "claim_key": "6c88bf309803e6ce7df05736",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:El_Indio_(2235_Sunset_Blvd)_(7204755386).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1394,
+          "published_at": "2026-12-10T01:22:15.882216+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S12": {
+          "batch": 2,
+          "claim_key": "1b4fffffabc2481eee257e46",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Bee_with_flower.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1395,
+          "published_at": "2026-12-10T01:22:23.817660+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S13": {
+          "batch": 2,
+          "claim_key": "1229944c4647de80a1a7c6f5",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(wreath)_(obverse).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1396,
+          "published_at": "2026-12-10T01:22:29.723284+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S14": {
+          "batch": 2,
+          "claim_key": "7cd4211334be0f01b444b5c7",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:1846_Broadside_of_the_Collect_Pond,_New_York_and_Steam_Boat_(_Five_Points_)_-_Geographicus_-_CollectPond-hutchings-1846_(cropped).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1397,
+          "published_at": "2026-12-10T01:22:34.771436+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S15": {
+          "batch": 2,
+          "claim_key": "2d3334225789b0f32ac8cb59",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Political_World_Map_(with_disputed_territories).png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1398,
+          "published_at": "2026-12-10T01:22:40.443210+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S16": {
+          "batch": 2,
+          "claim_key": "03e01c40b849600360b38b9a",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Vaso_ceremonial_maya_con_escena_mitol%C3%B3gica._600-900_d._C._Periodo_maya_cl%C3%A1sico_tard%C3%ADo._Museo_de_Am%C3%A9rica.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1399,
+          "published_at": "2026-12-10T01:22:47.537255+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S17": {
+          "batch": 2,
+          "claim_key": "00dfd59c42cf9f2110e2fe14",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Phytoplankton_-_the_foundation_of_the_oceanic_food_chain.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1400,
+          "published_at": "2026-12-10T01:23:14.053826+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S18": {
+          "batch": 2,
+          "claim_key": "3a06bea716da6ae29cc45efd",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Lidded_vessel_depicting_a_royal_ascension_(c)_spider_monkey_who_moves_the_ruler%27s_soul_to_night_sky,_Maya,_Tikal_region,_Guatemala,_Early_Classic_Period,_250-600_AD,_ceramic_-_Royal_Ontario_Museum_-_DSC04499.JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1401,
+          "published_at": "2026-12-10T01:23:21.612424+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S19": {
+          "batch": 2,
+          "claim_key": "310c9597bb7851ca4e0baf89",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:VaR_graph.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1402,
+          "published_at": "2026-12-10T01:23:26.694137+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-29-S20": {
+          "batch": 2,
+          "claim_key": "93608859fe80bfc995eb6845",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:The_land_of_sunshine;_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14778155314).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1403,
+          "published_at": "2026-12-10T01:24:13.245360+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -23301,6 +23430,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png/1280px-Codex_Vindobonensis_Mexicanus_-_Lord_4_Alligator_king_of_Monte_Alb%C3%A1n_marries_Lady_1_Death.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-11-29-S11": {
+      "cached_at": "2026-12-10T01:22:13.981107+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S11.jpg",
+      "query": "Jeanne Louise Calment 1990 film Vincent et moi",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:El_Indio_(2235_Sunset_Blvd)_(7204755386).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/El_Indio_%282235_Sunset_Blvd%29_%287204755386%29.jpg/1280px-El_Indio_%282235_Sunset_Blvd%29_%287204755386%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S12": {
+      "cached_at": "2026-12-10T01:22:22.205697+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S12.jpg",
+      "query": "bee collecting pollen on a flower",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bee_with_flower.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bee_with_flower.jpg/1280px-Bee_with_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S13": {
+      "cached_at": "2026-12-10T01:22:27.901215+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S13.jpg",
+      "query": "early 15-link chain cent and later wreath cent",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(wreath)_(obverse).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/NNC-US-1793-1C-Flowing_Hair_Cent_%28wreath%29_%28obverse%29.jpg/1280px-NNC-US-1793-1C-Flowing_Hair_Cent_%28wreath%29_%28obverse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S14": {
+      "cached_at": "2026-12-10T01:22:32.978545+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S14.jpg",
+      "query": "Fitch 1788 letter steamboat shipping costs",
+      "score": 3,
+      "source_page": "https://commons.wikimedia.org/wiki/File:1846_Broadside_of_the_Collect_Pond,_New_York_and_Steam_Boat_(_Five_Points_)_-_Geographicus_-_CollectPond-hutchings-1846_(cropped).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/1846_Broadside_of_the_Collect_Pond%2C_New_York_and_Steam_Boat_%28_Five_Points_%29_-_Geographicus_-_CollectPond-hutchings-1846_%28cropped%29.jpg/960px-1846_Broadside_of_the_Collect_Pond%2C_New_York_and_Steam_Boat_%28_Five_Points_%29_-_Geographicus_-_CollectPond-hutchings-1846_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S15": {
+      "cached_at": "2026-12-10T01:22:38.930972+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S15.jpg",
+      "query": "USGS political world map displaying political boundaries, nation names, capital cities, undetermined borders, and disputed territories",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Political_World_Map_(with_disputed_territories).png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Political_World_Map_%28with_disputed_territories%29.png/1280px-Political_World_Map_%28with_disputed_territories%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S16": {
+      "cached_at": "2026-12-10T01:22:45.902022+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S16.jpg",
+      "query": "Maya vase from the Guatemalan Highlands showing hunters with blowguns returning with a deer, pseudoglyphic glyphs",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vaso_ceremonial_maya_con_escena_mitol%C3%B3gica._600-900_d._C._Periodo_maya_cl%C3%A1sico_tard%C3%ADo._Museo_de_Am%C3%A9rica.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Vaso_ceremonial_maya_con_escena_mitol%C3%B3gica._600-900_d._C._Periodo_maya_cl%C3%A1sico_tard%C3%ADo._Museo_de_Am%C3%A9rica.jpg/1280px-Vaso_ceremonial_maya_con_escena_mitol%C3%B3gica._600-900_d._C._Periodo_maya_cl%C3%A1sico_tard%C3%ADo._Museo_de_Am%C3%A9rica.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S17": {
+      "cached_at": "2026-12-10T01:23:12.584216+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S17.jpg",
+      "query": "ocean surface with sunlight and bubbles illustrating oxygen production",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Phytoplankton_-_the_foundation_of_the_oceanic_food_chain.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Phytoplankton_-_the_foundation_of_the_oceanic_food_chain.jpg/1280px-Phytoplankton_-_the_foundation_of_the_oceanic_food_chain.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S18": {
+      "cached_at": "2026-12-10T01:23:19.559442+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S18.jpg",
+      "query": "ancient ceramic vessel depicting war and sacrifice motifs combining Teotihuacán and Maya artistic styles",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lidded_vessel_depicting_a_royal_ascension_(c)_spider_monkey_who_moves_the_ruler%27s_soul_to_night_sky,_Maya,_Tikal_region,_Guatemala,_Early_Classic_Period,_250-600_AD,_ceramic_-_Royal_Ontario_Museum_-_DSC04499.JPG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lidded_vessel_depicting_a_royal_ascension_%28c%29_spider_monkey_who_moves_the_ruler%27s_soul_to_night_sky%2C_Maya%2C_Tikal_region%2C_Guatemala%2C_Early_Classic_Period%2C_250-600_AD%2C_ceramic_-_Royal_Ontario_Museum_-_DSC04499.JPG/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-29-S19": {
+      "cached_at": "2026-12-10T01:23:25.392046+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S19.jpg",
+      "query": "illustration of risk tolerance in investing",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:VaR_graph.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/VaR_graph.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-29-S20": {
+      "cached_at": "2026-12-10T01:24:11.253403+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-29-S20.jpg",
+      "query": "historical scene overseers wives butter tallow plantation kitchen",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_land_of_sunshine;_a_handbook_of_the_resources,_products,_industries_and_climate_of_New_Mexico_(1904)_(14778155314).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_land_of_sunshine%3B_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814778155314%29.jpg/1280px-The_land_of_sunshine%3B_a_handbook_of_the_resources%2C_products%2C_industries_and_climate_of_New_Mexico_%281904%29_%2814778155314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-11-30-S01": {
       "cached_at": "2026-12-09T13:54:10.084173+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -23412,6 +23631,10 @@
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S09"
     },
+    "00dfd59c42cf9f2110e2fe14": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S17"
+    },
     "01170c2406a4522d22efcd26": {
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S19"
@@ -23451,6 +23674,10 @@
     "03a10ae3c761330d0d19a038": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S07"
+    },
+    "03e01c40b849600360b38b9a": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S16"
     },
     "03ef63e3fb2052ae06626139": {
       "date": "2026-10-05",
@@ -23720,6 +23947,10 @@
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S01"
     },
+    "1229944c4647de80a1a7c6f5": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S13"
+    },
     "1279abd9b6ec45e6082a19fb": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S04"
@@ -23899,6 +24130,10 @@
     "1b0ae1be9cb9069da1cab35e": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S20"
+    },
+    "1b4fffffabc2481eee257e46": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S12"
     },
     "1b53c74bb4e67da22327cf77": {
       "date": "2026-11-27",
@@ -24212,6 +24447,10 @@
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S02"
     },
+    "2d3334225789b0f32ac8cb59": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S15"
+    },
     "2d60e39b6b0d827c12a58366": {
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S18"
@@ -24283,6 +24522,10 @@
     "30f8e939db6f7b69ee89362b": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S15"
+    },
+    "310c9597bb7851ca4e0baf89": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S19"
     },
     "3190c98473e00ca9e66fd076": {
       "date": "2026-11-23",
@@ -24427,6 +24670,10 @@
     "39fd677a1b0715e417c45c09": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S02"
+    },
+    "3a06bea716da6ae29cc45efd": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S18"
     },
     "3a67a40e2502e1f6c45333c1": {
       "date": "2026-10-17",
@@ -25480,6 +25727,10 @@
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S07"
     },
+    "6c88bf309803e6ce7df05736": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S11"
+    },
     "6c899c483219884ea4d10313": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S13"
@@ -25823,6 +26074,10 @@
     "7c8b0bf67d05a7b22c9d4736": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S05"
+    },
+    "7cd4211334be0f01b444b5c7": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S14"
     },
     "7d3458da2e6f79e7c8baec47": {
       "date": "2026-10-23",
@@ -26215,6 +26470,10 @@
     "9331b3ae373496b53711781b": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S02"
+    },
+    "93608859fe80bfc995eb6845": {
+      "date": "2026-11-29",
+      "fact_id": "FACT-2026-11-29-S20"
     },
     "936d521f0c081a24f4b3df97": {
       "date": "2026-10-26",
@@ -30733,6 +30992,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-29",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-10T01:24:13.260187+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
