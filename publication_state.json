@@ -16842,6 +16842,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-01": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-01-S01",
+            "FACT-2026-12-01-S02",
+            "FACT-2026-12-01-S03",
+            "FACT-2026-12-01-S04",
+            "FACT-2026-12-01-S05",
+            "FACT-2026-12-01-S06",
+            "FACT-2026-12-01-S07",
+            "FACT-2026-12-01-S08",
+            "FACT-2026-12-01-S09",
+            "FACT-2026-12-01-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-10T16:10:16.912844+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-10T16:07:01.499134+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-01-S01": {
+          "batch": 1,
+          "claim_key": "b356ca7b0e8357e05584bcb5",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Long_Valley_Caldera_cross_section.gif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1404,
+          "published_at": "2026-12-10T16:07:28.968284+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S02": {
+          "batch": 1,
+          "claim_key": "200f8ede4c51b0973b247be3",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/mars/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1405,
+          "published_at": "2026-12-10T16:09:11.419480+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S03": {
+          "batch": 1,
+          "claim_key": "eefc6567e221de30bb0fb567",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_K%C4%ABlauea%E2%80%99s_summit_on_July_13,_2018.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1406,
+          "published_at": "2026-12-10T16:09:19.376549+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S04": {
+          "batch": 1,
+          "claim_key": "7512a4ff867ff230c9ccabb2",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hera_HyperScout_H_image_of_Didymos_asteroid.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1407,
+          "published_at": "2026-12-10T16:09:25.058143+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S05": {
+          "batch": 1,
+          "claim_key": "3a373a41733b0df865d6c8d9",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Partial_melting_asthenosphere_ES.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1408,
+          "published_at": "2026-12-10T16:09:32.071780+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S06": {
+          "batch": 1,
+          "claim_key": "c0bff70dedd5b3a2c469ca20",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/asteroids-comets-meteors/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1409,
+          "published_at": "2026-12-10T16:09:34.269622+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S07": {
+          "batch": 1,
+          "claim_key": "7d59fe36423b4483b4964ac8",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Volcanic_Steam_Vent_Near_K%C4%ABlauea_Crater,_Hawai%CA%BBi_Volcanoes_National_Park,_Hawaii_(4529227874).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1410,
+          "published_at": "2026-12-10T16:09:38.824758+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S08": {
+          "batch": 1,
+          "claim_key": "655c0b7a8ca3d67d48898f79",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1411,
+          "published_at": "2026-12-10T16:09:42.995361+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S09": {
+          "batch": 1,
+          "claim_key": "917f227ec19c89637bd4a079",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Polypen_einer_Gorgonie.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1412,
+          "published_at": "2026-12-10T16:10:10.988887+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S10": {
+          "batch": 1,
+          "claim_key": "88cf8513f5ea017ee927849d",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Vegetation-no-legend.PNG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1413,
+          "published_at": "2026-12-10T16:10:16.882794+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -23600,6 +23735,96 @@
       "score": 21,
       "source_page": "https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/God_the_Geometer.jpg/960px-God_the_Geometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S01": {
+      "cached_at": "2026-12-10T16:07:26.996969+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S01.jpg",
+      "query": "a seismic wave diagram overlaying a volcanic magma chamber, illustrating earthquake activity affecting magma plumbing",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Long_Valley_Caldera_cross_section.gif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Long_Valley_Caldera_cross_section.gif/1280px-Long_Valley_Caldera_cross_section.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S02": {
+      "cached_at": "2026-12-10T16:09:09.732638+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S02.jpg",
+      "query": "Mars planet with highlighted rotation axis, illustrating a 24.6‑hour day",
+      "score": 24,
+      "source_page": "https://science.nasa.gov/mars/facts/",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2017/11/pia17944.jpg"
+    },
+    "FACT-2026-12-01-S03": {
+      "cached_at": "2026-12-10T16:09:17.664505+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S03.jpg",
+      "query": "Kilauea volcano summit lake depth July 2020",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_K%C4%ABlauea%E2%80%99s_summit_on_July_13,_2018.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aerial_view_of_K%C4%ABlauea%E2%80%99s_summit_on_July_13%2C_2018.jpg/1280px-Aerial_view_of_K%C4%ABlauea%E2%80%99s_summit_on_July_13%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S04": {
+      "cached_at": "2026-12-10T16:09:23.757418+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S04.jpg",
+      "query": "Didymos asteroid",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hera_HyperScout_H_image_of_Didymos_asteroid.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Hera_HyperScout_H_image_of_Didymos_asteroid.jpg/1280px-Hera_HyperScout_H_image_of_Didymos_asteroid.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S05": {
+      "cached_at": "2026-12-10T16:09:30.841634+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S05.jpg",
+      "query": "magma composition molten rock crystals dissolved gas",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Partial_melting_asthenosphere_ES.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Partial_melting_asthenosphere_ES.svg/1280px-Partial_melting_asthenosphere_ES.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S06": {
+      "cached_at": "2026-12-10T16:09:32.653739+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S06.jpg",
+      "query": "NASA Stardust spacecraft collecting comet dust, showing sample return capsule",
+      "score": 25,
+      "source_page": "https://science.nasa.gov/asteroids-comets-meteors/facts/",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/06/comet-1024x1024-1.jpg"
+    },
+    "FACT-2026-12-01-S07": {
+      "cached_at": "2026-12-10T16:09:37.139831+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S07.jpg",
+      "query": "volcano eruption vent",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Volcanic_Steam_Vent_Near_K%C4%ABlauea_Crater,_Hawai%CA%BBi_Volcanoes_National_Park,_Hawaii_(4529227874).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Volcanic_Steam_Vent_Near_K%C4%ABlauea_Crater%2C_Hawai%CA%BBi_Volcanoes_National_Park%2C_Hawaii_%284529227874%29.jpg/1280px-Volcanic_Steam_Vent_Near_K%C4%ABlauea_Crater%2C_Hawai%CA%BBi_Volcanoes_National_Park%2C_Hawaii_%284529227874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S08": {
+      "cached_at": "2026-12-10T16:09:41.590813+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S08.jpg",
+      "query": "Mercury planet close-up view",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mercury_in_color_-_Prockter07.jpg/1280px-Mercury_in_color_-_Prockter07.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S09": {
+      "cached_at": "2026-12-10T16:10:09.389519+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S09.jpg",
+      "query": "close-up of coral polyps in a reef",
+      "score": 9,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Polypen_einer_Gorgonie.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Polypen_einer_Gorgonie.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-01-S10": {
+      "cached_at": "2026-12-10T16:10:15.452924+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S10.jpg",
+      "query": "map of Earth's diverse environments and places",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vegetation-no-legend.PNG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetation-no-legend.PNG/1280px-Vegetation-no-legend.PNG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -24195,6 +24420,10 @@
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S15"
     },
+    "200f8ede4c51b0973b247be3": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S02"
+    },
     "20149cc8d0941131ab57f060d501aeb7f2090fcc": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S08"
@@ -24674,6 +24903,10 @@
     "3a06bea716da6ae29cc45efd": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S18"
+    },
+    "3a373a41733b0df865d6c8d9": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S05"
     },
     "3a67a40e2502e1f6c45333c1": {
       "date": "2026-10-17",
@@ -25595,6 +25828,10 @@
       "date": "2026-11-25",
       "fact_id": "FACT-2026-11-25-S01"
     },
+    "655c0b7a8ca3d67d48898f79": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S08"
+    },
     "6597b1091eb18ae988383c0a": {
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S12"
@@ -25931,6 +26168,10 @@
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S20"
     },
+    "7512a4ff867ff230c9ccabb2": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S04"
+    },
     "752efb1b4451f08d2b47fad3": {
       "date": "2026-11-13",
       "fact_id": "FACT-2026-11-13-S15"
@@ -26086,6 +26327,10 @@
     "7d40f084be7723524d3272cb": {
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S10"
+    },
+    "7d59fe36423b4483b4964ac8": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S07"
     },
     "7dd8ec64b55592e6e62752a05974cd1ba5cbc7dd": {
       "date": "2026-09-30",
@@ -26279,6 +26524,10 @@
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S03"
     },
+    "88cf8513f5ea017ee927849d": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S10"
+    },
     "893d1629c868d1fb63e9a0ea": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S19"
@@ -26426,6 +26675,10 @@
     "913f0e0805b3544bf826ac8d2268d9496b796b54": {
       "date": "2026-09-28",
       "fact_id": "FACT-2026-09-28-S04"
+    },
+    "917f227ec19c89637bd4a079": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S09"
     },
     "919b7bdd89844c92e7d534af": {
       "date": "2026-11-16",
@@ -27119,6 +27372,10 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S19"
     },
+    "b356ca7b0e8357e05584bcb5": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S01"
+    },
     "b3ed80227a2cd32944b8851c": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S15"
@@ -27438,6 +27695,10 @@
     "c0b5ca382acc6be98f3f48b3": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S04"
+    },
+    "c0bff70dedd5b3a2c469ca20": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S06"
     },
     "c0ff9d756a0900e0eea140cf": {
       "date": "2026-11-04",
@@ -28334,6 +28595,10 @@
     "eea5c82b45319b5c65f1a582": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S16"
+    },
+    "eefc6567e221de30bb0fb567": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S03"
     },
     "ef44ac243cab1fbd6a4dc3ff": {
       "date": "2026-10-31",
@@ -31008,6 +31273,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-01",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-10T16:10:16.912860+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
