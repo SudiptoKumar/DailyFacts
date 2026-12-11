@@ -16739,6 +16739,25 @@
           "published_count": 9,
           "started_at": "2026-12-09T13:53:53.154061+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-11-30-S11",
+            "FACT-2026-11-30-S12",
+            "FACT-2026-11-30-S13",
+            "FACT-2026-11-30-S14",
+            "FACT-2026-11-30-S15",
+            "FACT-2026-11-30-S16",
+            "FACT-2026-11-30-S17",
+            "FACT-2026-11-30-S18",
+            "FACT-2026-11-30-S19",
+            "FACT-2026-11-30-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-11T04:17:22.644354+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-11T04:15:55.703773+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -16838,6 +16857,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1393,
           "published_at": "2026-12-09T13:56:03.207123+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S11": {
+          "batch": 2,
+          "claim_key": "63decb08cc6ca2b3b8bfb623",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1414,
+          "published_at": "2026-12-11T04:16:05.665850+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S12": {
+          "batch": 2,
+          "claim_key": "1535b2b66bc64a40e03d8a55",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Biodegradation",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1415,
+          "published_at": "2026-12-11T04:16:13.301645+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S13": {
+          "batch": 2,
+          "claim_key": "406e50d1ca86dd12a2e1adbf",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Medieval_foreign_coins_(FindID_203153).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1416,
+          "published_at": "2026-12-11T04:16:19.035346+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S14": {
+          "batch": 2,
+          "claim_key": "0d558f7c09176f186af8bff7",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:First_telegraph_office_in_Salt_Lake_City_1861_-_Bell_telephone_magazine_(1941)_(14753791974).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1417,
+          "published_at": "2026-12-11T04:16:45.251266+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S15": {
+          "batch": 2,
+          "claim_key": "b45aee8c2bf1148efa61a734",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Map_Iran_earthquakes_1990.gif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1418,
+          "published_at": "2026-12-11T04:16:53.072490+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S16": {
+          "batch": 2,
+          "claim_key": "f63fbc626c58c8009f2f2c84",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1994.12.1.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1419,
+          "published_at": "2026-12-11T04:17:00.160143+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S17": {
+          "batch": 2,
+          "claim_key": "275a9cc9ff492e268630c27d",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:A_Sea_Aswirl_With_Chlorophyll_(154699_-_pce_20250712_lrg).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1420,
+          "published_at": "2026-12-11T04:17:05.459128+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S18": {
+          "batch": 2,
+          "claim_key": "437b15216a8e2affc2ec9b9a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Exhibition_Palace_of_1878_Sydney_NSW._Burnt_down_Sept_1882_(8721332597).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1421,
+          "published_at": "2026-12-11T04:17:12.165628+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S19": {
+          "batch": 2,
+          "claim_key": "d45997fb55724f1636ef7678",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Deposit_Into_Piggy_Bank_Savings_Account_(6093700157).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1422,
+          "published_at": "2026-12-11T04:17:17.669202+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-11-30-S20": {
+          "batch": 2,
+          "claim_key": "51c01e7cf6c93c875f0c0a2c",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Life_of_Thomas_Jefferson,_with_selections_from_the_most_valuable_portions_of_his_voluminous_and_unrivalled_private_correspondence._By_B._L._Rayner_(1834)_(14775501971).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1423,
+          "published_at": "2026-12-11T04:17:22.627213+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -23736,6 +23865,87 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/God_the_Geometer.jpg/960px-God_the_Geometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-11-30-S12": {
+      "cached_at": "2026-12-11T04:16:11.571960+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S12.jpg",
+      "query": "bacteria fungi insects decomposing dead organisms",
+      "score": 3,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Biodegradation",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Slime.mold.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-30-S13": {
+      "cached_at": "2026-12-11T04:16:17.468052+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S13.jpg",
+      "query": "historical foreign coins circulating in the United States before US Mint production",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Medieval_foreign_coins_(FindID_203153).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Medieval_foreign_coins_%28FindID_203153%29.jpg/1280px-Medieval_foreign_coins_%28FindID_203153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S14": {
+      "cached_at": "2026-12-11T04:16:43.519499+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S14.jpg",
+      "query": "historical scene of horse‑delivered letters and smoke‑signal communication contrasted with early telegraph equipment",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:First_telegraph_office_in_Salt_Lake_City_1861_-_Bell_telephone_magazine_(1941)_(14753791974).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/First_telegraph_office_in_Salt_Lake_City_1861_-_Bell_telephone_magazine_%281941%29_%2814753791974%29.jpg/1280px-First_telegraph_office_in_Salt_Lake_City_1861_-_Bell_telephone_magazine_%281941%29_%2814753791974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S15": {
+      "cached_at": "2026-12-11T04:16:51.232545+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S15.jpg",
+      "query": "USGS World Seismicity Map 1979-1988",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Map_Iran_earthquakes_1990.gif",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Map_Iran_earthquakes_1990.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-11-30-S16": {
+      "cached_at": "2026-12-11T04:16:58.155372+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S16.jpg",
+      "query": "Maya vessel with human scribe and god Itzam, patron of writing",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1994.12.1.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Clevelandart_1994.12.1.jpg/960px-Clevelandart_1994.12.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S17": {
+      "cached_at": "2026-12-11T04:17:03.789317+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S17.jpg",
+      "query": "microscopic view of plankton in ocean water",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_Sea_Aswirl_With_Chlorophyll_(154699_-_pce_20250712_lrg).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/A_Sea_Aswirl_With_Chlorophyll_%28154699_-_pce_20250712_lrg%29.jpg/1280px-A_Sea_Aswirl_With_Chlorophyll_%28154699_-_pce_20250712_lrg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S18": {
+      "cached_at": "2026-12-11T04:17:10.199591+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S18.jpg",
+      "query": "Vase with Palace Scene showing a standing ruler in a throne room being dressed for a ceremony by three attendants",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Exhibition_Palace_of_1878_Sydney_NSW._Burnt_down_Sept_1882_(8721332597).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Exhibition_Palace_of_1878_Sydney_NSW._Burnt_down_Sept_1882_%288721332597%29.jpg/1280px-Exhibition_Palace_of_1878_Sydney_NSW._Burnt_down_Sept_1882_%288721332597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S19": {
+      "cached_at": "2026-12-11T04:17:16.058244+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S19.jpg",
+      "query": "piggy bank or stack of coins representing savings",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Deposit_Into_Piggy_Bank_Savings_Account_(6093700157).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Deposit_Into_Piggy_Bank_Savings_Account_%286093700157%29.jpg/1280px-Deposit_Into_Piggy_Bank_Savings_Account_%286093700157%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-11-30-S20": {
+      "cached_at": "2026-12-11T04:17:20.105751+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-11-30-S20.jpg",
+      "query": "Ursula and John Hemings collecting money from other enslaved people, Thomas Jefferson Papers",
+      "score": 8,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Life_of_Thomas_Jefferson,_with_selections_from_the_most_valuable_portions_of_his_voluminous_and_unrivalled_private_correspondence._By_B._L._Rayner_(1834)_(14775501971).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Life_of_Thomas_Jefferson%2C_with_selections_from_the_most_valuable_portions_of_his_voluminous_and_unrivalled_private_correspondence._By_B._L._Rayner_%281834%29_%2814775501971%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
     "FACT-2026-12-01-S01": {
       "cached_at": "2026-12-10T16:07:26.996969+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -24060,6 +24270,10 @@
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S03"
     },
+    "0d558f7c09176f186af8bff7": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S14"
+    },
     "0d6fbbf837deadd53de63a51": {
       "date": "2026-11-28",
       "fact_id": "FACT-2026-11-28-S14"
@@ -24251,6 +24465,10 @@
     "1523c7707c9b975875a8f986": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S08"
+    },
+    "1535b2b66bc64a40e03d8a55": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S12"
     },
     "15a3bfe91aabb3a2553eab94": {
       "date": "2026-10-29",
@@ -24555,6 +24773,10 @@
     "272d00299837d67e349f2b26364f166eaf0e10fb": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S08"
+    },
+    "275a9cc9ff492e268630c27d": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S17"
     },
     "276b2e6416be26814b109151": {
       "date": "2026-10-22",
@@ -25028,6 +25250,10 @@
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S10"
     },
+    "406e50d1ca86dd12a2e1adbf": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S13"
+    },
     "407a25e8e58d4323715e602b": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S16"
@@ -25067,6 +25293,10 @@
     "435d29278881aca3bcb6dc43": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S01"
+    },
+    "437b15216a8e2affc2ec9b9a": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S18"
     },
     "43ee474d2189efd75f02dd5a": {
       "date": "2026-10-24",
@@ -25351,6 +25581,10 @@
     "51b1f6afbad00cd6bafcc60a": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S11"
+    },
+    "51c01e7cf6c93c875f0c0a2c": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S20"
     },
     "51d918f0aa3cd74f7e52303e": {
       "date": "2026-10-27",
@@ -25787,6 +26021,10 @@
     "63d6f0d9e666e2b23b2298d8": {
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S01"
+    },
+    "63decb08cc6ca2b3b8bfb623": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S11"
     },
     "63ecb2af1a23b6393e3d28cc": {
       "date": "2026-11-19",
@@ -27412,6 +27650,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S18"
     },
+    "b45aee8c2bf1148efa61a734": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S15"
+    },
     "b4657a92618066b99ee5e899": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S18"
@@ -28059,6 +28301,10 @@
     "d4458095e25638899b340aa3": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S20"
+    },
+    "d45997fb55724f1636ef7678": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S19"
     },
     "d45af7bc35bc7c7228e6f460": {
       "date": "2026-11-13",
@@ -28735,6 +28981,10 @@
     "f61ab12c0dddf5418fe54ae3": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S06"
+    },
+    "f63fbc626c58c8009f2f2c84": {
+      "date": "2026-11-30",
+      "fact_id": "FACT-2026-11-30-S16"
     },
     "f685dc33f81ec89dfdce3dc9": {
       "date": "2026-11-06",
@@ -31289,6 +31539,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-11-30",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-11T04:17:22.644372+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
