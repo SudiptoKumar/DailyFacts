@@ -17106,6 +17106,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-02": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-02-S01",
+            "FACT-2026-12-02-S02",
+            "FACT-2026-12-02-S03",
+            "FACT-2026-12-02-S04",
+            "FACT-2026-12-02-S05",
+            "FACT-2026-12-02-S06",
+            "FACT-2026-12-02-S07",
+            "FACT-2026-12-02-S08",
+            "FACT-2026-12-02-S09",
+            "FACT-2026-12-02-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-11T17:22:52.780526+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-11T17:19:54.911616+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-02-S01": {
+          "batch": 1,
+          "claim_key": "66f039d2350745ca5c449f22",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Seismic_Swarm_in_the_Cyclades_Islands,_Greece_(Copernicus_2025-02-06).png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1424,
+          "published_at": "2026-12-11T17:21:04.002905+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S02": {
+          "batch": 1,
+          "claim_key": "33a3843325cb3c983c487b16",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jupiter_diagram.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1425,
+          "published_at": "2026-12-11T17:21:10.795794+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S03": {
+          "batch": 1,
+          "claim_key": "61872340b4eb6a75c9c98386",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Lava_Lake_Kupaianaha.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1426,
+          "published_at": "2026-12-11T17:22:23.014786+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S04": {
+          "batch": 1,
+          "claim_key": "1629d4efa3bf3b0dd95b1d67",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1427,
+          "published_at": "2026-12-11T17:22:24.775544+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S05": {
+          "batch": 1,
+          "claim_key": "670136709f2758e8c99dc635",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Volcanic_Activity_in_Hawaii_(MODIS_2020-12-24).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1428,
+          "published_at": "2026-12-11T17:22:29.038288+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S06": {
+          "batch": 1,
+          "claim_key": "8a0d28ad7a2de03a5d73cc5c",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Heatwave_in_Greece_and_Western_Republic_of_T%C3%BCrkiye_(Copernicus).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1429,
+          "published_at": "2026-12-11T17:22:33.235352+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S07": {
+          "batch": 1,
+          "claim_key": "8c1450b82478078ed87be8e5",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Kilauea,_Hawaii_by_Planet_Labs.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1430,
+          "published_at": "2026-12-11T17:22:40.078486+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S08": {
+          "batch": 1,
+          "claim_key": "6a32592612de57dee84bff82",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1431,
+          "published_at": "2026-12-11T17:22:43.185449+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S09": {
+          "batch": 1,
+          "claim_key": "c259b1d3179bbde2124a0b96",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/Category:Amblycorypha_insolita",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1432,
+          "published_at": "2026-12-11T17:22:47.103343+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S10": {
+          "batch": 1,
+          "claim_key": "d1a17a5b370c3e0eadd391df",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_-_Seismograph_Pool.JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1433,
+          "published_at": "2026-12-11T17:22:52.756477+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -24035,6 +24170,96 @@
       "score": 8,
       "source_page": "https://commons.wikimedia.org/wiki/File:Vegetation-no-legend.PNG",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetation-no-legend.PNG/1280px-Vegetation-no-legend.PNG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S01": {
+      "cached_at": "2026-12-11T17:21:02.676131+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S01.jpg",
+      "query": "seismic activity illustration",
+      "score": 12,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Seismic_Swarm_in_the_Cyclades_Islands,_Greece_(Copernicus_2025-02-06).png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Seismic_Swarm_in_the_Cyclades_Islands%2C_Greece_%28Copernicus_2025-02-06%29.png/1280px-Seismic_Swarm_in_the_Cyclades_Islands%2C_Greece_%28Copernicus_2025-02-06%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S02": {
+      "cached_at": "2026-12-11T17:21:09.375948+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S02.jpg",
+      "query": "Jupiter planet with gravity measurement illustration",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jupiter_diagram.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jupiter_diagram.svg/1280px-Jupiter_diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S03": {
+      "cached_at": "2026-12-11T17:22:21.468152+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S03.jpg",
+      "query": "Kīlauea Volcano summit lake groundwater evaporation",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lava_Lake_Kupaianaha.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Lava_Lake_Kupaianaha.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-02-S04": {
+      "cached_at": "2026-12-11T17:22:23.435794+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S04.jpg",
+      "query": "Jupiter revolving around the Sun, illustrating its 12‑year orbital path",
+      "score": 28,
+      "source_page": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2024/03/jupiter-marble-pia22946-16x9-1.jpg"
+    },
+    "FACT-2026-12-02-S05": {
+      "cached_at": "2026-12-11T17:22:27.427585+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S05.jpg",
+      "query": "Halemaʻumaʻu crater water lake Kilauea summit",
+      "score": 48,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Volcanic_Activity_in_Hawaii_(MODIS_2020-12-24).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Volcanic_Activity_in_Hawaii_%28MODIS_2020-12-24%29.jpg/1280px-Volcanic_Activity_in_Hawaii_%28MODIS_2020-12-24%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S06": {
+      "cached_at": "2026-12-11T17:22:31.785032+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S06.jpg",
+      "query": "Mercury surface temperature day night extremes",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Heatwave_in_Greece_and_Western_Republic_of_T%C3%BCrkiye_(Copernicus).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Heatwave_in_Greece_and_Western_Republic_of_T%C3%BCrkiye_%28Copernicus%29.jpg/1280px-Heatwave_in_Greece_and_Western_Republic_of_T%C3%BCrkiye_%28Copernicus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S07": {
+      "cached_at": "2026-12-11T17:22:38.586696+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S07.jpg",
+      "query": "Kilauea volcano plume water vapor",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kilauea,_Hawaii_by_Planet_Labs.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kilauea%2C_Hawaii_by_Planet_Labs.jpg/1280px-Kilauea%2C_Hawaii_by_Planet_Labs.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S08": {
+      "cached_at": "2026-12-11T17:22:41.657860+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S08.jpg",
+      "query": "Ganymede moon magnetic field",
+      "score": 31,
+      "source_page": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "source_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Ganymede_from_Juno.jpeg?w=800&h=600&fit=clip"
+    },
+    "FACT-2026-12-02-S09": {
+      "cached_at": "2026-12-11T17:22:45.525314+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S09.jpg",
+      "query": "insects in Big Bend National Park",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/Category:Amblycorypha_insolita",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Round-headed_katydid_-_Flickr_-_treegrow.jpg/1280px-Round-headed_katydid_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S10": {
+      "cached_at": "2026-12-11T17:22:51.295039+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S10.jpg",
+      "query": "Yellowstone National Park volcanic landscape with geysers and seismic monitoring equipment",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_-_Seismograph_Pool.JPG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Yellowstone_National_Park_-_Seismograph_Pool.JPG/1280px-Yellowstone_National_Park_-_Seismograph_Pool.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -24489,6 +24714,10 @@
     "16273decdb751be27899fb1fc6dfd963dac7a096": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S07"
+    },
+    "1629d4efa3bf3b0dd95b1d67": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S04"
     },
     "16e258df5370726d5e2f1cfd": {
       "date": "2026-10-05",
@@ -25005,6 +25234,10 @@
     "334da577c7783bd78b64c78ea938e1957e26fb14": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S13"
+    },
+    "33a3843325cb3c983c487b16": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S02"
     },
     "33c06d27baf7db4228142ff4": {
       "date": "2026-10-12",
@@ -25970,6 +26203,10 @@
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S08"
     },
+    "61872340b4eb6a75c9c98386": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S03"
+    },
     "61c97bb33f30f4efad2d33bd": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S07"
@@ -26094,6 +26331,14 @@
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S03"
     },
+    "66f039d2350745ca5c449f22": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S01"
+    },
+    "670136709f2758e8c99dc635": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S05"
+    },
     "67b5657a948cae0688797243": {
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S12"
@@ -26133,6 +26378,10 @@
     "6a211b4567b9957793cf9c73": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S05"
+    },
+    "6a32592612de57dee84bff82": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S08"
     },
     "6a405a4e22fa7d68ffa63b95": {
       "date": "2026-10-02",
@@ -26806,6 +27055,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S06"
     },
+    "8a0d28ad7a2de03a5d73cc5c": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S06"
+    },
     "8a25517d73bf82d22df0dbca": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S07"
@@ -26845,6 +27098,10 @@
     "8c027ac853f5102c2f787eae": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S02"
+    },
+    "8c1450b82478078ed87be8e5": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S07"
     },
     "8c66f062311a4b9d77a51e71": {
       "date": "2026-11-21",
@@ -27970,6 +28227,10 @@
       "date": "2026-09-28",
       "fact_id": "FACT-2026-09-28-S10"
     },
+    "c259b1d3179bbde2124a0b96": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S09"
+    },
     "c2775bdadc380568b8d22ede": {
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S07"
@@ -28257,6 +28518,10 @@
     "d0ff1f3eb597cb9f2ba73ba1": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S18"
+    },
+    "d1a17a5b370c3e0eadd391df": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S10"
     },
     "d2097aa26635493ea81ce055": {
       "date": "2026-11-21",
@@ -31555,6 +31820,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-02",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-11T17:22:52.780538+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
