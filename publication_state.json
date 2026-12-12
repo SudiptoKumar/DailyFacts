@@ -16992,6 +16992,25 @@
           "published_count": 10,
           "started_at": "2026-12-10T16:07:01.499134+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-01-S11",
+            "FACT-2026-12-01-S12",
+            "FACT-2026-12-01-S13",
+            "FACT-2026-12-01-S14",
+            "FACT-2026-12-01-S15",
+            "FACT-2026-12-01-S16",
+            "FACT-2026-12-01-S17",
+            "FACT-2026-12-01-S18",
+            "FACT-2026-12-01-S19",
+            "FACT-2026-12-01-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-12T04:02:55.516939+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-12T04:00:17.089745+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -17102,6 +17121,116 @@
           "image_source": "Wikimedia Commons",
           "message_id": 1413,
           "published_at": "2026-12-10T16:10:16.882794+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S11": {
+          "batch": 2,
+          "claim_key": "6ec4c26a035ec9354a5b5093",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:The_diseases_of_the_genital_organs_of_domestic_animals_(1921)_(20977015181).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1434,
+          "published_at": "2026-12-12T04:00:22.783496+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S12": {
+          "batch": 2,
+          "claim_key": "a8c527650043bfa41a50fdc8",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Sandstone_formations_in_the_expansion_lands-_Petrified_Forest_National_Park_(14900368866).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1435,
+          "published_at": "2026-12-12T04:00:27.993082+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S13": {
+          "batch": 2,
+          "claim_key": "a6ff3ca6087914b746d3c18b",
+          "image_credit": "Source page",
+          "image_page": "https://guides.loc.gov/declaration-of-independence?loclr=reclnk",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1436,
+          "published_at": "2026-12-12T04:00:30.505862+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S14": {
+          "batch": 2,
+          "claim_key": "09586868c1488660b1630c21",
+          "image_credit": "Source page",
+          "image_page": "https://oceanservice.noaa.gov/facts/ocean_weather.html",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1437,
+          "published_at": "2026-12-12T04:00:52.397724+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S15": {
+          "batch": 2,
+          "claim_key": "06c92e4b9b98405f3a0c7842",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:American_Bison_hunting_action.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1438,
+          "published_at": "2026-12-12T04:01:38.453049+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S16": {
+          "batch": 2,
+          "claim_key": "1e8fd746362c9f7f775e362f",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Kirby_Bartlett_-_Women_in_Science_(51914429778).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1439,
+          "published_at": "2026-12-12T04:01:42.523836+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S17": {
+          "batch": 2,
+          "claim_key": "83bfac28c19295a6fcd9adf7",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_Cultural_Diversity_Day.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1440,
+          "published_at": "2026-12-12T04:01:46.036819+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S18": {
+          "batch": 2,
+          "claim_key": "29d932d3f664897e041543b3",
+          "image_credit": "Source page",
+          "image_page": "https://www.cdc.gov/yrbs/dstr/dietary-physical-sleep-behaviors.html",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1441,
+          "published_at": "2026-12-12T04:01:48.775798+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S19": {
+          "batch": 2,
+          "claim_key": "42a394e697f942d7a5612a2e",
+          "image_credit": "Source page",
+          "image_page": "https://www.nps.gov/yell/learn/nature/geology.htm",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1442,
+          "published_at": "2026-12-12T04:02:50.898943+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-01-S20": {
+          "batch": 2,
+          "claim_key": "d6269d393ae2181e1f40ac67",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hydrothermally_altered_volcanic_rocks_(Quaternary;_Inspiration_Point,_Grand_Canyon_of_the_Yellowstone,_Yellowstone,_Wyoming,_USA)_11_(47707668331).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1443,
+          "published_at": "2026-12-12T04:02:55.489810+00:00",
           "send_mode": "rich_photo",
           "status": "published"
         }
@@ -24171,6 +24300,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Vegetation-no-legend.PNG",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetation-no-legend.PNG/1280px-Vegetation-no-legend.PNG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-12-01-S11": {
+      "cached_at": "2026-12-12T04:00:21.354312+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S11.jpg",
+      "query": "Smithsonian mammal collection dried skins skeletons fluid-preserved carcasses",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_diseases_of_the_genital_organs_of_domestic_animals_(1921)_(20977015181).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_diseases_of_the_genital_organs_of_domestic_animals_%281921%29_%2820977015181%29.jpg/1280px-The_diseases_of_the_genital_organs_of_domestic_animals_%281921%29_%2820977015181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S12": {
+      "cached_at": "2026-12-12T04:00:26.380232+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S12.jpg",
+      "query": "Petrified Forest National Park aerial view",
+      "score": 32,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sandstone_formations_in_the_expansion_lands-_Petrified_Forest_National_Park_(14900368866).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sandstone_formations_in_the_expansion_lands-_Petrified_Forest_National_Park_%2814900368866%29.jpg/1280px-Sandstone_formations_in_the_expansion_lands-_Petrified_Forest_National_Park_%2814900368866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S13": {
+      "cached_at": "2026-12-12T04:00:29.129569+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S13.jpg",
+      "query": "Thomas Jefferson rough draft Declaration of Independence manuscript Library of Congress",
+      "score": 22,
+      "source_page": "https://guides.loc.gov/declaration-of-independence?loclr=reclnk",
+      "source_url": "https://guides.loc.gov/ld.php?screenshot=jeiddj.png&size=facebook&cb=1797048028"
+    },
+    "FACT-2026-12-01-S14": {
+      "cached_at": "2026-12-12T04:00:51.178565+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S14.jpg",
+      "query": "ocean climate weather patterns",
+      "score": 16,
+      "source_page": "https://oceanservice.noaa.gov/facts/ocean_weather.html",
+      "source_url": "https://oceanservice.noaa.gov/apple-icon-144x144.png"
+    },
+    "FACT-2026-12-01-S15": {
+      "cached_at": "2026-12-12T04:01:36.961545+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S15.jpg",
+      "query": "historic photograph of a small herd of wild bison on the Great Plains, late 1800s",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:American_Bison_hunting_action.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/American_Bison_hunting_action.jpg/1280px-American_Bison_hunting_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S16": {
+      "cached_at": "2026-12-12T04:01:41.080997+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S16.jpg",
+      "query": "tide pool ecosystem",
+      "score": 27,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kirby_Bartlett_-_Women_in_Science_(51914429778).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kirby_Bartlett_-_Women_in_Science_%2851914429778%29.jpg/1280px-Kirby_Bartlett_-_Women_in_Science_%2851914429778%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S17": {
+      "cached_at": "2026-12-12T04:01:44.496095+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S17.jpg",
+      "query": "ancient Near East art and artifacts",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_Cultural_Diversity_Day.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flickr_-_DVIDSHUB_-_Cultural_Diversity_Day.jpg/1280px-Flickr_-_DVIDSHUB_-_Cultural_Diversity_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-01-S18": {
+      "cached_at": "2026-12-12T04:01:47.378765+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S18.jpg",
+      "query": "high school students playing sports team",
+      "score": 42,
+      "source_page": "https://www.cdc.gov/yrbs/dstr/dietary-physical-sleep-behaviors.html",
+      "source_url": "https://www.cdc.gov/yrbs/media/images/2025/01/YRBS_DSTR_Web_1920x1080.jpg?_=31096"
+    },
+    "FACT-2026-12-01-S19": {
+      "cached_at": "2026-12-12T04:02:49.416159+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S19.jpg",
+      "query": "continental crust granitic rocks contrasted with oceanic basaltic crust",
+      "score": 23,
+      "source_page": "https://www.nps.gov/yell/learn/nature/geology.htm",
+      "source_url": "https://www.nps.gov/yell/learn/nature/images/17879_glacial_1.jpg"
+    },
+    "FACT-2026-12-01-S20": {
+      "cached_at": "2026-12-12T04:02:54.015837+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-01-S20.jpg",
+      "query": "Yellowstone National Park hydrothermal features and geysers",
+      "score": 33,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hydrothermally_altered_volcanic_rocks_(Quaternary;_Inspiration_Point,_Grand_Canyon_of_the_Yellowstone,_Yellowstone,_Wyoming,_USA)_11_(47707668331).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hydrothermally_altered_volcanic_rocks_%28Quaternary%3B_Inspiration_Point%2C_Grand_Canyon_of_the_Yellowstone%2C_Yellowstone%2C_Wyoming%2C_USA%29_11_%2847707668331%29.jpg/1280px-Hydrothermally_altered_volcanic_rocks_%28Quaternary%3B_Inspiration_Point%2C_Grand_Canyon_of_the_Yellowstone%2C_Yellowstone%2C_Wyoming%2C_USA%29_11_%2847707668331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-02-S01": {
       "cached_at": "2026-12-11T17:21:02.676131+00:00",
       "credit": "Wikimedia Commons via Exa",
@@ -24375,6 +24594,10 @@
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S06"
     },
+    "06c92e4b9b98405f3a0c7842": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S15"
+    },
     "0792a5b8c0bf282b27080a33": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S07"
@@ -24402,6 +24625,10 @@
     "0949a2f58b9960fd342595c4": {
       "date": "2026-11-30",
       "fact_id": "FACT-2026-11-30-S09"
+    },
+    "09586868c1488660b1630c21": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S14"
     },
     "0967945b5ea0ec4a9fddbd98": {
       "date": "2026-10-07",
@@ -24851,6 +25078,10 @@
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S06"
     },
+    "1e8fd746362c9f7f775e362f": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S16"
+    },
     "1ee2a91b2a9f37aca57448c087380e4f444faaf9": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S12"
@@ -25066,6 +25297,10 @@
     "29d3de10257a808a918a46b8": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S10"
+    },
+    "29d932d3f664897e041543b3": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S18"
     },
     "2a4b45833b4c849c8f20df78": {
       "date": "2026-11-09",
@@ -25510,6 +25745,10 @@
     "4276775d40449b6b5402bcb9": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S05"
+    },
+    "42a394e697f942d7a5612a2e": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S19"
     },
     "431926890b66b012c268fafb": {
       "date": "2026-11-29",
@@ -26495,6 +26734,10 @@
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S17"
     },
+    "6ec4c26a035ec9354a5b5093": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S11"
+    },
     "6f23b6bc41c8ee843dec2260": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S01"
@@ -26934,6 +27177,10 @@
     "83ba6f46726322ea4bb8cfed": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S13"
+    },
+    "83bfac28c19295a6fcd9adf7": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S17"
     },
     "841b4c0e518c594975e06fa8": {
       "date": "2026-11-03",
@@ -27639,6 +27886,10 @@
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S15"
     },
+    "a6ff3ca6087914b746d3c18b": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S13"
+    },
     "a710bea29af143fa0ee35394": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S01"
@@ -27682,6 +27933,10 @@
     "a8a7e367c63143d9c88582ee": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S03"
+    },
+    "a8c527650043bfa41a50fdc8": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S12"
     },
     "a9039f2dfbfe686a4c6020eb": {
       "date": "2026-11-25",
@@ -28610,6 +28865,10 @@
     "d6166bfc138a8ad925098c1f": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S16"
+    },
+    "d6269d393ae2181e1f40ac67": {
+      "date": "2026-12-01",
+      "fact_id": "FACT-2026-12-01-S20"
     },
     "d64e7ac383606b2ee5aedbd9": {
       "date": "2026-10-04",
@@ -31836,6 +32095,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-01",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-12T04:02:55.516954+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
