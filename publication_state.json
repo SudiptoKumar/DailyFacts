@@ -17370,6 +17370,130 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-03": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-03-S01",
+            "FACT-2026-12-03-S02",
+            "FACT-2026-12-03-S03",
+            "FACT-2026-12-03-S04",
+            "FACT-2026-12-03-S05",
+            "FACT-2026-12-03-S06",
+            "FACT-2026-12-03-S07",
+            "FACT-2026-12-03-S08",
+            "FACT-2026-12-03-S09",
+            "FACT-2026-12-03-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-12T16:16:36.276324+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-12T16:13:54.626740+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-03-S01": {
+          "batch": 1,
+          "claim_key": "1ad48d628e220314289dbc71",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dimorphos_from_DART_aprox._3_sec_before_impact.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1444,
+          "published_at": "2026-12-12T16:13:59.922476+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S02": {
+          "batch": 1,
+          "claim_key": "e4e36d6bede1a292222c6d27",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jupiter_(b03).tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1445,
+          "published_at": "2026-12-12T16:14:05.519006+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S03": {
+          "batch": 1,
+          "claim_key": "a1791c93938eb4952496e99a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1446,
+          "published_at": "2026-12-12T16:14:29.871916+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S04": {
+          "batch": 1,
+          "claim_key": "c0b55cd6c12c400dd6e1fe40",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:United_States_Statutes_at_Large_Volume_61_Part_2.djvu",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1447,
+          "published_at": "2026-12-12T16:14:34.387009+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S05": {
+          "batch": 1,
+          "claim_key": "8d4c489d1dcdba203f021641",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/mercury/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1448,
+          "published_at": "2026-12-12T16:15:17.080925+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S06": {
+          "batch": 1,
+          "claim_key": "54466ce400fb297c486e3d07",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1449,
+          "published_at": "2026-12-12T16:16:21.866629+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S08": {
+          "batch": 1,
+          "claim_key": "5fe063763ccfa40a22a85d86",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1450,
+          "published_at": "2026-12-12T16:16:26.640915+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S09": {
+          "batch": 1,
+          "claim_key": "db4573dba39ff2e22bd21e07",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1451,
+          "published_at": "2026-12-12T16:16:30.365549+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S10": {
+          "batch": 1,
+          "claim_key": "5e317c09e7ad82da20965019",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1452,
+          "published_at": "2026-12-12T16:16:36.256406+00:00",
+          "send_mode": "card",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -24479,6 +24603,42 @@
       "score": 15,
       "source_page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_-_Seismograph_Pool.JPG",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Yellowstone_National_Park_-_Seismograph_Pool.JPG/1280px-Yellowstone_National_Park_-_Seismograph_Pool.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-03-S01": {
+      "cached_at": "2026-12-12T16:13:57.879829+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S01.jpg",
+      "query": "Dimorphos asteroid moonlet 160 meters",
+      "score": 29,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dimorphos_from_DART_aprox._3_sec_before_impact.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Dimorphos_from_DART_aprox._3_sec_before_impact.jpg/1280px-Dimorphos_from_DART_aprox._3_sec_before_impact.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-03-S02": {
+      "cached_at": "2026-12-12T16:14:03.484330+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S02.jpg",
+      "query": "Galileo Galilei telescope view of Ganymede 1610",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jupiter_(b03).tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jupiter_%28b03%29.tiff/lossy-page1-1280px-Jupiter_%28b03%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-03-S04": {
+      "cached_at": "2026-12-12T16:14:32.357253+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S04.jpg",
+      "query": "Library of Congress timeline Postwar United States 1945-1968",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:United_States_Statutes_at_Large_Volume_61_Part_2.djvu",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/United_States_Statutes_at_Large_Volume_61_Part_2.djvu/page1-1280px-United_States_Statutes_at_Large_Volume_61_Part_2.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-03-S05": {
+      "cached_at": "2026-12-12T16:15:15.106885+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S05.jpg",
+      "query": "Mercury planet orbit around the Sun",
+      "score": 18,
+      "source_page": "https://science.nasa.gov/mercury/facts/",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2017/10/pia15051-mercury.jpg"
     }
   },
   "published_claims": {
@@ -25021,6 +25181,10 @@
     "1abaa63bf328a56aa3567c23": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S14"
+    },
+    "1ad48d628e220314289dbc71": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S01"
     },
     "1ae79abb6b23ae312cd2d468": {
       "date": "2026-11-25",
@@ -26118,6 +26282,10 @@
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S17"
     },
+    "54466ce400fb297c486e3d07": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S06"
+    },
     "5456aa1c08afb2271380cf0c": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S15"
@@ -26366,6 +26534,10 @@
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S03"
     },
+    "5e317c09e7ad82da20965019": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S10"
+    },
     "5e4fdb2954728a7c981e8fea": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S02"
@@ -26413,6 +26585,10 @@
     "5faca912449e8a21010f6b28": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S03"
+    },
+    "5fe063763ccfa40a22a85d86": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S08"
     },
     "5feebbf2ddfbc6980e074540": {
       "date": "2026-11-13",
@@ -27374,6 +27550,10 @@
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S12"
     },
+    "8d4c489d1dcdba203f021641": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S05"
+    },
     "8db95c3f6bfcba047bbd2835": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S04"
@@ -27781,6 +27961,10 @@
     "a0d03d1515aaeb56d6aca780": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S07"
+    },
+    "a1791c93938eb4952496e99a": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S03"
     },
     "a1fd9d431e919e6cd42dcfe2": {
       "date": "2026-10-05",
@@ -28446,6 +28630,10 @@
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S05"
     },
+    "c0b55cd6c12c400dd6e1fe40": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S04"
+    },
     "c0b5ca382acc6be98f3f48b3": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S04"
@@ -28962,6 +29150,10 @@
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S15"
     },
+    "db4573dba39ff2e22bd21e07": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S09"
+    },
     "db4a28e95c0b4344863e2d9a": {
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S14"
@@ -29185,6 +29377,10 @@
     "e4d7dc246bd164fc8fb1391c": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S04"
+    },
+    "e4e36d6bede1a292222c6d27": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S02"
     },
     "e4e664146fdde4ad52929440ebb90a6a83c60eb8": {
       "date": "2026-09-27",
@@ -32111,6 +32307,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-03",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-12T16:16:36.276370+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
