@@ -17256,6 +17256,25 @@
           "published_count": 10,
           "started_at": "2026-12-11T17:19:54.911616+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-02-S11",
+            "FACT-2026-12-02-S12",
+            "FACT-2026-12-02-S13",
+            "FACT-2026-12-02-S14",
+            "FACT-2026-12-02-S15",
+            "FACT-2026-12-02-S16",
+            "FACT-2026-12-02-S17",
+            "FACT-2026-12-02-S18",
+            "FACT-2026-12-02-S19",
+            "FACT-2026-12-02-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-13T02:40:09.640951+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-13T02:38:27.666484+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -17367,6 +17386,116 @@
           "message_id": 1433,
           "published_at": "2026-12-11T17:22:52.756477+00:00",
           "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S11": {
+          "batch": 2,
+          "claim_key": "8bb6386c04ea5ed5f7a545cf",
+          "image_credit": "Source page",
+          "image_page": "https://nationalzoo.si.edu/animals/history-giant-pandas-zoo",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1453,
+          "published_at": "2026-12-13T02:38:29.538075+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S12": {
+          "batch": 2,
+          "claim_key": "ba02efb9de41fd4cc793b710",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1454,
+          "published_at": "2026-12-13T02:38:34.045129+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S13": {
+          "batch": 2,
+          "claim_key": "a9ae906fabdae4ad92b6e3b5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1455,
+          "published_at": "2026-12-13T02:38:39.085813+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S14": {
+          "batch": 2,
+          "claim_key": "4352c3cecbb99dbf6328018b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1456,
+          "published_at": "2026-12-13T02:38:42.442295+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S15": {
+          "batch": 2,
+          "claim_key": "d3cdafc73f47f016ebd0521f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1457,
+          "published_at": "2026-12-13T02:38:44.409434+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S16": {
+          "batch": 2,
+          "claim_key": "79db465fa2f825e5bdd898ee",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1458,
+          "published_at": "2026-12-13T02:39:12.784068+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S17": {
+          "batch": 2,
+          "claim_key": "3f6a755c53bf1afa4b549ab0",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_of_barley_distribution_with_cylinder_seal_impression_of_a_male_figure,_hunting_dogs,_and_boars_MET_011.alt.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1459,
+          "published_at": "2026-12-13T02:39:18.064319+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S18": {
+          "batch": 2,
+          "claim_key": "68704733fb3b462822cc6274",
+          "image_credit": "Source page",
+          "image_page": "https://www.cdc.gov/sleep/about/index.html",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1460,
+          "published_at": "2026-12-13T02:39:20.017244+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S19": {
+          "batch": 2,
+          "claim_key": "4e5df188d88a91f196930443",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Platycrinites_sp._%26_Pentremites_pulchellus_(fluoritized_crinoid_%26_blastoid_fossils)_(Mississippian;_near_Cave-in-Rock,_Illinois,_USA)_(35974990995).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1461,
+          "published_at": "2026-12-13T02:40:04.959294+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-02-S20": {
+          "batch": 2,
+          "claim_key": "5518b99304f51ef483c481b9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1462,
+          "published_at": "2026-12-13T02:40:09.609516+00:00",
+          "send_mode": "card_rich",
           "status": "published"
         }
       }
@@ -24604,6 +24733,42 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_-_Seismograph_Pool.JPG",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Yellowstone_National_Park_-_Seismograph_Pool.JPG/1280px-Yellowstone_National_Park_-_Seismograph_Pool.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     },
+    "FACT-2026-12-02-S11": {
+      "cached_at": "2026-12-13T02:38:28.256303+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S11.jpg",
+      "query": "Ling-Ling and Hsing-Hsing pandas at the Smithsonian National Zoo",
+      "score": 19,
+      "source_page": "https://nationalzoo.si.edu/animals/history-giant-pandas-zoo",
+      "source_url": "https://nationalzoo.si.edu/sites/default/files/styles/wide/public/newsroom/instagram_20091222-152mm.jpg?itok=UCAOLeSM"
+    },
+    "FACT-2026-12-02-S17": {
+      "cached_at": "2026-12-13T02:39:16.495329+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S17.jpg",
+      "query": "proto-cuneiform tablet with seal impressions administrative account of barley distribution",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_of_barley_distribution_with_cylinder_seal_impression_of_a_male_figure,_hunting_dogs,_and_boars_MET_011.alt.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cuneiform_tablet-_administrative_account_of_barley_distribution_with_cylinder_seal_impression_of_a_male_figure%2C_hunting_dogs%2C_and_boars_MET_011.alt.jpg/1280px-Cuneiform_tablet-_administrative_account_of_barley_distribution_with_cylinder_seal_impression_of_a_male_figure%2C_hunting_dogs%2C_and_boars_MET_011.alt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-02-S18": {
+      "cached_at": "2026-12-13T02:39:18.645497+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S18.jpg",
+      "query": "person sleeping peacefully, visual representation of a healthy heart and metabolism",
+      "score": 28,
+      "source_page": "https://www.cdc.gov/sleep/about/index.html",
+      "source_url": "https://www.cdc.gov/sleep/media/images/Sleep-WomanPeacefullySleeping-1217582444.jpg?_=05223"
+    },
+    "FACT-2026-12-02-S19": {
+      "cached_at": "2026-12-13T02:40:03.551229+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-02-S19.jpg",
+      "query": "fossils preserved in sedimentary rock",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Platycrinites_sp._%26_Pentremites_pulchellus_(fluoritized_crinoid_%26_blastoid_fossils)_(Mississippian;_near_Cave-in-Rock,_Illinois,_USA)_(35974990995).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Platycrinites_sp._%26_Pentremites_pulchellus_%28fluoritized_crinoid_%26_blastoid_fossils%29_%28Mississippian%3B_near_Cave-in-Rock%2C_Illinois%2C_USA%29_%2835974990995%29.jpg/1280px-Platycrinites_sp._%26_Pentremites_pulchellus_%28fluoritized_crinoid_%26_blastoid_fossils%29_%28Mississippian%3B_near_Cave-in-Rock%2C_Illinois%2C_USA%29_%2835974990995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-03-S01": {
       "cached_at": "2026-12-12T16:13:57.879829+00:00",
       "credit": "Wikimedia Commons",
@@ -25874,6 +26039,10 @@
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S03"
     },
+    "3f6a755c53bf1afa4b549ab0": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S17"
+    },
     "3fa7e3b4e858bc6331ead768": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S15"
@@ -25925,6 +26094,10 @@
     "43501077336159e01d07a84a": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S16"
+    },
+    "4352c3cecbb99dbf6328018b": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S14"
     },
     "435d29278881aca3bcb6dc43": {
       "date": "2026-10-01",
@@ -26114,6 +26287,10 @@
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S03"
     },
+    "4e5df188d88a91f196930443": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S19"
+    },
     "4e892958d0bd4626ffd2432b": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S08"
@@ -26297,6 +26474,10 @@
     "54f5b42d4f112394b48b31e1": {
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S17"
+    },
+    "5518b99304f51ef483c481b9": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S20"
     },
     "551e3486f1ddbf5bd510bec2": {
       "date": "2026-11-05",
@@ -26778,6 +26959,10 @@
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S10"
     },
+    "68704733fb3b462822cc6274": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S18"
+    },
     "692d34dc3012b977503e5656": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S09"
@@ -27166,6 +27351,10 @@
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S12"
     },
+    "79db465fa2f825e5bdd898ee": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S16"
+    },
     "7a3c36825a44a26888c281b9": {
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S06"
@@ -27517,6 +27706,10 @@
     "8b261877b5dfb327fc133dc6": {
       "date": "2026-11-25",
       "fact_id": "FACT-2026-11-25-S03"
+    },
+    "8bb6386c04ea5ed5f7a545cf": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S11"
     },
     "8c027ac853f5102c2f787eae": {
       "date": "2026-10-25",
@@ -28142,6 +28335,10 @@
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S18"
     },
+    "a9ae906fabdae4ad92b6e3b5": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S13"
+    },
     "aa0c3d927a6b6297affbe520b732c90ecc75c8c3": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S11"
@@ -28505,6 +28702,10 @@
     "b9c4683a2ff80b8c96b7e708": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S10"
+    },
+    "ba02efb9de41fd4cc793b710": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S12"
     },
     "ba1ac1f21c9e3237e3012a81": {
       "date": "2026-11-08",
@@ -28997,6 +29198,10 @@
     "d3c0c3671ef74e033cdccf59": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S09"
+    },
+    "d3cdafc73f47f016ebd0521f": {
+      "date": "2026-12-02",
+      "fact_id": "FACT-2026-12-02-S15"
     },
     "d3faa21b1063662b2a68ad7d": {
       "date": "2026-11-04",
@@ -32323,6 +32528,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-02",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-13T02:40:09.640972+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
