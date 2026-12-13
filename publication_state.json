@@ -17623,6 +17623,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-04": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-04-S01",
+            "FACT-2026-12-04-S02",
+            "FACT-2026-12-04-S03",
+            "FACT-2026-12-04-S04",
+            "FACT-2026-12-04-S05",
+            "FACT-2026-12-04-S06",
+            "FACT-2026-12-04-S07",
+            "FACT-2026-12-04-S08",
+            "FACT-2026-12-04-S09",
+            "FACT-2026-12-04-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-13T15:15:33.033434+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-13T15:12:49.463111+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-04-S01": {
+          "batch": 1,
+          "claim_key": "1ae1f3edf62541650722e4e5",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1463,
+          "published_at": "2026-12-13T15:13:14.527697+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S02": {
+          "batch": 1,
+          "claim_key": "c86a8fc3a4aae4ce6465996b",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dunlap_%26_Claypoole_original_printing_of_the_United_States_Constitution,_1787,_p._1_of_4.tif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1464,
+          "published_at": "2026-12-13T15:13:59.663864+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S03": {
+          "batch": 1,
+          "claim_key": "aa5cd200c98a0ec251edd1f1",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jupiter%27s_Aurora.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1465,
+          "published_at": "2026-12-13T15:14:04.381615+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S04": {
+          "batch": 1,
+          "claim_key": "7334d1ac746564931200431f",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dacitic_volcanic_ash_(18_May_1980_eruption_of_Mt._St._Helens,_Cascade_Range,_Washington_State,_USA;_collected_at_Yakima,_Washington,_USA).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1466,
+          "published_at": "2026-12-13T15:15:10.683680+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S05": {
+          "batch": 1,
+          "claim_key": "aaffd3ce9865a108f6321979",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1467,
+          "published_at": "2026-12-13T15:15:16.863727+00:00",
+          "send_mode": "card",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S06": {
+          "batch": 1,
+          "claim_key": "4841d9c6f952473cb25f4500",
+          "image_credit": "Source page",
+          "image_page": "https://nationalzoo.si.edu/about/history",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1468,
+          "published_at": "2026-12-13T15:15:18.969251+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S07": {
+          "batch": 1,
+          "claim_key": "efaf43076ba8dfe6bde5abc9",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/solar-system/comets/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1469,
+          "published_at": "2026-12-13T15:15:21.182856+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S08": {
+          "batch": 1,
+          "claim_key": "7bc93d5c2f27a6bc1591ff1a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1470,
+          "published_at": "2026-12-13T15:15:25.048387+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S09": {
+          "batch": 1,
+          "claim_key": "9bdd0613117428923b5b57e1",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1471,
+          "published_at": "2026-12-13T15:15:27.778642+00:00",
+          "send_mode": "card",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S10": {
+          "batch": 1,
+          "claim_key": "3b1b4f2e086833ad8ea5ee39",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1472,
+          "published_at": "2026-12-13T15:15:33.006163+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -24804,6 +24939,69 @@
       "score": 18,
       "source_page": "https://science.nasa.gov/mercury/facts/",
       "source_url": "https://science.nasa.gov/wp-content/uploads/2017/10/pia15051-mercury.jpg"
+    },
+    "FACT-2026-12-04-S01": {
+      "cached_at": "2026-12-13T15:13:12.948915+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S01.jpg",
+      "query": "Arrokoth bi-lobed contact binary",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/UltimaThule_CA06_color_20190516.png/1280px-UltimaThule_CA06_color_20190516.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-04-S02": {
+      "cached_at": "2026-12-13T15:13:57.519139+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S02.jpg",
+      "query": "John Dunlap July 4 1776 printing of the Declaration of Independence Library of Congress Rare Book and Special Collections Division",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dunlap_%26_Claypoole_original_printing_of_the_United_States_Constitution,_1787,_p._1_of_4.tif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dunlap_%26_Claypoole_original_printing_of_the_United_States_Constitution%2C_1787%2C_p._1_of_4.tif/lossy-page1-1280px-Dunlap_%26_Claypoole_original_printing_of_the_United_States_Constitution%2C_1787%2C_p._1_of_4.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-04-S03": {
+      "cached_at": "2026-12-13T15:14:02.774262+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S03.jpg",
+      "query": "glowing aurora over Ganymede's north pole, electrified gas around the moon's poles",
+      "score": 29,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jupiter%27s_Aurora.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jupiter%27s_Aurora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-04-S04": {
+      "cached_at": "2026-12-13T15:15:08.679456+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S04.jpg",
+      "query": "Mount St. Helens eruption May 18 1980",
+      "score": 35,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dacitic_volcanic_ash_(18_May_1980_eruption_of_Mt._St._Helens,_Cascade_Range,_Washington_State,_USA;_collected_at_Yakima,_Washington,_USA).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Dacitic_volcanic_ash_%2818_May_1980_eruption_of_Mt._St._Helens%2C_Cascade_Range%2C_Washington_State%2C_USA%3B_collected_at_Yakima%2C_Washington%2C_USA%29.jpg/1280px-Dacitic_volcanic_ash_%2818_May_1980_eruption_of_Mt._St._Helens%2C_Cascade_Range%2C_Washington_State%2C_USA%3B_collected_at_Yakima%2C_Washington%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-04-S06": {
+      "cached_at": "2026-12-13T15:15:17.440725+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S06.jpg",
+      "query": "historic photo of National Zoological Park 1889",
+      "score": 19,
+      "source_page": "https://nationalzoo.si.edu/about/history",
+      "source_url": "https://nationalzoo.si.edu/sites/default/files/styles/wide/public/about/bison-castle.jpg?itok=_Bhaqu1W"
+    },
+    "FACT-2026-12-04-S07": {
+      "cached_at": "2026-12-13T15:15:19.664573+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S07.jpg",
+      "query": "artist's impression of Kuiper Belt icy bodies being nudged by gravity into inner solar system, forming short-period comets",
+      "score": 30,
+      "source_page": "https://science.nasa.gov/solar-system/comets/facts/",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2023/06/comet-night-sky-16x9-1.jpg"
+    },
+    "FACT-2026-12-04-S08": {
+      "cached_at": "2026-12-13T15:15:23.211353+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S08.jpg",
+      "query": "deforestation forest clearing soil degradation desert formation greenhouse gases",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/River_is_dying.jpg/1280px-River_is_dying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -25350,6 +25548,10 @@
     "1ad48d628e220314289dbc71": {
       "date": "2026-12-03",
       "fact_id": "FACT-2026-12-03-S01"
+    },
+    "1ae1f3edf62541650722e4e5": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S01"
     },
     "1ae79abb6b23ae312cd2d468": {
       "date": "2026-11-25",
@@ -25955,6 +26157,10 @@
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S14"
     },
+    "3b1b4f2e086833ad8ea5ee39": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S10"
+    },
     "3b1f5a00643adaa2263efb5d": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S10"
@@ -26198,6 +26404,10 @@
     "483f55b9b8de6fd7f7187b20": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S11"
+    },
+    "4841d9c6f952473cb25f4500": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S06"
     },
     "4849b841d2a1a3aaec7bc0400a59ba7d8dd01a5b": {
       "date": "2026-09-28",
@@ -27191,6 +27401,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S09"
     },
+    "7334d1ac746564931200431f": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S04"
+    },
     "735ef43ce6e288b4b77ed964": {
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S19"
@@ -27394,6 +27608,10 @@
     "7b9e539bcc47954b3a54fb0d": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S04"
+    },
+    "7bc93d5c2f27a6bc1591ff1a": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S08"
     },
     "7c243b6c0b54de8b3cc42660": {
       "date": "2026-10-06",
@@ -28031,6 +28249,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S05"
     },
+    "9bdd0613117428923b5b57e1": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S09"
+    },
     "9c20c2a2966c35e6abb1caf1ad2c0c228b1393c9": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S07"
@@ -28346,6 +28568,14 @@
     "aa394fbd872c70614227fbe4": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S06"
+    },
+    "aa5cd200c98a0ec251edd1f1": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S03"
+    },
+    "aaffd3ce9865a108f6321979": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S05"
     },
     "ab7a4aff670366350b1afb9f": {
       "date": "2026-10-29",
@@ -28982,6 +29212,10 @@
     "c7cb4372051bbd337bbe59172707f878dcfe1bae": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S13"
+    },
+    "c86a8fc3a4aae4ce6465996b": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S02"
     },
     "c8965b7436102da3345fa413": {
       "date": "2026-10-02",
@@ -29786,6 +30020,10 @@
     "ef76d2a9675b152aa7ec62d0": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S18"
+    },
+    "efaf43076ba8dfe6bde5abc9": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S07"
     },
     "efc41efb8822410180d2343d": {
       "date": "2026-11-26",
@@ -32544,6 +32782,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-04",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-13T15:15:33.033453+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
