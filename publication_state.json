@@ -17520,6 +17520,25 @@
           "published_count": 9,
           "started_at": "2026-12-12T16:13:54.626740+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-03-S11",
+            "FACT-2026-12-03-S12",
+            "FACT-2026-12-03-S13",
+            "FACT-2026-12-03-S14",
+            "FACT-2026-12-03-S15",
+            "FACT-2026-12-03-S16",
+            "FACT-2026-12-03-S17",
+            "FACT-2026-12-03-S18",
+            "FACT-2026-12-03-S19",
+            "FACT-2026-12-03-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-14T02:26:00.301613+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-14T02:23:14.039005+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -17620,6 +17639,116 @@
           "message_id": 1452,
           "published_at": "2026-12-12T16:16:36.256406+00:00",
           "send_mode": "card",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S11": {
+          "batch": 2,
+          "claim_key": "27a066b54d26868707293444",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1473,
+          "published_at": "2026-12-14T02:23:18.774601+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S12": {
+          "batch": 2,
+          "claim_key": "762a9f857607e82941440047",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1474,
+          "published_at": "2026-12-14T02:23:23.762006+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S13": {
+          "batch": 2,
+          "claim_key": "e7d282ca8de28e23a8a01a1f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1475,
+          "published_at": "2026-12-14T02:23:27.352265+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S14": {
+          "batch": 2,
+          "claim_key": "a471ac0a38b20ce5ea26080f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1476,
+          "published_at": "2026-12-14T02:23:50.090961+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S15": {
+          "batch": 2,
+          "claim_key": "a688f11e3b9860bac0c28d11",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1477,
+          "published_at": "2026-12-14T02:23:52.821534+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S16": {
+          "batch": 2,
+          "claim_key": "3fe1e3143368b8a2ae184496",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hurricane_Lee_and_Tropical_Storm_Margot_Churn_Over_the_Atlantic_(NESDIS_2023-09-11_20230911_GOES16_Hurricane_Lee).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1478,
+          "published_at": "2026-12-14T02:24:38.283264+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S17": {
+          "batch": 2,
+          "claim_key": "2bb69b2933a5ac197cd038b5",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ancient_Sculptures_from_Jordan.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1479,
+          "published_at": "2026-12-14T02:24:47.311996+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S18": {
+          "batch": 2,
+          "claim_key": "f55e797c869e2a217513f146",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1480,
+          "published_at": "2026-12-14T02:24:51.577330+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S19": {
+          "batch": 2,
+          "claim_key": "3ea2c7006517e267ad53b8ea",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1481,
+          "published_at": "2026-12-14T02:24:54.132761+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-03-S20": {
+          "batch": 2,
+          "claim_key": "76a21a5f9b69a3a240c498a7",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Changes_in_annual_precipitation_and_ecosystem_stability_across_the_Amazon_forest_biome.webp",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1482,
+          "published_at": "2026-12-14T02:26:00.275495+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -24940,6 +25069,33 @@
       "source_page": "https://science.nasa.gov/mercury/facts/",
       "source_url": "https://science.nasa.gov/wp-content/uploads/2017/10/pia15051-mercury.jpg"
     },
+    "FACT-2026-12-03-S16": {
+      "cached_at": "2026-12-14T02:24:36.571198+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S16.jpg",
+      "query": "hurricane forming over tropical ocean with clouds and sea surface",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hurricane_Lee_and_Tropical_Storm_Margot_Churn_Over_the_Atlantic_(NESDIS_2023-09-11_20230911_GOES16_Hurricane_Lee).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hurricane_Lee_and_Tropical_Storm_Margot_Churn_Over_the_Atlantic_%28NESDIS_2023-09-11_20230911_GOES16_Hurricane_Lee%29.jpg/1280px-Hurricane_Lee_and_Tropical_Storm_Margot_Churn_Over_the_Atlantic_%28NESDIS_2023-09-11_20230911_GOES16_Hurricane_Lee%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-03-S17": {
+      "cached_at": "2026-12-14T02:24:45.599320+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S17.jpg",
+      "query": "ancient Near East sculpture",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ancient_Sculptures_from_Jordan.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ancient_Sculptures_from_Jordan.jpg/1280px-Ancient_Sculptures_from_Jordan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-03-S20": {
+      "cached_at": "2026-12-14T02:25:58.522305+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-03-S20.jpg",
+      "query": "Capitol Reef National Park precipitation extremes",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Changes_in_annual_precipitation_and_ecosystem_stability_across_the_Amazon_forest_biome.webp",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Changes_in_annual_precipitation_and_ecosystem_stability_across_the_Amazon_forest_biome.webp/1280px-Changes_in_annual_precipitation_and_ecosystem_stability_across_the_Amazon_forest_biome.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-04-S01": {
       "cached_at": "2026-12-13T15:13:12.948915+00:00",
       "credit": "Wikimedia Commons",
@@ -25781,6 +25937,10 @@
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S18"
     },
+    "27a066b54d26868707293444": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S11"
+    },
     "27d5908525d5431bc0e1e337": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S08"
@@ -25852,6 +26012,10 @@
     "2b395274207c882ffd590bf70e936ae908bc1b9c": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S06"
+    },
+    "2bb69b2933a5ac197cd038b5": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S17"
     },
     "2bb89f777e25e2ea76e4e23b": {
       "date": "2026-11-16",
@@ -26237,6 +26401,10 @@
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S04"
     },
+    "3ea2c7006517e267ad53b8ea": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S19"
+    },
     "3ea64bc1643373a254f4c998": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S18"
@@ -26252,6 +26420,10 @@
     "3fa7e3b4e858bc6331ead768": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S15"
+    },
+    "3fe1e3143368b8a2ae184496": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S16"
     },
     "402fd69636d182f28fad1872d27c7667a0088123": {
       "date": "2026-09-26",
@@ -27505,6 +27677,10 @@
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S09"
     },
+    "762a9f857607e82941440047": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S12"
+    },
     "76975def62b83fdf91ae61cc": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S06"
@@ -27512,6 +27688,10 @@
     "769d22e07cc03a846699e59b": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S06"
+    },
+    "76a21a5f9b69a3a240c498a7": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S20"
     },
     "76c279d6c4e25f0fd547a47e": {
       "date": "2026-10-03",
@@ -28433,6 +28613,10 @@
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S17"
     },
+    "a471ac0a38b20ce5ea26080f": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S14"
+    },
     "a48166b56492eb5c1e9086ba": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S20"
@@ -28468,6 +28652,10 @@
     "a654b53d305407f6884e417e": {
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S07"
+    },
+    "a688f11e3b9860bac0c28d11": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S15"
     },
     "a6a11e3d2624122d4472a866": {
       "date": "2026-10-02",
@@ -29873,6 +30061,10 @@
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S08"
     },
+    "e7d282ca8de28e23a8a01a1f": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S13"
+    },
     "e8213417f9ca4827f96f8076": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S04"
@@ -30116,6 +30308,10 @@
     "f524cd0ae2f5f2aa2c669e51": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S18"
+    },
+    "f55e797c869e2a217513f146": {
+      "date": "2026-12-03",
+      "fact_id": "FACT-2026-12-03-S18"
     },
     "f571685b549e4f0b61c741d9": {
       "date": "2026-10-17",
@@ -32798,6 +32994,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-03",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-14T02:26:00.301629+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
