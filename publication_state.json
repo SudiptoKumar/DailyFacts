@@ -17887,6 +17887,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-05": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-05-S01",
+            "FACT-2026-12-05-S02",
+            "FACT-2026-12-05-S03",
+            "FACT-2026-12-05-S04",
+            "FACT-2026-12-05-S05",
+            "FACT-2026-12-05-S06",
+            "FACT-2026-12-05-S07",
+            "FACT-2026-12-05-S08",
+            "FACT-2026-12-05-S09",
+            "FACT-2026-12-05-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-14T16:37:08.002394+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-14T16:34:08.846298+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-05-S01": {
+          "batch": 1,
+          "claim_key": "014e35a92c6740123420c4c1",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/solar-system/asteroids/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1483,
+          "published_at": "2026-12-14T16:34:11.835126+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S02": {
+          "batch": 1,
+          "claim_key": "2dc5378722ff1e877a51342b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1484,
+          "published_at": "2026-12-14T16:34:36.448652+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S03": {
+          "batch": 1,
+          "claim_key": "0c25fc4fd38b545f15a6999f",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1485,
+          "published_at": "2026-12-14T16:35:19.259236+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S04": {
+          "batch": 1,
+          "claim_key": "0f8d78401c8fcc2570d82f1a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1486,
+          "published_at": "2026-12-14T16:35:23.651022+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S05": {
+          "batch": 1,
+          "claim_key": "a26ef5d65b99ff962a54cef8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1487,
+          "published_at": "2026-12-14T16:36:26.778984+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S06": {
+          "batch": 1,
+          "claim_key": "129f7c13f61847551aa10783",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1488,
+          "published_at": "2026-12-14T16:36:36.719606+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S07": {
+          "batch": 1,
+          "claim_key": "252fbe7d62d739c36a4aa4f3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1489,
+          "published_at": "2026-12-14T16:36:39.094696+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S08": {
+          "batch": 1,
+          "claim_key": "c428c65372155f97bcb5b59f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1490,
+          "published_at": "2026-12-14T16:37:01.051369+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S09": {
+          "batch": 1,
+          "claim_key": "036e713a369daaaf5ced822d",
+          "image_credit": "Source page",
+          "image_page": "https://oceanexplorer.noaa.gov/ocean-fact/coral-animal/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1491,
+          "published_at": "2026-12-14T16:37:03.452287+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S10": {
+          "batch": 1,
+          "claim_key": "726ae0492a7b57a037100559",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1492,
+          "published_at": "2026-12-14T16:37:07.973622+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -25158,6 +25293,33 @@
       "score": 21,
       "source_page": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/River_is_dying.jpg/1280px-River_is_dying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-05-S01": {
+      "cached_at": "2026-12-14T16:34:10.125232+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-05-S01.jpg",
+      "query": "asteroid belt with Earth moon comparison",
+      "score": 41,
+      "source_page": "https://science.nasa.gov/solar-system/asteroids/facts/",
+      "source_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2016/05/bennu-twelve-image-mosaic.png?w=1024&h=968&fit=clip"
+    },
+    "FACT-2026-12-05-S03": {
+      "cached_at": "2026-12-14T16:35:17.710502+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-05-S03.jpg",
+      "query": "Europa moon surface",
+      "score": 31,
+      "source_page": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2024/07/pia19048-europa-stunning-surface.jpg"
+    },
+    "FACT-2026-12-05-S09": {
+      "cached_at": "2026-12-14T16:37:01.867370+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-05-S09.jpg",
+      "query": "close-up of coral polyps on a reef",
+      "score": 27,
+      "source_page": "https://oceanexplorer.noaa.gov/ocean-fact/coral-animal/",
+      "source_url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2015/05/coral-animal-380.jpg"
     }
   },
   "published_claims": {
@@ -25201,6 +25363,10 @@
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S05"
     },
+    "014e35a92c6740123420c4c1": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S01"
+    },
     "01563b4d97d00fc0b5a81828": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S14"
@@ -25228,6 +25394,10 @@
     "0325d84e52fcf6b473e63f7c": {
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S11"
+    },
+    "036e713a369daaaf5ced822d": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S09"
     },
     "03a10ae3c761330d0d19a038": {
       "date": "2026-10-04",
@@ -25361,6 +25531,10 @@
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S04"
     },
+    "0c25fc4fd38b545f15a6999f": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S03"
+    },
     "0c2b4769d4dc4448b7e836a6": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S07"
@@ -25453,6 +25627,10 @@
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S09"
     },
+    "0f8d78401c8fcc2570d82f1a": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S04"
+    },
     "0f9a07815d2f5f527261981f": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S18"
@@ -25528,6 +25706,10 @@
     "129369213001a4f286da7e82": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S01"
+    },
+    "129f7c13f61847551aa10783": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S06"
     },
     "12a54ec464a672d61e14e3d0": {
       "date": "2026-10-23",
@@ -25889,6 +26071,10 @@
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S10"
     },
+    "252fbe7d62d739c36a4aa4f3": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S07"
+    },
     "256f5c0df8e3e55c2be45497": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S17"
@@ -26068,6 +26254,10 @@
     "2d8ab5687a421e510ca5e94d": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S11"
+    },
+    "2dc5378722ff1e877a51342b": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S02"
     },
     "2dda0db256c2b27d84871717": {
       "date": "2026-10-30",
@@ -27561,6 +27751,10 @@
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S01"
     },
+    "726ae0492a7b57a037100559": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S10"
+    },
     "72cec72e73ae9c79d6f5f220": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S20"
@@ -28573,6 +28767,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S16"
     },
+    "a26ef5d65b99ff962a54cef8": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S05"
+    },
     "a29ac01d5084388701cea15e926b32d929846d96": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S10"
@@ -29328,6 +29526,10 @@
     "c41fcfb38669954d94dcd6cc": {
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S01"
+    },
+    "c428c65372155f97bcb5b59f": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S08"
     },
     "c43f054c3e80e49024309143": {
       "date": "2026-11-09",
@@ -33010,6 +33212,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-05",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-14T16:37:08.002409+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
