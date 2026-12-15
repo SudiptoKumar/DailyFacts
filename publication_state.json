@@ -18151,6 +18151,130 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-06": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-06-S01",
+            "FACT-2026-12-06-S02",
+            "FACT-2026-12-06-S03",
+            "FACT-2026-12-06-S04",
+            "FACT-2026-12-06-S05",
+            "FACT-2026-12-06-S06",
+            "FACT-2026-12-06-S07",
+            "FACT-2026-12-06-S08",
+            "FACT-2026-12-06-S09",
+            "FACT-2026-12-06-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-15T21:00:30.524686+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-15T20:57:59.544529+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-06-S01": {
+          "batch": 1,
+          "claim_key": "fb3fee58178ac23e87312dc1",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/solar-system/asteroids/didymos/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1503,
+          "published_at": "2026-12-15T20:58:21.523082+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S02": {
+          "batch": 1,
+          "claim_key": "cad4b705d40847d1b7ead67e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1504,
+          "published_at": "2026-12-15T20:59:05.759842+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S03": {
+          "batch": 1,
+          "claim_key": "58146966ca73bb9c6fdc57f2",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1505,
+          "published_at": "2026-12-15T20:59:09.973070+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S04": {
+          "batch": 1,
+          "claim_key": "636638e4a31309b47e6de12a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Thylacinus.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1506,
+          "published_at": "2026-12-15T21:00:14.270275+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S05": {
+          "batch": 1,
+          "claim_key": "04e0c8f24181f60ee5836f6e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1507,
+          "published_at": "2026-12-15T21:00:18.843547+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S06": {
+          "batch": 1,
+          "claim_key": "e6736aa49deaa4e05376bdd5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1508,
+          "published_at": "2026-12-15T21:00:22.526632+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S08": {
+          "batch": 1,
+          "claim_key": "fcc3cd83dd72f9ba3a3c7538",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1509,
+          "published_at": "2026-12-15T21:00:25.138856+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S09": {
+          "batch": 1,
+          "claim_key": "65b1000b69ce8f6533aff037",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1510,
+          "published_at": "2026-12-15T21:00:27.885409+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-06-S10": {
+          "batch": 1,
+          "claim_key": "e0e10d465c5f482ef5089b0c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1511,
+          "published_at": "2026-12-15T21:00:30.502379+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -25485,6 +25609,24 @@
       "score": 27,
       "source_page": "https://oceanexplorer.noaa.gov/ocean-fact/coral-animal/",
       "source_url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2015/05/coral-animal-380.jpg"
+    },
+    "FACT-2026-12-06-S01": {
+      "cached_at": "2026-12-15T20:58:20.176574+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-06-S01.jpg",
+      "query": "Didymos asteroid orbit around the Sun",
+      "score": 21,
+      "source_page": "https://science.nasa.gov/solar-system/asteroids/didymos/",
+      "source_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/5697/Didymos_and_Dimorphos-1.jpeg?w=800&h=600&fit=clip"
+    },
+    "FACT-2026-12-06-S04": {
+      "cached_at": "2026-12-15T21:00:12.476782+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-06-S04.jpg",
+      "query": "National Zoological Park 1891 Rock Creek Park Washington D.C.",
+      "score": 46,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Thylacinus.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Thylacinus.jpg/1280px-Thylacinus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -25591,6 +25733,10 @@
     "04d377b8935fac4fd05da53d": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S05"
+    },
+    "04e0c8f24181f60ee5836f6e": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S05"
     },
     "05109910aa03932d1b661ed9": {
       "date": "2026-11-21",
@@ -27304,6 +27450,10 @@
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S01"
     },
+    "58146966ca73bb9c6fdc57f2": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S03"
+    },
     "58151eade1feeedf5c65827e": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S05"
@@ -27596,6 +27746,10 @@
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S02"
     },
+    "636638e4a31309b47e6de12a": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S04"
+    },
     "637440c498d30408ee7f23fd": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S15"
@@ -27663,6 +27817,10 @@
     "6597b1091eb18ae988383c0a": {
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S12"
+    },
+    "65b1000b69ce8f6533aff037": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S09"
     },
     "65e262959a7e72a19bfa43f7": {
       "date": "2026-11-03",
@@ -29860,6 +30018,10 @@
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S16"
     },
+    "cad4b705d40847d1b7ead67e": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S02"
+    },
     "cb2c2344bb3452aa292fa6814a9b980b4d7a073c": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S02"
@@ -30308,6 +30470,10 @@
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S16"
     },
+    "e0e10d465c5f482ef5089b0c": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S10"
+    },
     "e0f07f9622c095bab0065ded": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S13"
@@ -30443,6 +30609,10 @@
     "e6305ffb498e8b9419f371ef": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S07"
+    },
+    "e6736aa49deaa4e05376bdd5": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S06"
     },
     "e68be41a426e608397f6e33b": {
       "date": "2026-11-06",
@@ -30860,6 +31030,10 @@
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S13"
     },
+    "fb3fee58178ac23e87312dc1": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S01"
+    },
     "fc02996fa608f5900e397a03": {
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S03"
@@ -30875,6 +31049,10 @@
     "fca812698db83f188e9062c8": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S09"
+    },
+    "fcc3cd83dd72f9ba3a3c7538": {
+      "date": "2026-12-06",
+      "fact_id": "FACT-2026-12-06-S08"
     },
     "fd41a7c8a1996842e83fb3b5": {
       "date": "2026-10-26",
@@ -33449,6 +33627,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-06",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-15T21:00:30.524755+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
