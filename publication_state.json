@@ -17773,6 +17773,25 @@
           "published_count": 10,
           "started_at": "2026-12-13T15:12:49.463111+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-04-S11",
+            "FACT-2026-12-04-S12",
+            "FACT-2026-12-04-S13",
+            "FACT-2026-12-04-S14",
+            "FACT-2026-12-04-S15",
+            "FACT-2026-12-04-S16",
+            "FACT-2026-12-04-S17",
+            "FACT-2026-12-04-S18",
+            "FACT-2026-12-04-S19",
+            "FACT-2026-12-04-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-15T08:26:58.076681+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-15T08:25:10.510077+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -17883,6 +17902,116 @@
           "image_source": "Generated card",
           "message_id": 1472,
           "published_at": "2026-12-13T15:15:33.006163+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S11": {
+          "batch": 2,
+          "claim_key": "23fbd8d05883314850d216fb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1493,
+          "published_at": "2026-12-15T08:25:14.974799+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S12": {
+          "batch": 2,
+          "claim_key": "039be1d23b68ec7b3df68e02",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Gibbon_Canyon_--_2022_--_2652.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1494,
+          "published_at": "2026-12-15T08:25:22.426677+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S13": {
+          "batch": 2,
+          "claim_key": "a273d0f8a63e7bfd96114079",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1495,
+          "published_at": "2026-12-15T08:25:26.167385+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S14": {
+          "batch": 2,
+          "claim_key": "d2183c5dc35388eb72ac8654",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1496,
+          "published_at": "2026-12-15T08:25:28.439271+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S15": {
+          "batch": 2,
+          "claim_key": "dd0c006c89366804c5ffcf14",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1497,
+          "published_at": "2026-12-15T08:25:40.317683+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S16": {
+          "batch": 2,
+          "claim_key": "09a6734759fd418981287cff",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1498,
+          "published_at": "2026-12-15T08:25:42.827387+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S17": {
+          "batch": 2,
+          "claim_key": "490940947286bcba824ad900",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Foundation_figure_of_king_Shulgi_of_Ur,_carrying_a_basket_MET_DP375095.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1499,
+          "published_at": "2026-12-15T08:26:07.053414+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S18": {
+          "batch": 2,
+          "claim_key": "185be24c2e35e15b4aa06625",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Physiology,_hygiene_and_sanitation,_an_elementary_textbook_of_physiology,_with_special_attention_given_to_hygiene_and_sanitation_(1919)_(14765160635).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1500,
+          "published_at": "2026-12-15T08:26:52.694189+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S19": {
+          "batch": 2,
+          "claim_key": "84a761277e34400aeaa780b6",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1501,
+          "published_at": "2026-12-15T08:26:55.657096+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-04-S20": {
+          "batch": 2,
+          "claim_key": "e3b303ea5f1b175c1a76d26e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1502,
+          "published_at": "2026-12-15T08:26:58.058947+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -25294,6 +25423,42 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/River_is_dying.jpg/1280px-River_is_dying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-04-S12": {
+      "cached_at": "2026-12-15T08:25:19.454505+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S12.jpg",
+      "query": "Yellowstone hydrothermal geysers landscape",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Gibbon_Canyon_--_2022_--_2652.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Yellowstone_National_Park_%28WY%2C_USA%29%2C_Gibbon_Canyon_--_2022_--_2652.jpg/1280px-Yellowstone_National_Park_%28WY%2C_USA%29%2C_Gibbon_Canyon_--_2022_--_2652.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-04-S13": {
+      "cached_at": "2026-12-15T08:25:24.422209+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S13.jpg",
+      "query": "Grand Canyon nearly horizontal geological strata",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg/1280px-2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-04-S17": {
+      "cached_at": "2026-12-15T08:26:04.945146+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S17.jpg",
+      "query": "copper foundation figure of King Shulgi of Ur carrying a basket",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Foundation_figure_of_king_Shulgi_of_Ur,_carrying_a_basket_MET_DP375095.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Foundation_figure_of_king_Shulgi_of_Ur%2C_carrying_a_basket_MET_DP375095.jpg/1280px-Foundation_figure_of_king_Shulgi_of_Ur%2C_carrying_a_basket_MET_DP375095.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-04-S18": {
+      "cached_at": "2026-12-15T08:26:50.502849+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-04-S18.jpg",
+      "query": "a person sleeping peacefully in a dark bedroom, with subtle icons representing attention and memory like a brain and a checklist",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Physiology,_hygiene_and_sanitation,_an_elementary_textbook_of_physiology,_with_special_attention_given_to_hygiene_and_sanitation_(1919)_(14765160635).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Physiology%2C_hygiene_and_sanitation%2C_an_elementary_textbook_of_physiology%2C_with_special_attention_given_to_hygiene_and_sanitation_%281919%29_%2814765160635%29.jpg/1280px-Physiology%2C_hygiene_and_sanitation%2C_an_elementary_textbook_of_physiology%2C_with_special_attention_given_to_hygiene_and_sanitation_%281919%29_%2814765160635%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-05-S01": {
       "cached_at": "2026-12-14T16:34:10.125232+00:00",
       "credit": "Source page",
@@ -25399,6 +25564,10 @@
       "date": "2026-12-05",
       "fact_id": "FACT-2026-12-05-S09"
     },
+    "039be1d23b68ec7b3df68e02": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S12"
+    },
     "03a10ae3c761330d0d19a038": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S07"
@@ -25494,6 +25663,10 @@
     "099193a166e1d23fd00bd880": {
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S12"
+    },
+    "09a6734759fd418981287cff": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S16"
     },
     "09a797d02314eac82f28f738": {
       "date": "2026-10-30",
@@ -25823,6 +25996,10 @@
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S03"
     },
+    "185be24c2e35e15b4aa06625": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S18"
+    },
     "18744290ebb2385f4968b8d6": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S17"
@@ -26042,6 +26219,10 @@
     "23ded3ff032a2eb3371d76be": {
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S19"
+    },
+    "23fbd8d05883314850d216fb": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S11"
     },
     "240e881033e07f80378484f5": {
       "date": "2026-10-05",
@@ -26778,6 +26959,10 @@
     "488878f2b6570c5a9e67bf92": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S12"
+    },
+    "490940947286bcba824ad900": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S17"
     },
     "496df2fc8d7234773f46691f": {
       "date": "2026-11-21",
@@ -28147,6 +28332,10 @@
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S08"
     },
+    "84a761277e34400aeaa780b6": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S19"
+    },
     "84d63cad32e6ad369e7d5c43": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S02"
@@ -28770,6 +28959,10 @@
     "a26ef5d65b99ff962a54cef8": {
       "date": "2026-12-05",
       "fact_id": "FACT-2026-12-05-S05"
+    },
+    "a273d0f8a63e7bfd96114079": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S13"
     },
     "a29ac01d5084388701cea15e926b32d929846d96": {
       "date": "2026-09-27",
@@ -29795,6 +29988,10 @@
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S09"
     },
+    "d2183c5dc35388eb72ac8654": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S14"
+    },
     "d24e666f12aa1b84f892b350": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S19"
@@ -30031,6 +30228,10 @@
       "date": "2026-11-25",
       "fact_id": "FACT-2026-11-25-S20"
     },
+    "dd0c006c89366804c5ffcf14": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S15"
+    },
     "dd5b5e7f456fcdc523fb14f1": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S07"
@@ -30174,6 +30375,10 @@
     "e397d23359fa4a58b4dc71a6": {
       "date": "2026-11-26",
       "fact_id": "FACT-2026-11-26-S12"
+    },
+    "e3b303ea5f1b175c1a76d26e": {
+      "date": "2026-12-04",
+      "fact_id": "FACT-2026-12-04-S20"
     },
     "e3cea8bb33cc3d941e9cd267": {
       "date": "2026-11-21",
@@ -33228,6 +33433,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-04",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-15T08:26:58.076702+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
