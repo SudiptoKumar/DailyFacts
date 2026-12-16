@@ -18037,6 +18037,25 @@
           "published_count": 10,
           "started_at": "2026-12-14T16:34:08.846298+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-05-S11",
+            "FACT-2026-12-05-S12",
+            "FACT-2026-12-05-S13",
+            "FACT-2026-12-05-S14",
+            "FACT-2026-12-05-S15",
+            "FACT-2026-12-05-S16",
+            "FACT-2026-12-05-S17",
+            "FACT-2026-12-05-S18",
+            "FACT-2026-12-05-S19",
+            "FACT-2026-12-05-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-16T05:01:15.770379+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-16T04:58:34.387680+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -18147,6 +18166,116 @@
           "image_source": "Generated card",
           "message_id": 1492,
           "published_at": "2026-12-14T16:37:07.973622+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S11": {
+          "batch": 2,
+          "claim_key": "45a4694384b2d4a0ce5a9f84",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Bison_bison_(American_buffalo)_(22_June_2023)_(Yellowstone,_Wyoming,_USA).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1512,
+          "published_at": "2026-12-16T04:58:40.731131+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S12": {
+          "batch": 2,
+          "claim_key": "7dd10422e409277552d6f842",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1513,
+          "published_at": "2026-12-16T04:59:06.460899+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S13": {
+          "batch": 2,
+          "claim_key": "4df32dd9f864f29d9c75d222",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1514,
+          "published_at": "2026-12-16T04:59:50.805409+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S14": {
+          "batch": 2,
+          "claim_key": "3a2329d9bef485d15055eb33",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1515,
+          "published_at": "2026-12-16T04:59:54.785659+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S15": {
+          "batch": 2,
+          "claim_key": "6dde37acabdbba8a4f2a87df",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1516,
+          "published_at": "2026-12-16T04:59:57.486565+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S16": {
+          "batch": 2,
+          "claim_key": "ca0be709601caf481c410869",
+          "image_credit": "Source page",
+          "image_page": "https://oceanexplorer.noaa.gov/ocean-fact/climate/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1517,
+          "published_at": "2026-12-16T05:01:00.472902+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S17": {
+          "batch": 2,
+          "claim_key": "c97d63a1761fb765c84e1529",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1518,
+          "published_at": "2026-12-16T05:01:04.488418+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S18": {
+          "batch": 2,
+          "claim_key": "5fbb0c957a83f51c2660a3dd",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1519,
+          "published_at": "2026-12-16T05:01:09.521985+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S19": {
+          "batch": 2,
+          "claim_key": "4596723e7269a18651b02053",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1520,
+          "published_at": "2026-12-16T05:01:13.113961+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-05-S20": {
+          "batch": 2,
+          "claim_key": "4c1cf34894e1ec36255251c0",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1521,
+          "published_at": "2026-12-16T05:01:15.741343+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -25610,6 +25739,24 @@
       "source_page": "https://oceanexplorer.noaa.gov/ocean-fact/coral-animal/",
       "source_url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2015/05/coral-animal-380.jpg"
     },
+    "FACT-2026-12-05-S11": {
+      "cached_at": "2026-12-16T04:58:38.212145+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-05-S11.jpg",
+      "query": "Yellowstone National Park mammals",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bison_bison_(American_buffalo)_(22_June_2023)_(Yellowstone,_Wyoming,_USA).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bison_bison_%28American_buffalo%29_%2822_June_2023%29_%28Yellowstone%2C_Wyoming%2C_USA%29.jpg/1280px-Bison_bison_%28American_buffalo%29_%2822_June_2023%29_%28Yellowstone%2C_Wyoming%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-05-S16": {
+      "cached_at": "2026-12-16T05:00:58.563943+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-05-S16.jpg",
+      "query": "sunlight shining on tropical ocean surface, highlighting warm water",
+      "score": 28,
+      "source_page": "https://oceanexplorer.noaa.gov/ocean-fact/climate/",
+      "source_url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2013/06/climate-380.jpg"
+    },
     "FACT-2026-12-06-S01": {
       "cached_at": "2026-12-15T20:58:20.176574+00:00",
       "credit": "Source page",
@@ -26806,6 +26953,10 @@
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S18"
     },
+    "3a2329d9bef485d15055eb33": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S14"
+    },
     "3a373a41733b0df865d6c8d9": {
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S05"
@@ -27046,9 +27197,17 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S08"
     },
+    "4596723e7269a18651b02053": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S19"
+    },
     "459c5c1c9a08fe8a254a40f2": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S05"
+    },
+    "45a4694384b2d4a0ce5a9f84": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S11"
     },
     "46404e93967e94036c6d40c2": {
       "date": "2026-11-23",
@@ -27162,6 +27321,10 @@
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S14"
     },
+    "4c1cf34894e1ec36255251c0": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S20"
+    },
     "4c6c59c5d0c512972a44df51": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S18"
@@ -27189,6 +27352,10 @@
     "4deea630ab136c3770f994be": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S03"
+    },
+    "4df32dd9f864f29d9c75d222": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S13"
     },
     "4e5df188d88a91f196930443": {
       "date": "2026-12-02",
@@ -27674,6 +27841,10 @@
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S03"
     },
+    "5fbb0c957a83f51c2660a3dd": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S18"
+    },
     "5fe063763ccfa40a22a85d86": {
       "date": "2026-12-03",
       "fact_id": "FACT-2026-12-03-S08"
@@ -27989,6 +28160,10 @@
     "6dd753d7eed1142ac5cc68c5": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S18"
+    },
+    "6dde37acabdbba8a4f2a87df": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S15"
     },
     "6e07ae9c930143486dc907c5": {
       "date": "2026-10-05",
@@ -28361,6 +28536,10 @@
     "7d59fe36423b4483b4964ac8": {
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S07"
+    },
+    "7dd10422e409277552d6f842": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S12"
     },
     "7dd8ec64b55592e6e62752a05974cd1ba5cbc7dd": {
       "date": "2026-09-30",
@@ -29978,6 +30157,10 @@
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S15"
     },
+    "c97d63a1761fb765c84e1529": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S17"
+    },
     "c98b18f3fb893f8a829958fa": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S14"
@@ -29985,6 +30168,10 @@
     "ca05dbd2d28c80a60b97b579": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S12"
+    },
+    "ca0be709601caf481c410869": {
+      "date": "2026-12-05",
+      "fact_id": "FACT-2026-12-05-S16"
     },
     "ca15d9a5af38337707ceb7b5": {
       "date": "2026-11-02",
@@ -33643,6 +33830,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-05",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-16T05:01:15.770394+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
