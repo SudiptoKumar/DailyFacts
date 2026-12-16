@@ -18404,6 +18404,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-07": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-07-S01",
+            "FACT-2026-12-07-S02",
+            "FACT-2026-12-07-S03",
+            "FACT-2026-12-07-S04",
+            "FACT-2026-12-07-S05",
+            "FACT-2026-12-07-S06",
+            "FACT-2026-12-07-S07",
+            "FACT-2026-12-07-S08",
+            "FACT-2026-12-07-S09",
+            "FACT-2026-12-07-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-16T12:59:41.407050+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-16T12:57:54.535091+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-07-S01": {
+          "batch": 1,
+          "claim_key": "45d640d8dc0b47927001a55a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Massive_Beauty_(Jupiter)_by_NASA.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1522,
+          "published_at": "2026-12-16T12:58:00.115090+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S02": {
+          "batch": 1,
+          "claim_key": "100351202c87a070b0e87c08",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1523,
+          "published_at": "2026-12-16T12:58:04.675008+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S03": {
+          "batch": 1,
+          "claim_key": "d452ebfe81937d343b03ca24",
+          "image_credit": "Source page",
+          "image_page": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1524,
+          "published_at": "2026-12-16T12:58:07.511519+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S04": {
+          "batch": 1,
+          "claim_key": "3096de44fb72ccc7954a1bfd",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:1931_Hawkes_Bay_Earthquake_(24629925176).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1525,
+          "published_at": "2026-12-16T12:58:14.776202+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S05": {
+          "batch": 1,
+          "claim_key": "a78f3e979d4073ea9739e95a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:HST-WFPC2_Image_of_Jupiter_and_Ganymede_Taken_April_9,_2007_(2008-42-2440).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1526,
+          "published_at": "2026-12-16T12:58:19.131007+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S06": {
+          "batch": 1,
+          "claim_key": "40a4daf6432d4b00d7e542e7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1527,
+          "published_at": "2026-12-16T12:58:21.668758+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S07": {
+          "batch": 1,
+          "claim_key": "9fdddd0a106aa2f6e7447b81",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1528,
+          "published_at": "2026-12-16T12:58:44.679826+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S08": {
+          "batch": 1,
+          "claim_key": "2bdcacdc6db54fc4ac52960d",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_Iki,_Hawai%CA%BBi_Volcanoes_National_Park,_Hawaii_(4528779141).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1529,
+          "published_at": "2026-12-16T12:59:32.176594+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S09": {
+          "batch": 1,
+          "claim_key": "8e223754f6e15776a7678000",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Coral_alambre_(Cirrhipathes_spiralis),_mar_Rojo,_Egipto,_2023-04-17,_DD_71.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1530,
+          "published_at": "2026-12-16T12:59:36.846138+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S10": {
+          "batch": 1,
+          "claim_key": "ae6534904307a042f2372d24",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1531,
+          "published_at": "2026-12-16T12:59:41.388552+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -25774,6 +25909,60 @@
       "score": 46,
       "source_page": "https://commons.wikimedia.org/wiki/File:Thylacinus.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Thylacinus.jpg/1280px-Thylacinus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-07-S01": {
+      "cached_at": "2026-12-16T12:57:57.565869+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-07-S01.jpg",
+      "query": "Jupiter planet high-resolution image",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Massive_Beauty_(Jupiter)_by_NASA.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Massive_Beauty_%28Jupiter%29_by_NASA.jpg/1280px-Massive_Beauty_%28Jupiter%29_by_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-07-S03": {
+      "cached_at": "2026-12-16T12:58:05.294450+00:00",
+      "credit": "Source page",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-07-S03.jpg",
+      "query": "New Horizons spacecraft flyby Arrokoth 2019",
+      "score": 20,
+      "source_page": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/",
+      "source_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/3235/Fuzzy_dot_against_a_field_of_stars.jpeg?w=1024&h=502&fit=clip"
+    },
+    "FACT-2026-12-07-S04": {
+      "cached_at": "2026-12-16T12:58:12.079856+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-07-S04.jpg",
+      "query": "1556 Shensi province China earthquake",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:1931_Hawkes_Bay_Earthquake_(24629925176).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/1931_Hawkes_Bay_Earthquake_%2824629925176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-07-S05": {
+      "cached_at": "2026-12-16T12:58:17.345499+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-07-S05.jpg",
+      "query": "Ganymede orbiting Jupiter",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:HST-WFPC2_Image_of_Jupiter_and_Ganymede_Taken_April_9,_2007_(2008-42-2440).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/HST-WFPC2_Image_of_Jupiter_and_Ganymede_Taken_April_9%2C_2007_%282008-42-2440%29.jpg/1280px-HST-WFPC2_Image_of_Jupiter_and_Ganymede_Taken_April_9%2C_2007_%282008-42-2440%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-07-S08": {
+      "cached_at": "2026-12-16T12:59:30.154163+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-07-S08.jpg",
+      "query": "Kilauea volcano summit lake rainwater",
+      "score": 33,
+      "source_page": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_Iki,_Hawai%CA%BBi_Volcanoes_National_Park,_Hawaii_(4528779141).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/K%C4%ABlauea_Iki%2C_Hawai%CA%BBi_Volcanoes_National_Park%2C_Hawaii_%284528779141%29.jpg/1280px-K%C4%ABlauea_Iki%2C_Hawai%CA%BBi_Volcanoes_National_Park%2C_Hawaii_%284528779141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-07-S09": {
+      "cached_at": "2026-12-16T12:59:34.993900+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-07-S09.jpg",
+      "query": "dark skeleton of a black coral with living tissue showing white or pink coloration",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coral_alambre_(Cirrhipathes_spiralis),_mar_Rojo,_Egipto,_2023-04-17,_DD_71.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coral_alambre_%28Cirrhipathes_spiralis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_71.jpg/1280px-Coral_alambre_%28Cirrhipathes_spiralis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_71.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -26112,6 +26301,10 @@
     "0fcc7c8d64ad16ec14604dae": {
       "date": "2026-11-02",
       "fact_id": "FACT-2026-11-02-S06"
+    },
+    "100351202c87a070b0e87c08": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S02"
     },
     "1003d76cb68bcbe9329140a1": {
       "date": "2026-10-16",
@@ -26685,6 +26878,10 @@
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S05"
     },
+    "2bdcacdc6db54fc4ac52960d": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S08"
+    },
     "2be13b3f09419eba877dbda9": {
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S03"
@@ -26772,6 +26969,10 @@
     "300885bcc3bd08c547d3b427": {
       "date": "2026-11-28",
       "fact_id": "FACT-2026-11-28-S05"
+    },
+    "3096de44fb72ccc7954a1bfd": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S04"
     },
     "30b0900017f674ead29ff767": {
       "date": "2026-10-04",
@@ -27105,6 +27306,10 @@
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S16"
     },
+    "40a4daf6432d4b00d7e542e7": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S06"
+    },
     "416db9e9d2a427e42152866b": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S06"
@@ -27208,6 +27413,10 @@
     "45a4694384b2d4a0ce5a9f84": {
       "date": "2026-12-05",
       "fact_id": "FACT-2026-12-05-S11"
+    },
+    "45d640d8dc0b47927001a55a": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S01"
     },
     "46404e93967e94036c6d40c2": {
       "date": "2026-11-23",
@@ -28877,6 +29086,10 @@
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S19"
     },
+    "8e223754f6e15776a7678000": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S09"
+    },
     "8e323b9d1007995dd8170b7a": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S05"
@@ -29253,6 +29466,10 @@
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S02"
     },
+    "9fdddd0a106aa2f6e7447b81": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S07"
+    },
     "9fee1a8f012f91d0600e221d": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S19"
@@ -29433,6 +29650,10 @@
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S20"
     },
+    "a78f3e979d4073ea9739e95a": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S05"
+    },
     "a7c82601f2067950d9251573": {
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S02"
@@ -29540,6 +29761,10 @@
     "ae480a80c725b64463de6b45": {
       "date": "2026-11-26",
       "fact_id": "FACT-2026-11-26-S02"
+    },
+    "ae6534904307a042f2372d24": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S10"
     },
     "ae82f1e7fe27ed976a1c02e1": {
       "date": "2026-10-14",
@@ -30384,6 +30609,10 @@
     "d4458095e25638899b340aa3": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S20"
+    },
+    "d452ebfe81937d343b03ca24": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S03"
     },
     "d45997fb55724f1636ef7678": {
       "date": "2026-11-30",
@@ -33846,6 +34075,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-07",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-16T12:59:41.407063+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
