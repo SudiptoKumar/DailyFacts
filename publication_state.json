@@ -18668,6 +18668,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-08": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-08-S01",
+            "FACT-2026-12-08-S02",
+            "FACT-2026-12-08-S03",
+            "FACT-2026-12-08-S04",
+            "FACT-2026-12-08-S05",
+            "FACT-2026-12-08-S06",
+            "FACT-2026-12-08-S07",
+            "FACT-2026-12-08-S08",
+            "FACT-2026-12-08-S09",
+            "FACT-2026-12-08-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-17T07:56:31.844358+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-17T07:53:53.637182+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-08-S01": {
+          "batch": 1,
+          "claim_key": "8cb713417e5027245ca6950e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1542,
+          "published_at": "2026-12-17T07:54:17.270445+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S02": {
+          "batch": 1,
+          "claim_key": "d0a1b027e992cf2a043caa59",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1543,
+          "published_at": "2026-12-17T07:55:02.151212+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S03": {
+          "batch": 1,
+          "claim_key": "88548f082794f41d196bf9f8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1544,
+          "published_at": "2026-12-17T07:55:05.346665+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S04": {
+          "batch": 1,
+          "claim_key": "573aca05be175348921989fe",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:NASA%27s_NEO_Surveyor_in_Deep_Space_(Artist%27s_Concept)_(PIA26388).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1545,
+          "published_at": "2026-12-17T07:55:09.830284+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S05": {
+          "batch": 1,
+          "claim_key": "59f582884961090d77b891c9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1546,
+          "published_at": "2026-12-17T07:55:12.093911+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S06": {
+          "batch": 1,
+          "claim_key": "7993fd3689e4f3e900f2ab0f",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:West_Yellowstone_(MT,_USA),_Boundary_Street,_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1547,
+          "published_at": "2026-12-17T07:56:17.404177+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S07": {
+          "batch": 1,
+          "claim_key": "5616c357d880623e26b202c4",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1548,
+          "published_at": "2026-12-17T07:56:20.336996+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S08": {
+          "batch": 1,
+          "claim_key": "279afc1ac3ed45ac2a6c8649",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1549,
+          "published_at": "2026-12-17T07:56:25.532025+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S09": {
+          "batch": 1,
+          "claim_key": "9d02b27e24b675bf20553ec3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1550,
+          "published_at": "2026-12-17T07:56:27.969299+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-08-S10": {
+          "batch": 1,
+          "claim_key": "57fc30046126a18814943415",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1551,
+          "published_at": "2026-12-17T07:56:31.828179+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -26110,6 +26245,24 @@
       "score": 16,
       "source_page": "https://commons.wikimedia.org/wiki/File:Coral_alambre_(Cirrhipathes_spiralis),_mar_Rojo,_Egipto,_2023-04-17,_DD_71.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coral_alambre_%28Cirrhipathes_spiralis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_71.jpg/1280px-Coral_alambre_%28Cirrhipathes_spiralis%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_71.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-08-S04": {
+      "cached_at": "2026-12-17T07:55:08.057693+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-08-S04.jpg",
+      "query": "Planetary Defense Coordination Office NASA 2016",
+      "score": 49,
+      "source_page": "https://commons.wikimedia.org/wiki/File:NASA%27s_NEO_Surveyor_in_Deep_Space_(Artist%27s_Concept)_(PIA26388).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/NASA%27s_NEO_Surveyor_in_Deep_Space_%28Artist%27s_Concept%29_%28PIA26388%29.jpg/1280px-NASA%27s_NEO_Surveyor_in_Deep_Space_%28Artist%27s_Concept%29_%28PIA26388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-08-S06": {
+      "cached_at": "2026-12-17T07:56:14.861356+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-08-S06.jpg",
+      "query": "Yellowstone National Park landscape March 1872",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:West_Yellowstone_(MT,_USA),_Boundary_Street,_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/West_Yellowstone_%28MT%2C_USA%29%2C_Boundary_Street%2C_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg/1280px-West_Yellowstone_%28MT%2C_USA%29%2C_Boundary_Street%2C_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -26936,6 +27089,10 @@
     "278621c11dfc79eea0702839": {
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S18"
+    },
+    "279afc1ac3ed45ac2a6c8649": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S08"
     },
     "27a066b54d26868707293444": {
       "date": "2026-12-03",
@@ -27929,6 +28086,10 @@
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S08"
     },
+    "5616c357d880623e26b202c4": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S07"
+    },
     "56314bdf31308ff9cf271f75": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S02"
@@ -27961,6 +28122,10 @@
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S01"
     },
+    "573aca05be175348921989fe": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S04"
+    },
     "576694782fcc56aeefc0b9a1": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S06"
@@ -27976,6 +28141,10 @@
     "57f57bdb7991bd770af0c75a": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S09"
+    },
+    "57fc30046126a18814943415": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S10"
     },
     "57ff8516d2fb495a2373065a": {
       "date": "2026-11-15",
@@ -28020,6 +28189,10 @@
     "59f01444a88d81b5403fe64c": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S08"
+    },
+    "59f582884961090d77b891c9": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S05"
     },
     "59ff3f6ead4f115e2fda26de": {
       "date": "2026-11-22",
@@ -28821,6 +28994,10 @@
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S01"
     },
+    "7993fd3689e4f3e900f2ab0f": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S06"
+    },
     "79cecc12004180a2d75cc909": {
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S12"
@@ -29105,6 +29282,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S05"
     },
+    "88548f082794f41d196bf9f8": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S03"
+    },
     "8882909b5cdaca213697e8a7": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S05"
@@ -29224,6 +29405,10 @@
     "8cb4e0aeac99f6aab3b09c23": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S17"
+    },
+    "8cb713417e5027245ca6950e": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S01"
     },
     "8cce70b8411ecefc3b95f4a1": {
       "date": "2026-11-06",
@@ -29564,6 +29749,10 @@
     "9cabcc5369a18cce5a91852d": {
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S10"
+    },
+    "9d02b27e24b675bf20553ec3": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S09"
     },
     "9d287aa24e05e857d7167940": {
       "date": "2026-10-10",
@@ -30712,6 +30901,10 @@
     "d0725b87b3f9d4504c74201f": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S05"
+    },
+    "d0a1b027e992cf2a043caa59": {
+      "date": "2026-12-08",
+      "fact_id": "FACT-2026-12-08-S02"
     },
     "d0af18cf880187ce2d15b0b0": {
       "date": "2026-11-17",
@@ -34294,6 +34487,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-08",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-17T07:56:31.844371+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
