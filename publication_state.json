@@ -18554,6 +18554,25 @@
           "published_count": 10,
           "started_at": "2026-12-16T12:57:54.535091+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-07-S11",
+            "FACT-2026-12-07-S12",
+            "FACT-2026-12-07-S13",
+            "FACT-2026-12-07-S14",
+            "FACT-2026-12-07-S15",
+            "FACT-2026-12-07-S16",
+            "FACT-2026-12-07-S17",
+            "FACT-2026-12-07-S18",
+            "FACT-2026-12-07-S19",
+            "FACT-2026-12-07-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-17T17:10:27.541663+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-17T17:08:47.877254+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -18664,6 +18683,116 @@
           "image_source": "Generated card",
           "message_id": 1531,
           "published_at": "2026-12-16T12:59:41.388552+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S11": {
+          "batch": 2,
+          "claim_key": "69b841345d9c50b1c29561ff",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1552,
+          "published_at": "2026-12-17T17:08:52.297902+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S12": {
+          "batch": 2,
+          "claim_key": "4f00f25be4c084984e508ffa",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1553,
+          "published_at": "2026-12-17T17:08:56.354536+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S13": {
+          "batch": 2,
+          "claim_key": "dabf86edab6c2925675d3916",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1554,
+          "published_at": "2026-12-17T17:09:01.212455+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S14": {
+          "batch": 2,
+          "claim_key": "4de92e9315d75bb704c2b33b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1555,
+          "published_at": "2026-12-17T17:09:06.729957+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S15": {
+          "batch": 2,
+          "claim_key": "9d6a3c0c053c9aacf8a3ffc8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1556,
+          "published_at": "2026-12-17T17:09:09.725533+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S16": {
+          "batch": 2,
+          "claim_key": "81deadba28025f96ad6ba31f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1557,
+          "published_at": "2026-12-17T17:09:33.281166+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S17": {
+          "batch": 2,
+          "claim_key": "d433d0309fbc1b5fff5da2e4",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1558,
+          "published_at": "2026-12-17T17:09:36.126106+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S18": {
+          "batch": 2,
+          "claim_key": "a8a9453dec46c0dd684dc538",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1559,
+          "published_at": "2026-12-17T17:10:19.663361+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S19": {
+          "batch": 2,
+          "claim_key": "53619b7a87cd477cfc12c3c9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1560,
+          "published_at": "2026-12-17T17:10:22.911115+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-07-S20": {
+          "batch": 2,
+          "claim_key": "fce784d4474ea5d41eb808e7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1561,
+          "published_at": "2026-12-17T17:10:27.518652+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -27870,6 +27999,10 @@
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S20"
     },
+    "4de92e9315d75bb704c2b33b": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S14"
+    },
     "4deea630ab136c3770f994be": {
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S03"
@@ -27901,6 +28034,10 @@
     "4eee628e24d1a7e9a1686180": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S08"
+    },
+    "4f00f25be4c084984e508ffa": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S12"
     },
     "4f0fcaf4a357e730bd596bb8": {
       "date": "2026-11-15",
@@ -28033,6 +28170,10 @@
     "5355237430767856a029a3b3": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S15"
+    },
+    "53619b7a87cd477cfc12c3c9": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S19"
     },
     "53904a8ef604b53eaef8edba": {
       "date": "2026-11-03",
@@ -28593,6 +28734,10 @@
     "696c11fcd0f4c6a628495e998fdad4c5e0280e35": {
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S06"
+    },
+    "69b841345d9c50b1c29561ff": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S11"
     },
     "69d2776b444bd91cd0b22e54": {
       "date": "2026-11-18",
@@ -29161,6 +29306,10 @@
     "8189b21fc127c2ec60745b59": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S18"
+    },
+    "81deadba28025f96ad6ba31f": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S16"
     },
     "81e9e1ef54e3b14ff2d60b09": {
       "date": "2026-10-28",
@@ -29758,6 +29907,10 @@
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S20"
     },
+    "9d6a3c0c053c9aacf8a3ffc8": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S15"
+    },
     "9db3bd2e35c3aef1ac7497fd": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S15"
@@ -30029,6 +30182,10 @@
     "a8a7e367c63143d9c88582ee": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S03"
+    },
+    "a8a9453dec46c0dd684dc538": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S18"
     },
     "a8c527650043bfa41a50fdc8": {
       "date": "2026-12-01",
@@ -30966,6 +31123,10 @@
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S07"
     },
+    "d433d0309fbc1b5fff5da2e4": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S17"
+    },
     "d4387173a29f02831ecc0003": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S09"
@@ -31101,6 +31262,10 @@
     "da81c75cc23b670273895cb1": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S20"
+    },
+    "dabf86edab6c2925675d3916": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S13"
     },
     "db0920206b51549c339ce086": {
       "date": "2026-11-01",
@@ -31849,6 +32014,10 @@
     "fcc3cd83dd72f9ba3a3c7538": {
       "date": "2026-12-06",
       "fact_id": "FACT-2026-12-06-S08"
+    },
+    "fce784d4474ea5d41eb808e7": {
+      "date": "2026-12-07",
+      "fact_id": "FACT-2026-12-07-S20"
     },
     "fd41a7c8a1996842e83fb3b5": {
       "date": "2026-10-26",
@@ -34503,6 +34672,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-07",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-17T17:10:27.541679+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
