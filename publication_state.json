@@ -18932,6 +18932,130 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-09": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-09-S01",
+            "FACT-2026-12-09-S02",
+            "FACT-2026-12-09-S03",
+            "FACT-2026-12-09-S04",
+            "FACT-2026-12-09-S05",
+            "FACT-2026-12-09-S06",
+            "FACT-2026-12-09-S07",
+            "FACT-2026-12-09-S08",
+            "FACT-2026-12-09-S09",
+            "FACT-2026-12-09-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-18T07:31:44.020443+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-18T07:29:47.112997+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-09-S02": {
+          "batch": 1,
+          "claim_key": "8f8b8852ce3b174c54e19470",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Admiral_R._Hari_Kumar_launches_the_Indian_Navy_Digital_Library_(INDL_2.0)_portal_on_18_May_2022.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1562,
+          "published_at": "2026-12-18T07:29:51.889529+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S03": {
+          "batch": 1,
+          "claim_key": "c06cb13c5a641d6f90b0fe94",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:New_Horizons_KBO_January_1,_2019_Artwork.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1563,
+          "published_at": "2026-12-18T07:30:16.379353+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S04": {
+          "batch": 1,
+          "claim_key": "c045c2b681bc9319ef496cca",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Triceratops,_Temporary_Dinosaur_Exhibit,_National_Museum_of_Natural_History,_Washington,_D.C._(14505803193).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1564,
+          "published_at": "2026-12-18T07:30:20.814048+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S05": {
+          "batch": 1,
+          "claim_key": "7069fbe316d5f21d66e11655",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_System_After_DART_Impact_(2023-006).png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1565,
+          "published_at": "2026-12-18T07:31:06.210250+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S06": {
+          "batch": 1,
+          "claim_key": "4109087e3d3b093ed5b30bd0",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1566,
+          "published_at": "2026-12-18T07:31:09.949285+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S07": {
+          "batch": 1,
+          "claim_key": "896e3559ab328b77f42b2860",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1567,
+          "published_at": "2026-12-18T07:31:15.342532+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S08": {
+          "batch": 1,
+          "claim_key": "84d2f8e5c836d3314a5e91cf",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1568,
+          "published_at": "2026-12-18T07:31:29.028886+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S09": {
+          "batch": 1,
+          "claim_key": "7a82306647b7c534d0be4149",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1569,
+          "published_at": "2026-12-18T07:31:31.677461+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S10": {
+          "batch": 1,
+          "claim_key": "9fc11ceaa806d3898adf2681",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1570,
+          "published_at": "2026-12-18T07:31:43.999184+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -26392,6 +26516,42 @@
       "score": 23,
       "source_page": "https://commons.wikimedia.org/wiki/File:West_Yellowstone_(MT,_USA),_Boundary_Street,_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/West_Yellowstone_%28MT%2C_USA%29%2C_Boundary_Street%2C_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg/1280px-West_Yellowstone_%28MT%2C_USA%29%2C_Boundary_Street%2C_Grenze_zum_Yellowstone_National_Park_--_2022_--_163016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-09-S02": {
+      "cached_at": "2026-12-18T07:29:50.162165+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-09-S02.jpg",
+      "query": "EBSCO eBook History Collection digital library",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Admiral_R._Hari_Kumar_launches_the_Indian_Navy_Digital_Library_(INDL_2.0)_portal_on_18_May_2022.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Admiral_R._Hari_Kumar_launches_the_Indian_Navy_Digital_Library_%28INDL_2.0%29_portal_on_18_May_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-09-S03": {
+      "cached_at": "2026-12-18T07:30:14.396546+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-09-S03.jpg",
+      "query": "NASA spacecraft image of Arrokoth",
+      "score": 35,
+      "source_page": "https://commons.wikimedia.org/wiki/File:New_Horizons_KBO_January_1,_2019_Artwork.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/New_Horizons_KBO_January_1%2C_2019_Artwork.jpg/1280px-New_Horizons_KBO_January_1%2C_2019_Artwork.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-09-S04": {
+      "cached_at": "2026-12-18T07:30:18.871455+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-09-S04.jpg",
+      "query": "William Temple Hornaday National Mall 1886 animals",
+      "score": 31,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Triceratops,_Temporary_Dinosaur_Exhibit,_National_Museum_of_Natural_History,_Washington,_D.C._(14505803193).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Triceratops%2C_Temporary_Dinosaur_Exhibit%2C_National_Museum_of_Natural_History%2C_Washington%2C_D.C._%2814505803193%29.jpg/1280px-Triceratops%2C_Temporary_Dinosaur_Exhibit%2C_National_Museum_of_Natural_History%2C_Washington%2C_D.C._%2814505803193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-09-S05": {
+      "cached_at": "2026-12-18T07:31:04.138217+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-09-S05.jpg",
+      "query": "Didymos asteroid rotating in space",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_System_After_DART_Impact_(2023-006).png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Didymos-Dimorphos_System_After_DART_Impact_%282023-006%29.png/1280px-Didymos-Dimorphos_System_After_DART_Impact_%282023-006%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -27751,6 +27911,10 @@
       "date": "2026-12-07",
       "fact_id": "FACT-2026-12-07-S06"
     },
+    "4109087e3d3b093ed5b30bd0": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S06"
+    },
     "416db9e9d2a427e42152866b": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S06"
@@ -28907,6 +29071,10 @@
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S12"
     },
+    "7069fbe316d5f21d66e11655": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S05"
+    },
     "709b7e1ee90a5c275948a12e": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S13"
@@ -29163,6 +29331,10 @@
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S12"
     },
+    "7a82306647b7c534d0be4149": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S09"
+    },
     "7a886f486a6264a1ca8a29e2": {
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S09"
@@ -29371,6 +29543,10 @@
       "date": "2026-12-04",
       "fact_id": "FACT-2026-12-04-S19"
     },
+    "84d2f8e5c836d3314a5e91cf": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S08"
+    },
     "84d63cad32e6ad369e7d5c43": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S02"
@@ -29466,6 +29642,10 @@
     "8968082d3c627efd6855b444": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S19"
+    },
+    "896e3559ab328b77f42b2860": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S07"
     },
     "89705a4725a15d112eedba52": {
       "date": "2026-10-09",
@@ -29598,6 +29778,10 @@
     "8eff37c4e0a28a88756f5430": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S17"
+    },
+    "8f8b8852ce3b174c54e19470": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S02"
     },
     "8fa3fabfede552bd00aeaab5": {
       "date": "2026-10-17",
@@ -29970,6 +30154,10 @@
     "9faf089ac1953eef85cf29b9": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S04"
+    },
+    "9fc11ceaa806d3898adf2681": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S10"
     },
     "9fc6e2bf7e2572a3a9235e63": {
       "date": "2026-11-12",
@@ -30715,9 +30903,17 @@
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S01"
     },
+    "c045c2b681bc9319ef496cca": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S04"
+    },
     "c04723a19ecff6f78a50198f": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S05"
+    },
+    "c06cb13c5a641d6f90b0fe94": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S03"
     },
     "c0b55cd6c12c400dd6e1fe40": {
       "date": "2026-12-03",
@@ -34688,6 +34884,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-09",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-18T07:31:44.020483+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
