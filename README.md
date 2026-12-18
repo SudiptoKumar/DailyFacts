@@ -25,6 +25,7 @@ Short verified fact cards published automatically to Telegram.
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Daily Facts phone screenshot" width="300" /> |
 
+
 </div>
 
 > Production-oriented Telegram publisher for **@FactsNewsroom** with an exact-date fact database, deterministic two-batch scheduling, persistent publication state, image relevance checks, optional Cerebras editorial refinement, and GitHub Actions recovery logic.
@@ -32,14 +33,13 @@ Short verified fact cards published automatically to Telegram.
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh daily facts stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh daily facts stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
@@ -955,12 +955,11 @@ This build combines the scheduler/hardening changes with the complete supplied d
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
