@@ -1,7 +1,66 @@
-# Daily Facts Telegram Bot
-### V2.14 Full
+<div align="center">
+
+<img src=".github/assets/logo.jpg" alt="Daily Facts logo" width="112" height="112" />
+
+# Daily Facts
+
+**Facts only, every day, on Telegram.**
+
+Short verified fact cards published automatically to Telegram.
+
+[![Live](https://img.shields.io/badge/Live-@FactsNewsroom-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://t.me/FactsNewsroom)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Daily Facts](https://t.me/FactsNewsroom)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Daily Facts desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Daily Facts phone screenshot" width="300" /> |
+
+</div>
 
 > Production-oriented Telegram publisher for **@FactsNewsroom** with an exact-date fact database, deterministic two-batch scheduling, persistent publication state, image relevance checks, optional Cerebras editorial refinement, and GitHub Actions recovery logic.
+
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh daily facts stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
 
 ---
 
@@ -888,3 +947,23 @@ Daily Facts V2.14 Full
 ```
 
 This build combines the scheduler/hardening changes with the complete supplied database and a complete runnable repository.
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
