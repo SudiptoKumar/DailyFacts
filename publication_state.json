@@ -19185,6 +19185,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-10": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-10-S01",
+            "FACT-2026-12-10-S02",
+            "FACT-2026-12-10-S03",
+            "FACT-2026-12-10-S04",
+            "FACT-2026-12-10-S05",
+            "FACT-2026-12-10-S06",
+            "FACT-2026-12-10-S07",
+            "FACT-2026-12-10-S08",
+            "FACT-2026-12-10-S09",
+            "FACT-2026-12-10-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-19T07:13:53.073675+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-19T07:11:03.774887+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-10-S01": {
+          "batch": 1,
+          "claim_key": "1eb21e71b1eb6b5368b13a53",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Jupiter_from_August_19,_2020.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1581,
+          "published_at": "2026-12-19T07:11:07.404560+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S02": {
+          "batch": 1,
+          "claim_key": "c23ac62c791ca97205873d0d",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Gold_Belt_Tour_Scenic_and_Historic_Byway_-_Petrified_Tree_Stumps_-_NARA_-_7718659.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1582,
+          "published_at": "2026-12-19T07:11:11.461444+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S03": {
+          "batch": 1,
+          "claim_key": "4a8d2f86d9935beb372ed6df",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1583,
+          "published_at": "2026-12-19T07:11:33.884666+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S04": {
+          "batch": 1,
+          "claim_key": "7b28e5e467502b506197b3e3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1584,
+          "published_at": "2026-12-19T07:11:35.792531+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S05": {
+          "batch": 1,
+          "claim_key": "24a8a069d73f2ea5100f80bf",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Clouds_on_Hot_Jupiters.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1585,
+          "published_at": "2026-12-19T07:12:18.987526+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S06": {
+          "batch": 1,
+          "claim_key": "bad23c55b64564512193db92",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1586,
+          "published_at": "2026-12-19T07:13:22.426860+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S07": {
+          "batch": 1,
+          "claim_key": "376ebb0ffe72529271edb9cb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1587,
+          "published_at": "2026-12-19T07:13:26.154616+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S08": {
+          "batch": 1,
+          "claim_key": "886ea1463aecd550f0a84465",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1588,
+          "published_at": "2026-12-19T07:13:29.011151+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S09": {
+          "batch": 1,
+          "claim_key": "7458f752e3a0a30989c0ea05",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1589,
+          "published_at": "2026-12-19T07:13:30.994452+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S10": {
+          "batch": 1,
+          "claim_key": "540e8602df68e1f176e3bd01",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1590,
+          "published_at": "2026-12-19T07:13:53.054552+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -26681,6 +26816,33 @@
       "score": 19,
       "source_page": "https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_System_After_DART_Impact_(2023-006).png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Didymos-Dimorphos_System_After_DART_Impact_%282023-006%29.png/1280px-Didymos-Dimorphos_System_After_DART_Impact_%282023-006%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-10-S01": {
+      "cached_at": "2026-12-19T07:11:06.268781+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-10-S01.jpg",
+      "query": "Jupiter planet rotating, cloud bands visible",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jupiter_from_August_19,_2020.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jupiter_from_August_19%2C_2020.jpg/1280px-Jupiter_from_August_19%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-10-S02": {
+      "cached_at": "2026-12-19T07:11:09.832516+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-10-S02.jpg",
+      "query": "Petrified Forest National Monument 1906 Theodore Roosevelt",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gold_Belt_Tour_Scenic_and_Historic_Byway_-_Petrified_Tree_Stumps_-_NARA_-_7718659.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gold_Belt_Tour_Scenic_and_Historic_Byway_-_Petrified_Tree_Stumps_-_NARA_-_7718659.jpg/1280px-Gold_Belt_Tour_Scenic_and_Historic_Byway_-_Petrified_Tree_Stumps_-_NARA_-_7718659.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-10-S05": {
+      "cached_at": "2026-12-19T07:12:17.586062+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-10-S05.jpg",
+      "query": "Ganymede facing Jupiter tidally locked",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Clouds_on_Hot_Jupiters.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Clouds_on_Hot_Jupiters.jpg/1280px-Clouds_on_Hot_Jupiters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -27332,6 +27494,10 @@
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S16"
     },
+    "1eb21e71b1eb6b5368b13a53": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S01"
+    },
     "1ee2a91b2a9f37aca57448c087380e4f444faaf9": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S12"
@@ -27451,6 +27617,10 @@
     "248b084b21e926b409f07912": {
       "date": "2026-11-30",
       "fact_id": "FACT-2026-11-30-S03"
+    },
+    "24a8a069d73f2ea5100f80bf": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S05"
     },
     "24ca929870aa8a9e13ad973f": {
       "date": "2026-11-29",
@@ -27823,6 +27993,10 @@
     "3716c500ba40a4a4be94e58c": {
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S10"
+    },
+    "376ebb0ffe72529271edb9cb": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S07"
     },
     "376f8dc43f31640ebf1f5097": {
       "date": "2026-10-12",
@@ -28240,6 +28414,10 @@
       "date": "2026-11-26",
       "fact_id": "FACT-2026-11-26-S17"
     },
+    "4a8d2f86d9935beb372ed6df": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S03"
+    },
     "4ad59fdfc7f1ba408afe42ee": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S19"
@@ -28483,6 +28661,10 @@
     "53e0cd1896c19a60f1df07a5": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S11"
+    },
+    "540e8602df68e1f176e3bd01": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S10"
     },
     "5420146feb6016eebfcd4258": {
       "date": "2026-10-18",
@@ -29316,6 +29498,10 @@
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S07"
     },
+    "7458f752e3a0a30989c0ea05": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S09"
+    },
     "747002fc7e07648a21643bbd": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S13"
@@ -29491,6 +29677,10 @@
     "7b17fa2086c4066a08183538": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S16"
+    },
+    "7b28e5e467502b506197b3e3": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S04"
     },
     "7b920ab988377be700715ce8": {
       "date": "2026-11-24",
@@ -29747,6 +29937,10 @@
     "88548f082794f41d196bf9f8": {
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S03"
+    },
+    "886ea1463aecd550f0a84465": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S08"
     },
     "8882909b5cdaca213697e8a7": {
       "date": "2026-11-07",
@@ -30956,6 +31150,10 @@
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S14"
     },
+    "bad23c55b64564512193db92": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S06"
+    },
     "baddd4c483a1b49148fe5fef": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S01"
@@ -31107,6 +31305,10 @@
     "c22cf21a6f34e313c1ea3c3240155df0bafc619d": {
       "date": "2026-09-28",
       "fact_id": "FACT-2026-09-28-S10"
+    },
+    "c23ac62c791ca97205873d0d": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S02"
     },
     "c259b1d3179bbde2124a0b96": {
       "date": "2026-12-02",
@@ -35085,6 +35287,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-10",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-19T07:13:53.073696+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
