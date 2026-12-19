@@ -19082,6 +19082,25 @@
           "published_count": 9,
           "started_at": "2026-12-18T07:29:47.112997+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-09-S11",
+            "FACT-2026-12-09-S12",
+            "FACT-2026-12-09-S13",
+            "FACT-2026-12-09-S14",
+            "FACT-2026-12-09-S15",
+            "FACT-2026-12-09-S16",
+            "FACT-2026-12-09-S17",
+            "FACT-2026-12-09-S18",
+            "FACT-2026-12-09-S19",
+            "FACT-2026-12-09-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-19T15:45:58.364210+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-19T15:44:25.503858+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -19181,6 +19200,116 @@
           "image_source": "Generated card",
           "message_id": 1570,
           "published_at": "2026-12-18T07:31:43.999184+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S11": {
+          "batch": 2,
+          "claim_key": "37f0c303df3b4b6132256ea7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1591,
+          "published_at": "2026-12-19T15:44:28.594255+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S12": {
+          "batch": 2,
+          "claim_key": "9c637a7896cf073cdb9a81bb",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Smoke_and_Vog_from_Taal_Volcano_(MODIS_2022-04-02).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1592,
+          "published_at": "2026-12-19T15:44:34.951194+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S13": {
+          "batch": 2,
+          "claim_key": "93044414cf297ef984a733b9",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PIA22156_-_Arsia_Mons.tif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1593,
+          "published_at": "2026-12-19T15:44:40.089458+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S14": {
+          "batch": 2,
+          "claim_key": "7f5dfa90101109df07f46723",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1594,
+          "published_at": "2026-12-19T15:44:42.196507+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S15": {
+          "batch": 2,
+          "claim_key": "2a87176861f482b930d216d0",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1595,
+          "published_at": "2026-12-19T15:44:44.295519+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S16": {
+          "batch": 2,
+          "claim_key": "a1a03423c0f065f497627854",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1596,
+          "published_at": "2026-12-19T15:45:08.234072+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S17": {
+          "batch": 2,
+          "claim_key": "9333b68dc4cb7080c1712f8a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1597,
+          "published_at": "2026-12-19T15:45:11.366258+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S18": {
+          "batch": 2,
+          "claim_key": "04ea17e85dee167ecc561892",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1598,
+          "published_at": "2026-12-19T15:45:54.381717+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S19": {
+          "batch": 2,
+          "claim_key": "c09155646440afb6d64d6e94",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1599,
+          "published_at": "2026-12-19T15:45:56.355981+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-09-S20": {
+          "batch": 2,
+          "claim_key": "2613c11770444245b02b463c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1600,
+          "published_at": "2026-12-19T15:45:58.333241+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -26817,6 +26946,24 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_System_After_DART_Impact_(2023-006).png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Didymos-Dimorphos_System_After_DART_Impact_%282023-006%29.png/1280px-Didymos-Dimorphos_System_After_DART_Impact_%282023-006%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-09-S12": {
+      "cached_at": "2026-12-19T15:44:33.288419+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-09-S12.jpg",
+      "query": "phreatomagmatic eruption magma water interaction",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Smoke_and_Vog_from_Taal_Volcano_(MODIS_2022-04-02).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Smoke_and_Vog_from_Taal_Volcano_%28MODIS_2022-04-02%29.jpg/1280px-Smoke_and_Vog_from_Taal_Volcano_%28MODIS_2022-04-02%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-09-S13": {
+      "cached_at": "2026-12-19T15:44:38.113727+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-09-S13.jpg",
+      "query": "Kilauea summit caldera collapse 2018",
+      "score": 29,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PIA22156_-_Arsia_Mons.tif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/PIA22156_-_Arsia_Mons.tif/lossy-page1-1280px-PIA22156_-_Arsia_Mons.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-10-S01": {
       "cached_at": "2026-12-19T07:11:06.268781+00:00",
       "credit": "Wikimedia Commons",
@@ -26953,6 +27100,10 @@
     "04e0c8f24181f60ee5836f6e": {
       "date": "2026-12-06",
       "fact_id": "FACT-2026-12-06-S05"
+    },
+    "04ea17e85dee167ecc561892": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S18"
     },
     "05109910aa03932d1b661ed9": {
       "date": "2026-11-21",
@@ -27638,6 +27789,10 @@
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S05"
     },
+    "2613c11770444245b02b463c": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S20"
+    },
     "265f7059a84281c126c5512b": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S13"
@@ -27741,6 +27896,10 @@
     "2a4b45833b4c849c8f20df78": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S14"
+    },
+    "2a87176861f482b930d216d0": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S15"
     },
     "2a9f9943b07bcb5e594ee8c6": {
       "date": "2026-11-11",
@@ -28013,6 +28172,10 @@
     "37cab111d39fd46f86349b13": {
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S13"
+    },
+    "37f0c303df3b4b6132256ea7": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S11"
     },
     "37f5e04489df9eb39efda43f": {
       "date": "2026-10-31",
@@ -29762,6 +29925,10 @@
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S06"
     },
+    "7f5dfa90101109df07f46723": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S14"
+    },
     "7fbb3cfea9ca8fa5e316edd2": {
       "date": "2026-12-06",
       "fact_id": "FACT-2026-12-06-S16"
@@ -30178,6 +30345,10 @@
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S19"
     },
+    "93044414cf297ef984a733b9": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S13"
+    },
     "9325cbd2735647c8298ff3f1": {
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S11"
@@ -30185,6 +30356,10 @@
     "9331b3ae373496b53711781b": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S02"
+    },
+    "9333b68dc4cb7080c1712f8a": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S17"
     },
     "93608859fe80bfc995eb6845": {
       "date": "2026-11-29",
@@ -30406,6 +30581,10 @@
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S04"
     },
+    "9c637a7896cf073cdb9a81bb": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S12"
+    },
     "9c6d3637c037573e0feaee7c": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S14"
@@ -30537,6 +30716,10 @@
     "a1791c93938eb4952496e99a": {
       "date": "2026-12-03",
       "fact_id": "FACT-2026-12-03-S03"
+    },
+    "a1a03423c0f065f497627854": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S16"
     },
     "a1fd9d431e919e6cd42dcfe2": {
       "date": "2026-10-05",
@@ -31265,6 +31448,10 @@
     "c06cb13c5a641d6f90b0fe94": {
       "date": "2026-12-09",
       "fact_id": "FACT-2026-12-09-S03"
+    },
+    "c09155646440afb6d64d6e94": {
+      "date": "2026-12-09",
+      "fact_id": "FACT-2026-12-09-S19"
     },
     "c0b55cd6c12c400dd6e1fe40": {
       "date": "2026-12-03",
@@ -35303,6 +35490,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-09",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-19T15:45:58.364225+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
