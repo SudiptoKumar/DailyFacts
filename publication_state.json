@@ -19335,6 +19335,25 @@
           "published_count": 10,
           "started_at": "2026-12-19T07:11:03.774887+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-10-S11",
+            "FACT-2026-12-10-S12",
+            "FACT-2026-12-10-S13",
+            "FACT-2026-12-10-S14",
+            "FACT-2026-12-10-S15",
+            "FACT-2026-12-10-S16",
+            "FACT-2026-12-10-S17",
+            "FACT-2026-12-10-S18",
+            "FACT-2026-12-10-S19",
+            "FACT-2026-12-10-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-20T16:02:20.946847+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-20T16:00:37.778657+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -19446,6 +19465,116 @@
           "message_id": 1590,
           "published_at": "2026-12-19T07:13:53.054552+00:00",
           "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S11": {
+          "batch": 2,
+          "claim_key": "a6a5a053ede25ba2fd1350c3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1611,
+          "published_at": "2026-12-20T16:00:42.331910+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S12": {
+          "batch": 2,
+          "claim_key": "d4ee860bc1dba33069ac8cbd",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1612,
+          "published_at": "2026-12-20T16:00:49.305381+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S13": {
+          "batch": 2,
+          "claim_key": "c303ca5340d788b2b47e93c0",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1613,
+          "published_at": "2026-12-20T16:00:52.502305+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S14": {
+          "batch": 2,
+          "claim_key": "ff23549c30de4d5ba0711fd2",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1614,
+          "published_at": "2026-12-20T16:00:56.563025+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S15": {
+          "batch": 2,
+          "claim_key": "33aa43a2bf7e242b586f5d1a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1615,
+          "published_at": "2026-12-20T16:00:59.200427+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S16": {
+          "batch": 2,
+          "claim_key": "36e8b1b7a336e5402a27dba5",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Animal_forms;_a_second_book_of_zoology_(1902)_(18197621941).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1616,
+          "published_at": "2026-12-20T16:01:24.286796+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S17": {
+          "batch": 2,
+          "claim_key": "6402fae4096c73aee2371d54",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Kneeling_bull_holding_a_spouted_vessel_MET_DT848.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1617,
+          "published_at": "2026-12-20T16:01:28.486670+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S18": {
+          "batch": 2,
+          "claim_key": "98c50092c841cd031a17a8f1",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1618,
+          "published_at": "2026-12-20T16:02:12.019702+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S19": {
+          "batch": 2,
+          "claim_key": "3a6149ff7647c0d0e9fb3622",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1619,
+          "published_at": "2026-12-20T16:02:15.824010+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-10-S20": {
+          "batch": 2,
+          "claim_key": "b968ee28b2f69c1f909db20f",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mount_Etna_Volcano_Dawn_at_Patern%C3%B2_Sicilia_Italy_-_Creative_Commons_by_gnuckx_(4772940241).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1620,
+          "published_at": "2026-12-20T16:02:20.923480+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -27126,6 +27255,33 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Clouds_on_Hot_Jupiters.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Clouds_on_Hot_Jupiters.jpg/1280px-Clouds_on_Hot_Jupiters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-10-S16": {
+      "cached_at": "2026-12-20T16:01:21.992863+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-10-S16.jpg",
+      "query": "zoology animal relationships",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Animal_forms;_a_second_book_of_zoology_(1902)_(18197621941).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Animal_forms%3B_a_second_book_of_zoology_%281902%29_%2818197621941%29.jpg/1280px-Animal_forms%3B_a_second_book_of_zoology_%281902%29_%2818197621941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-10-S17": {
+      "cached_at": "2026-12-20T16:01:26.423141+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-10-S17.jpg",
+      "query": "Proto-Elamite silver kneeling bull holding a spouted vessel",
+      "score": 31,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kneeling_bull_holding_a_spouted_vessel_MET_DT848.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kneeling_bull_holding_a_spouted_vessel_MET_DT848.jpg/1280px-Kneeling_bull_holding_a_spouted_vessel_MET_DT848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-10-S20": {
+      "cached_at": "2026-12-20T16:02:19.276750+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-10-S20.jpg",
+      "query": "North flank landslide of Mount St. Helens during the 1980 eruption",
+      "score": 46,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mount_Etna_Volcano_Dawn_at_Patern%C3%B2_Sicilia_Italy_-_Creative_Commons_by_gnuckx_(4772940241).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mount_Etna_Volcano_Dawn_at_Patern%C3%B2_Sicilia_Italy_-_Creative_Commons_by_gnuckx_%284772940241%29.jpg/1280px-Mount_Etna_Volcano_Dawn_at_Patern%C3%B2_Sicilia_Italy_-_Creative_Commons_by_gnuckx_%284772940241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-11-S02": {
       "cached_at": "2026-12-20T07:22:22.265045+00:00",
       "credit": "Wikimedia Commons",
@@ -28261,6 +28417,10 @@
       "date": "2026-12-02",
       "fact_id": "FACT-2026-12-02-S02"
     },
+    "33aa43a2bf7e242b586f5d1a": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S15"
+    },
     "33c06d27baf7db4228142ff4": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S17"
@@ -28308,6 +28468,10 @@
     "36894ca5f4b71267c9e4ee81": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S04"
+    },
+    "36e8b1b7a336e5402a27dba5": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S16"
     },
     "370c5f2e97f20d93124484a0": {
       "date": "2026-10-14",
@@ -28396,6 +28560,10 @@
     "3a373a41733b0df865d6c8d9": {
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S05"
+    },
+    "3a6149ff7647c0d0e9fb3622": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S19"
     },
     "3a67a40e2502e1f6c45333c1": {
       "date": "2026-10-17",
@@ -29440,6 +29608,10 @@
     "63ed18f8d7156ae6fcf6cde6": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S15"
+    },
+    "6402fae4096c73aee2371d54": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S17"
     },
     "64083b010987376fd19d41d5": {
       "date": "2026-11-26",
@@ -30665,6 +30837,10 @@
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S09"
     },
+    "98c50092c841cd031a17a8f1": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S18"
+    },
     "98ebb45d80f0c5d1196fe1b7": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S12"
@@ -31004,6 +31180,10 @@
     "a6a11e3d2624122d4472a866": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S10"
+    },
+    "a6a5a053ede25ba2fd1350c3": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S11"
     },
     "a6a6f8deb7101444959b064f": {
       "date": "2026-11-28",
@@ -31469,6 +31649,10 @@
       "date": "2026-11-08",
       "fact_id": "FACT-2026-11-08-S15"
     },
+    "b968ee28b2f69c1f909db20f": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S20"
+    },
     "b96e617954784ffbdbfa84cb": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S03"
@@ -31688,6 +31872,10 @@
     "c28ae4aa8e672b6e878cf96d": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S11"
+    },
+    "c303ca5340d788b2b47e93c0": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S13"
     },
     "c3176bba0cdf259346aca195": {
       "date": "2026-11-24",
@@ -32092,6 +32280,10 @@
     "d4b8a35a6447b62053dbd8aa": {
       "date": "2026-10-01",
       "fact_id": "FACT-2026-10-01-S20"
+    },
+    "d4ee860bc1dba33069ac8cbd": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S12"
     },
     "d4fe64e9d86c7333d0d9eacc": {
       "date": "2026-11-25",
@@ -32992,6 +33184,10 @@
     "fed0ca59eade6f831847f2fa2f97c2802cafa39f": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S07"
+    },
+    "ff23549c30de4d5ba0711fd2": {
+      "date": "2026-12-10",
+      "fact_id": "FACT-2026-12-10-S14"
     },
     "ffb47721918700d173276fc7": {
       "date": "2026-10-09",
@@ -35706,6 +35902,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-10",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-20T16:02:20.946862+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
