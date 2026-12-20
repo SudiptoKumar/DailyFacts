@@ -19449,6 +19449,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-11": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-11-S01",
+            "FACT-2026-12-11-S02",
+            "FACT-2026-12-11-S03",
+            "FACT-2026-12-11-S04",
+            "FACT-2026-12-11-S05",
+            "FACT-2026-12-11-S06",
+            "FACT-2026-12-11-S07",
+            "FACT-2026-12-11-S08",
+            "FACT-2026-12-11-S09",
+            "FACT-2026-12-11-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-20T07:23:07.895596+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-20T07:20:13.644283+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-11-S01": {
+          "batch": 1,
+          "claim_key": "01e2147f2bf818017b8074a5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1601,
+          "published_at": "2026-12-20T07:20:38.043955+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S02": {
+          "batch": 1,
+          "claim_key": "2831d9080ce96cbfc27cf839",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1602,
+          "published_at": "2026-12-20T07:22:23.819690+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S03": {
+          "batch": 1,
+          "claim_key": "5dff98ebfc5635258459c5ce",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1603,
+          "published_at": "2026-12-20T07:22:27.167793+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S04": {
+          "batch": 1,
+          "claim_key": "a2fd687ba5c275779752fa79",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1604,
+          "published_at": "2026-12-20T07:22:29.919345+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S05": {
+          "batch": 1,
+          "claim_key": "090f5d91e28628c86d420d1b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1605,
+          "published_at": "2026-12-20T07:22:31.828907+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S06": {
+          "batch": 1,
+          "claim_key": "19135420240ed36a6b3b5ec6",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1606,
+          "published_at": "2026-12-20T07:22:33.803597+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S07": {
+          "batch": 1,
+          "claim_key": "bd60672ab1a17ad910c1cbde",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1607,
+          "published_at": "2026-12-20T07:22:35.647886+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S08": {
+          "batch": 1,
+          "claim_key": "0da8ac3a2a53070ce1278718",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1608,
+          "published_at": "2026-12-20T07:22:38.196675+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S09": {
+          "batch": 1,
+          "claim_key": "70cd7f7e1e8f82f4899beab5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1609,
+          "published_at": "2026-12-20T07:22:52.305174+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S10": {
+          "batch": 1,
+          "claim_key": "c488b1aee9eb8faf89c69a33",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1610,
+          "published_at": "2026-12-20T07:23:07.867702+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -26990,6 +27125,15 @@
       "score": 26,
       "source_page": "https://commons.wikimedia.org/wiki/File:Clouds_on_Hot_Jupiters.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Clouds_on_Hot_Jupiters.jpg/1280px-Clouds_on_Hot_Jupiters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-11-S02": {
+      "cached_at": "2026-12-20T07:22:22.265045+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-11-S02.jpg",
+      "query": "close-up of a coral polyp showing its hard skeleton protecting the soft body",
+      "score": 25,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff/lossy-page1-960px-Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -27040,6 +27184,10 @@
     "01563b4d97d00fc0b5a81828": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S14"
+    },
+    "01e2147f2bf818017b8074a5": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S01"
     },
     "01e65233979772f03ee82801": {
       "date": "2026-11-15",
@@ -27152,6 +27300,10 @@
     "08fd9ded508888f6c509fa37": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S18"
+    },
+    "090f5d91e28628c86d420d1b": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S05"
     },
     "0949a2f58b9960fd342595c4": {
       "date": "2026-11-30",
@@ -27268,6 +27420,10 @@
     "0d6fbbf837deadd53de63a51": {
       "date": "2026-11-28",
       "fact_id": "FACT-2026-11-28-S14"
+    },
+    "0da8ac3a2a53070ce1278718": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S08"
     },
     "0dd34dd3ee4af520507dafd3": {
       "date": "2026-10-19",
@@ -27536,6 +27692,10 @@
     "1912a24250b56d376b465f80": {
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S14"
+    },
+    "19135420240ed36a6b3b5ec6": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S06"
     },
     "191836a271873fd2d4d68772": {
       "date": "2026-11-17",
@@ -27852,6 +28012,10 @@
     "27dfdfd689261add8fe2c101": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S09"
+    },
+    "2831d9080ce96cbfc27cf839": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S02"
     },
     "2835d441a6ec61a948aa7518": {
       "date": "2026-10-07",
@@ -29109,6 +29273,10 @@
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S13"
     },
+    "5dff98ebfc5635258459c5ce": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S03"
+    },
     "5e20d1a1b8b2568df860e313e8301772f463a186": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S03"
@@ -29560,6 +29728,10 @@
     "709b7e1ee90a5c275948a12e": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S13"
+    },
+    "70cd7f7e1e8f82f4899beab5": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S09"
     },
     "70ce65f5cef711dea95c8747": {
       "date": "2026-11-04",
@@ -30753,6 +30925,10 @@
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S01"
     },
+    "a2fd687ba5c275779752fa79": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S04"
+    },
     "a34c9b95da80b24e49b78d58": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S13"
@@ -31373,6 +31549,10 @@
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S06"
     },
+    "bd60672ab1a17ad910c1cbde": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S07"
+    },
     "bd767096937323d1c4e04530": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S17"
@@ -31560,6 +31740,10 @@
     "c482e75f8916471ff64e259f": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S10"
+    },
+    "c488b1aee9eb8faf89c69a33": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S10"
     },
     "c52af8d01583eed01b81a34c": {
       "date": "2026-11-27",
@@ -35506,6 +35690,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-11",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-20T07:23:07.895614+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
