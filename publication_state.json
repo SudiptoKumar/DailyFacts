@@ -19713,6 +19713,130 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-12": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-12-S01",
+            "FACT-2026-12-12-S02",
+            "FACT-2026-12-12-S03",
+            "FACT-2026-12-12-S04",
+            "FACT-2026-12-12-S05",
+            "FACT-2026-12-12-S06",
+            "FACT-2026-12-12-S07",
+            "FACT-2026-12-12-S08",
+            "FACT-2026-12-12-S09",
+            "FACT-2026-12-12-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-21T08:06:13.917894+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-21T08:03:13.334235+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-12-S01": {
+          "batch": 1,
+          "claim_key": "218ac20c2187c62cf24783e7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1621,
+          "published_at": "2026-12-21T08:03:18.443470+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S02": {
+          "batch": 1,
+          "claim_key": "279c9632dd24a8c09987ab9d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1622,
+          "published_at": "2026-12-21T08:03:42.613254+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S03": {
+          "batch": 1,
+          "claim_key": "a8959315c3f0229b31fc5b0d",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:SolarConstantJupiter.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1623,
+          "published_at": "2026-12-21T08:04:27.469165+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S04": {
+          "batch": 1,
+          "claim_key": "2c9385f0540df9ed45b88c60",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Birds_of_Yellowstone_and_Grand_Teton_National_Parks_(197-%3F)_(20197290970).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1624,
+          "published_at": "2026-12-21T08:04:32.205618+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S05": {
+          "batch": 1,
+          "claim_key": "a12ce7e29b84b3746bd5c041",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mercury_shadown.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1625,
+          "published_at": "2026-12-21T08:04:58.448686+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S07": {
+          "batch": 1,
+          "claim_key": "7638b9d9cb1b0859846f6361",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1626,
+          "published_at": "2026-12-21T08:06:02.545266+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S08": {
+          "batch": 1,
+          "claim_key": "8a8305e2aa235bace494b9b5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1627,
+          "published_at": "2026-12-21T08:06:06.230531+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S09": {
+          "batch": 1,
+          "claim_key": "24aa15eaea17182edf17ce8a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1628,
+          "published_at": "2026-12-21T08:06:09.596931+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-12-S10": {
+          "batch": 1,
+          "claim_key": "8bf1d5fba14c97bb0d7d5239",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1629,
+          "published_at": "2026-12-21T08:06:13.895883+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -27290,6 +27414,33 @@
       "score": 25,
       "source_page": "https://commons.wikimedia.org/wiki/File:Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff/lossy-page1-960px-Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-12-S03": {
+      "cached_at": "2026-12-21T08:04:26.064133+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-12-S03.jpg",
+      "query": "Jupiter positioned 5.2 astronomical units from the Sun, view of the planet in space",
+      "score": 33,
+      "source_page": "https://commons.wikimedia.org/wiki/File:SolarConstantJupiter.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SolarConstantJupiter.svg/1280px-SolarConstantJupiter.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-12-S04": {
+      "cached_at": "2026-12-21T08:04:30.135596+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-12-S04.jpg",
+      "query": "Yellowstone National Park fish species",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Birds_of_Yellowstone_and_Grand_Teton_National_Parks_(197-%3F)_(20197290970).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Birds_of_Yellowstone_and_Grand_Teton_National_Parks_%28197-%3F%29_%2820197290970%29.jpg/1280px-Birds_of_Yellowstone_and_Grand_Teton_National_Parks_%28197-%3F%29_%2820197290970%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-12-S05": {
+      "cached_at": "2026-12-21T08:04:33.925668+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-12-S05.jpg",
+      "query": "Mercury planet surface",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mercury_shadown.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mercury_shadown.jpg/1280px-Mercury_shadown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -28017,6 +28168,10 @@
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S03"
     },
+    "218ac20c2187c62cf24783e7": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S01"
+    },
     "218f283c719b983c272f2c9b": {
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S11"
@@ -28089,6 +28244,10 @@
       "date": "2026-12-10",
       "fact_id": "FACT-2026-12-10-S05"
     },
+    "24aa15eaea17182edf17ce8a": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S09"
+    },
     "24ca929870aa8a9e13ad973f": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S10"
@@ -28152,6 +28311,10 @@
     "279afc1ac3ed45ac2a6c8649": {
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S08"
+    },
+    "279c9632dd24a8c09987ab9d": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S02"
     },
     "27a066b54d26868707293444": {
       "date": "2026-12-03",
@@ -28272,6 +28435,10 @@
     "2c2397f2340be2638b83b8c7": {
       "date": "2026-12-06",
       "fact_id": "FACT-2026-12-06-S20"
+    },
+    "2c9385f0540df9ed45b88c60": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S04"
     },
     "2cdb627e4b976cbad3fc1c64e656a227e99444ce": {
       "date": "2026-09-28",
@@ -30077,6 +30244,10 @@
       "date": "2026-12-03",
       "fact_id": "FACT-2026-12-03-S12"
     },
+    "7638b9d9cb1b0859846f6361": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S07"
+    },
     "76975def62b83fdf91ae61cc": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S06"
@@ -30533,6 +30704,10 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S16"
     },
+    "8a8305e2aa235bace494b9b5": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S08"
+    },
     "8a9ec3256943fc14cd8007a5": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S01"
@@ -30552,6 +30727,10 @@
     "8bb6386c04ea5ed5f7a545cf": {
       "date": "2026-12-02",
       "fact_id": "FACT-2026-12-02-S11"
+    },
+    "8bf1d5fba14c97bb0d7d5239": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S10"
     },
     "8c027ac853f5102c2f787eae": {
       "date": "2026-10-25",
@@ -31061,6 +31240,10 @@
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S07"
     },
+    "a12ce7e29b84b3746bd5c041": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S05"
+    },
     "a1791c93938eb4952496e99a": {
       "date": "2026-12-03",
       "fact_id": "FACT-2026-12-03-S03"
@@ -31248,6 +31431,10 @@
     "a862eaa01e82534d41d6425d": {
       "date": "2026-10-13",
       "fact_id": "FACT-2026-10-13-S08"
+    },
+    "a8959315c3f0229b31fc5b0d": {
+      "date": "2026-12-12",
+      "fact_id": "FACT-2026-12-12-S03"
     },
     "a8a7e367c63143d9c88582ee": {
       "date": "2026-10-21",
@@ -35918,6 +36105,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-12",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-21T08:06:13.917937+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
