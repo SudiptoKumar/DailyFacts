@@ -19599,6 +19599,25 @@
           "published_count": 10,
           "started_at": "2026-12-20T07:20:13.644283+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-11-S11",
+            "FACT-2026-12-11-S12",
+            "FACT-2026-12-11-S13",
+            "FACT-2026-12-11-S14",
+            "FACT-2026-12-11-S15",
+            "FACT-2026-12-11-S16",
+            "FACT-2026-12-11-S17",
+            "FACT-2026-12-11-S18",
+            "FACT-2026-12-11-S19",
+            "FACT-2026-12-11-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-21T20:09:57.051192+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-21T20:07:58.894025+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -19709,6 +19728,116 @@
           "image_source": "Generated card",
           "message_id": 1610,
           "published_at": "2026-12-20T07:23:07.867702+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S11": {
+          "batch": 2,
+          "claim_key": "da889ccc595d81fd27cac9b5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1630,
+          "published_at": "2026-12-21T20:08:04.470296+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S12": {
+          "batch": 2,
+          "claim_key": "1cbff6b35a63c0ce1937163a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:The_gray-green_Chinle_Formation_was_deposited_during_a_very_warm,_wet_time,_with_swamps_and_lots_of_organic_matter._(20f103de-d037-45e9-84e4-64a22bbfc08b).JPG",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1631,
+          "published_at": "2026-12-21T20:08:24.320940+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S13": {
+          "batch": 2,
+          "claim_key": "71e806082f67edef34f62deb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1632,
+          "published_at": "2026-12-21T20:08:27.927511+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S14": {
+          "batch": 2,
+          "claim_key": "93e47867cc09b268742f32ab",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1633,
+          "published_at": "2026-12-21T20:08:30.492076+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S15": {
+          "batch": 2,
+          "claim_key": "6fec118540611c51017ceac7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1634,
+          "published_at": "2026-12-21T20:08:33.149997+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S16": {
+          "batch": 2,
+          "claim_key": "8dfeebeebaa85da0701a5d4b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1635,
+          "published_at": "2026-12-21T20:08:37.828972+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S17": {
+          "batch": 2,
+          "claim_key": "6cdb19d67f85657868ceb89f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1636,
+          "published_at": "2026-12-21T20:08:40.439019+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S18": {
+          "batch": 2,
+          "claim_key": "05c714968bbff1440ab46153",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1637,
+          "published_at": "2026-12-21T20:09:05.240104+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S19": {
+          "batch": 2,
+          "claim_key": "53a83a02c3657a3714508a93",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1638,
+          "published_at": "2026-12-21T20:09:51.388997+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-11-S20": {
+          "batch": 2,
+          "claim_key": "f23b8a5ddee04ac672bc37ba",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1639,
+          "published_at": "2026-12-21T20:09:57.028952+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -27415,6 +27544,15 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff/lossy-page1-960px-Envisat_image_of_the_Great_Barrier_Reef_off_Australia%27s_Queensland_coast_ESA233136.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-11-S12": {
+      "cached_at": "2026-12-21T20:08:07.261887+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-11-S12.jpg",
+      "query": "rock layers in Capitol Reef National Park",
+      "score": 27,
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_gray-green_Chinle_Formation_was_deposited_during_a_very_warm,_wet_time,_with_swamps_and_lots_of_organic_matter._(20f103de-d037-45e9-84e4-64a22bbfc08b).JPG",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/The_gray-green_Chinle_Formation_was_deposited_during_a_very_warm%2C_wet_time%2C_with_swamps_and_lots_of_organic_matter._%2820f103de-d037-45e9-84e4-64a22bbfc08b%29.JPG/1280px-The_gray-green_Chinle_Formation_was_deposited_during_a_very_warm%2C_wet_time%2C_with_swamps_and_lots_of_organic_matter._%2820f103de-d037-45e9-84e4-64a22bbfc08b%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-12-S03": {
       "cached_at": "2026-12-21T08:04:26.064133+00:00",
       "credit": "Wikimedia Commons",
@@ -27567,6 +27705,10 @@
     "0568f0c07542e52ea5ce3e48": {
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S03"
+    },
+    "05c714968bbff1440ab46153": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S18"
     },
     "05edae8cf685e5bbaef8f884": {
       "date": "2026-11-10",
@@ -28095,6 +28237,10 @@
     "1c9468dca706d3281907c664": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S10"
+    },
+    "1cbff6b35a63c0ce1937163a": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S12"
     },
     "1db78455e3cd9d419709866541a1a1a284909a8e": {
       "date": "2026-09-27",
@@ -29316,6 +29462,10 @@
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S10"
     },
+    "53a83a02c3657a3714508a93": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S19"
+    },
     "53b1be5ef2b7ed7247710a5b": {
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S08"
@@ -29984,6 +30134,10 @@
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S11"
     },
+    "6cdb19d67f85657868ceb89f": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S17"
+    },
     "6d397ed4fe3e7c8e8709a4dd": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S16"
@@ -30044,6 +30198,10 @@
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S11"
     },
+    "6fec118540611c51017ceac7": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S15"
+    },
     "7013e4af3dd1368dc08700f8": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S07"
@@ -30091,6 +30249,10 @@
     "7191c869043d3c8f1d4a71d0": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S07"
+    },
+    "71e806082f67edef34f62deb": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S13"
     },
     "7210e4abf01540d7acc0ed6c": {
       "date": "2026-11-23",
@@ -30780,6 +30942,10 @@
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S03"
     },
+    "8dfeebeebaa85da0701a5d4b": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S16"
+    },
     "8e03bcef445011d3ed5bf487": {
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S19"
@@ -30911,6 +31077,10 @@
     "93c9784361fa452d672e975f": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S17"
+    },
+    "93e47867cc09b268742f32ab": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S14"
     },
     "94081642b2503bfef1737fb2": {
       "date": "2026-10-19",
@@ -32572,6 +32742,10 @@
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S20"
     },
+    "da889ccc595d81fd27cac9b5": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S11"
+    },
     "dabf86edab6c2925675d3916": {
       "date": "2026-12-07",
       "fact_id": "FACT-2026-12-07-S13"
@@ -33079,6 +33253,10 @@
     "f1cfb056fe4930e995d26736": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S12"
+    },
+    "f23b8a5ddee04ac672bc37ba": {
+      "date": "2026-12-11",
+      "fact_id": "FACT-2026-12-11-S20"
     },
     "f302b597826c5907d1a85485": {
       "date": "2026-11-22",
@@ -36121,6 +36299,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-11",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-21T20:09:57.051217+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
