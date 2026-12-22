@@ -19966,6 +19966,130 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-13": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-13-S01",
+            "FACT-2026-12-13-S02",
+            "FACT-2026-12-13-S03",
+            "FACT-2026-12-13-S04",
+            "FACT-2026-12-13-S05",
+            "FACT-2026-12-13-S06",
+            "FACT-2026-12-13-S07",
+            "FACT-2026-12-13-S08",
+            "FACT-2026-12-13-S09",
+            "FACT-2026-12-13-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-22T08:11:53.181139+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-22T08:09:19.522029+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-13-S01": {
+          "batch": 1,
+          "claim_key": "8542ac836cf56b11526806c0",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1640,
+          "published_at": "2026-12-22T08:09:23.456790+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S02": {
+          "batch": 1,
+          "claim_key": "2cff849ebad112ce3cce3f2d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1641,
+          "published_at": "2026-12-22T08:09:46.969149+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S03": {
+          "batch": 1,
+          "claim_key": "7edf9e3f9ae5b3c6c80b984e",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mars_from_Hubble_(Dec._13,_1990).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1642,
+          "published_at": "2026-12-22T08:09:49.594604+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S04": {
+          "batch": 1,
+          "claim_key": "e427c5a6175f62d68d0c6da5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1643,
+          "published_at": "2026-12-22T08:10:33.208740+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S05": {
+          "batch": 1,
+          "claim_key": "f0f8b31fc4ae813e5bf23d75",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1644,
+          "published_at": "2026-12-22T08:11:37.155577+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S07": {
+          "batch": 1,
+          "claim_key": "c677da9a6b7bb7fd7167e3b7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1645,
+          "published_at": "2026-12-22T08:11:41.664877+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S08": {
+          "batch": 1,
+          "claim_key": "c29e6ce6bbddee37b3ab47fe",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1646,
+          "published_at": "2026-12-22T08:11:45.409491+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S09": {
+          "batch": 1,
+          "claim_key": "00f868bbaccc926e78f525c7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1647,
+          "published_at": "2026-12-22T08:11:49.554957+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-13-S10": {
+          "batch": 1,
+          "claim_key": "41d5edfdc47e2ada10d4a287",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1648,
+          "published_at": "2026-12-22T08:11:53.162643+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -27579,6 +27703,24 @@
       "score": 20,
       "source_page": "https://commons.wikimedia.org/wiki/File:Mercury_shadown.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mercury_shadown.jpg/1280px-Mercury_shadown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-13-S03": {
+      "cached_at": "2026-12-22T08:09:48.260212+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-13-S03.jpg",
+      "query": "Mars planet image showing its size relative to Earth",
+      "score": 39,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mars_from_Hubble_(Dec._13,_1990).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mars_from_Hubble_%28Dec._13%2C_1990%29.jpg/1280px-Mars_from_Hubble_%28Dec._13%2C_1990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-13-S05": {
+      "cached_at": "2026-12-22T08:11:35.729297+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-13-S05.jpg",
+      "query": "Ganymede planet surface",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg/1280px-Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -27613,6 +27755,10 @@
     "00dfd59c42cf9f2110e2fe14": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S17"
+    },
+    "00f868bbaccc926e78f525c7": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S09"
     },
     "01170c2406a4522d22efcd26": {
       "date": "2026-11-22",
@@ -28598,6 +28744,10 @@
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S05"
     },
+    "2cff849ebad112ce3cce3f2d": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S02"
+    },
     "2d12d822bf7139a334843a3da35a83e05cf51a32": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S02"
@@ -29041,6 +29191,10 @@
     "419bc6436e431c52597acac01aef3cde3289721d": {
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S03"
+    },
+    "41d5edfdc47e2ada10d4a287": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S10"
     },
     "42394e88f081e99da4d38dff": {
       "date": "2026-11-04",
@@ -30598,6 +30752,10 @@
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S20"
     },
+    "7edf9e3f9ae5b3c6c80b984e": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S03"
+    },
     "7eec52dd0693864c3653a6f6": {
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S06"
@@ -30721,6 +30879,10 @@
     "84d63cad32e6ad369e7d5c43": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S02"
+    },
+    "8542ac836cf56b11526806c0": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S01"
     },
     "8544c4ab4607ac295b507080": {
       "date": "2026-11-12",
@@ -32230,6 +32392,10 @@
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S11"
     },
+    "c29e6ce6bbddee37b3ab47fe": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S08"
+    },
     "c303ca5340d788b2b47e93c0": {
       "date": "2026-12-10",
       "fact_id": "FACT-2026-12-10-S13"
@@ -32317,6 +32483,10 @@
     "c647171d3c326282453263fa": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S06"
+    },
+    "c677da9a6b7bb7fd7167e3b7": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S07"
     },
     "c6819f09653c8e6782b7bf9b": {
       "date": "2026-10-03",
@@ -32986,6 +33156,10 @@
       "date": "2026-11-21",
       "fact_id": "FACT-2026-11-21-S02"
     },
+    "e427c5a6175f62d68d0c6da5": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S04"
+    },
     "e473dbf8ac4b93fd0af173ec": {
       "date": "2026-11-02",
       "fact_id": "FACT-2026-11-02-S02"
@@ -33241,6 +33415,10 @@
     "f069b24f88baaf7f8341de85": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S07"
+    },
+    "f0f8b31fc4ae813e5bf23d75": {
+      "date": "2026-12-13",
+      "fact_id": "FACT-2026-12-13-S05"
     },
     "f1721b5f45bea14078bfd1af": {
       "date": "2026-11-19",
@@ -36315,6 +36493,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-13",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-22T08:11:53.181182+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
