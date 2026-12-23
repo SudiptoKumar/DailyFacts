@@ -20219,6 +20219,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-14": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-14-S01",
+            "FACT-2026-12-14-S02",
+            "FACT-2026-12-14-S03",
+            "FACT-2026-12-14-S04",
+            "FACT-2026-12-14-S05",
+            "FACT-2026-12-14-S06",
+            "FACT-2026-12-14-S07",
+            "FACT-2026-12-14-S08",
+            "FACT-2026-12-14-S09",
+            "FACT-2026-12-14-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-23T08:02:39.147008+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-23T08:00:07.128360+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-14-S01": {
+          "batch": 1,
+          "claim_key": "59ae60009ec83aaff8bf4e89",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1659,
+          "published_at": "2026-12-23T08:00:10.418685+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S02": {
+          "batch": 1,
+          "claim_key": "02a2bf7335eb91d7eb9f47d7",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1660,
+          "published_at": "2026-12-23T08:01:13.626509+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S03": {
+          "batch": 1,
+          "claim_key": "e736c68c03b1c7035b191d19",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1661,
+          "published_at": "2026-12-23T08:01:17.049267+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S04": {
+          "batch": 1,
+          "claim_key": "1d141584a5636eac10dd2892",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1662,
+          "published_at": "2026-12-23T08:01:22.751014+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S05": {
+          "batch": 1,
+          "claim_key": "fdd46d624970cb30169e5bbb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1663,
+          "published_at": "2026-12-23T08:01:24.678157+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S06": {
+          "batch": 1,
+          "claim_key": "e33a100b2f20df0cef30f9cb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1664,
+          "published_at": "2026-12-23T08:02:27.987932+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S07": {
+          "batch": 1,
+          "claim_key": "74f0f83aea2bd898406c5d63",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1665,
+          "published_at": "2026-12-23T08:02:31.209192+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S08": {
+          "batch": 1,
+          "claim_key": "3e21a06e87ee1a82a10405da",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_(P-070474-00-19).tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1666,
+          "published_at": "2026-12-23T08:02:34.346949+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S09": {
+          "batch": 1,
+          "claim_key": "2466c239364256dcedc6b6e9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1667,
+          "published_at": "2026-12-23T08:02:37.193630+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S10": {
+          "batch": 1,
+          "claim_key": "b4ded9b0501b9e4ebc6b85ad",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1668,
+          "published_at": "2026-12-23T08:02:39.125621+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -27859,6 +27994,15 @@
       "score": 20,
       "source_page": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg/1280px-Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-14-S08": {
+      "cached_at": "2026-12-23T08:02:32.749830+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-14-S08.jpg",
+      "query": "map showing dark green regions that represent areas with many species, many of which are unique to those locations",
+      "score": 27,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_(P-070474-00-19).tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_%28P-070474-00-19%29.tiff/lossy-page1-1280px-Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_%28P-070474-00-19%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -27933,6 +28077,10 @@
     "02906801378a4c165e328327": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S19"
+    },
+    "02a2bf7335eb91d7eb9f47d7": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S02"
     },
     "02b8bc9d61e98405c5e88b00": {
       "date": "2026-10-19",
@@ -28526,6 +28674,10 @@
       "date": "2026-12-11",
       "fact_id": "FACT-2026-12-11-S12"
     },
+    "1d141584a5636eac10dd2892": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S04"
+    },
     "1db78455e3cd9d419709866541a1a1a284909a8e": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S03"
@@ -28661,6 +28813,10 @@
     "24383544d477defdcad2a6ce": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S20"
+    },
+    "2466c239364256dcedc6b6e9": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S09"
     },
     "248ad12ba9cff44eab1fce09": {
       "date": "2026-11-24",
@@ -29273,6 +29429,10 @@
     "3e00b76f2bf559cff3800199": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S04"
+    },
+    "3e21a06e87ee1a82a10405da": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S08"
     },
     "3ea2c7006517e267ad53b8ea": {
       "date": "2026-12-03",
@@ -29913,6 +30073,10 @@
     "599ed4b3886f7a841dfc34e1": {
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S18"
+    },
+    "59ae60009ec83aaff8bf4e89": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S01"
     },
     "59f01444a88d81b5403fe64c": {
       "date": "2026-10-30",
@@ -30657,6 +30821,10 @@
     "74d37231207c0629ad8d3dc2": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S20"
+    },
+    "74f0f83aea2bd898406c5d63": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S07"
     },
     "7512a4ff867ff230c9ccabb2": {
       "date": "2026-12-01",
@@ -32194,6 +32362,10 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S14"
     },
+    "b4ded9b0501b9e4ebc6b85ad": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S10"
+    },
     "b50c136f0216259e2496a259": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S17"
@@ -33302,6 +33474,10 @@
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S06"
     },
+    "e33a100b2f20df0cef30f9cb": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S06"
+    },
     "e375714af7a488390268d2ad": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S12"
@@ -33401,6 +33577,10 @@
     "e73488cb1eb34a26dab86161": {
       "date": "2026-12-06",
       "fact_id": "FACT-2026-12-06-S18"
+    },
+    "e736c68c03b1c7035b191d19": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S03"
     },
     "e741b09ea433e61d6eaf9edf": {
       "date": "2026-11-05",
@@ -33881,6 +34061,10 @@
     "fdcb76b11d87fa2f9ca62175": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S16"
+    },
+    "fdd46d624970cb30169e5bbb": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S05"
     },
     "fdf5122929c4136285e1c7a4": {
       "date": "2026-11-28",
@@ -36703,6 +36887,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-14",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-23T08:02:39.147026+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
