@@ -20369,6 +20369,25 @@
           "published_count": 10,
           "started_at": "2026-12-23T08:00:07.128360+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-14-S11",
+            "FACT-2026-12-14-S12",
+            "FACT-2026-12-14-S13",
+            "FACT-2026-12-14-S14",
+            "FACT-2026-12-14-S15",
+            "FACT-2026-12-14-S16",
+            "FACT-2026-12-14-S17",
+            "FACT-2026-12-14-S18",
+            "FACT-2026-12-14-S19",
+            "FACT-2026-12-14-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-24T17:38:10.388869+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-24T17:36:26.177993+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -20479,6 +20498,116 @@
           "image_source": "Generated card",
           "message_id": 1668,
           "published_at": "2026-12-23T08:02:39.125621+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S11": {
+          "batch": 2,
+          "claim_key": "e270e69e26bdd507725a95d3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1689,
+          "published_at": "2026-12-24T17:36:32.155256+00:00",
+          "send_mode": "card",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S12": {
+          "batch": 2,
+          "claim_key": "b84a5a0de28acf647b469351",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1690,
+          "published_at": "2026-12-24T17:36:37.282425+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S13": {
+          "batch": 2,
+          "claim_key": "c769ddf8a25e19a1401f57d5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1691,
+          "published_at": "2026-12-24T17:36:41.101780+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S14": {
+          "batch": 2,
+          "claim_key": "5b348eddbc67547ca400901c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1692,
+          "published_at": "2026-12-24T17:36:43.988479+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S15": {
+          "batch": 2,
+          "claim_key": "1d041cec65f6baa883bf19a3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1693,
+          "published_at": "2026-12-24T17:36:46.821554+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S16": {
+          "batch": 2,
+          "claim_key": "ba8fc84bde7df7a6bd30c36f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1694,
+          "published_at": "2026-12-24T17:37:10.748620+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S17": {
+          "batch": 2,
+          "claim_key": "50b88b3de37d7945a9bbc522",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1695,
+          "published_at": "2026-12-24T17:37:15.254686+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S18": {
+          "batch": 2,
+          "claim_key": "99fc0c81c6589a1ab4d14e3a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:The_global_ocean_conveyor_belt_ESA510472.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1696,
+          "published_at": "2026-12-24T17:37:59.596437+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S19": {
+          "batch": 2,
+          "claim_key": "419a126fa074c6e82440a2e9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1697,
+          "published_at": "2026-12-24T17:38:04.830250+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-14-S20": {
+          "batch": 2,
+          "claim_key": "fd30ef6ea5ef293255200bd4",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1698,
+          "published_at": "2026-12-24T17:38:10.360390+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -28267,6 +28396,15 @@
       "score": 27,
       "source_page": "https://commons.wikimedia.org/wiki/File:Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_(P-070474-00-19).tiff",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_%28P-070474-00-19%29.tiff/lossy-page1-1280px-Caldas_Novas_State_Park_protects_Cerrado_biodiversity_in_Brazil_%28P-070474-00-19%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-14-S18": {
+      "cached_at": "2026-12-24T17:37:57.759787+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-14-S18.jpg",
+      "query": "global ocean currents map showing circulation patterns",
+      "score": 26,
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_global_ocean_conveyor_belt_ESA510472.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_global_ocean_conveyor_belt_ESA510472.jpg/1280px-The_global_ocean_conveyor_belt_ESA510472.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -28953,6 +29091,10 @@
     "1cbff6b35a63c0ce1937163a": {
       "date": "2026-12-11",
       "fact_id": "FACT-2026-12-11-S12"
+    },
+    "1d041cec65f6baa883bf19a3": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S15"
     },
     "1d141584a5636eac10dd2892": {
       "date": "2026-12-14",
@@ -29774,6 +29916,10 @@
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S13"
     },
+    "419a126fa074c6e82440a2e9": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S19"
+    },
     "419bc6436e431c52597acac01aef3cde3289721d": {
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S03"
@@ -30126,6 +30272,10 @@
       "date": "2026-10-24",
       "fact_id": "FACT-2026-10-24-S14"
     },
+    "50b88b3de37d7945a9bbc522": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S17"
+    },
     "50f4c515ce6c93d9c93d341b": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S03"
@@ -30417,6 +30567,10 @@
     "5ae2786f468baf2edf0672bb": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S04"
+    },
+    "5b348eddbc67547ca400901c": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S14"
     },
     "5b4fcbd61b9a11e91afd4b9f": {
       "date": "2026-10-24",
@@ -32010,6 +32164,10 @@
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S20"
     },
+    "99fc0c81c6589a1ab4d14e3a": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S18"
+    },
     "9a1b2279ad35ebe58ffe3081": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S01"
@@ -32782,6 +32940,10 @@
       "date": "2026-09-30",
       "fact_id": "FACT-2026-09-30-S04"
     },
+    "b84a5a0de28acf647b469351": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S12"
+    },
     "b85f609a1c39257090bc2664": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S16"
@@ -32853,6 +33015,10 @@
     "ba8c392016ba3d530779111b": {
       "date": "2026-12-12",
       "fact_id": "FACT-2026-12-12-S19"
+    },
+    "ba8fc84bde7df7a6bd30c36f": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S16"
     },
     "bac9fa1dcc4bff807c6a22e2": {
       "date": "2026-10-20",
@@ -33169,6 +33335,10 @@
     "c6e8303887a3f18428f22207": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S11"
+    },
+    "c769ddf8a25e19a1401f57d5": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S13"
     },
     "c7cb4372051bbd337bbe59172707f878dcfe1bae": {
       "date": "2026-09-24",
@@ -33798,6 +33968,10 @@
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S08"
     },
+    "e270e69e26bdd507725a95d3": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S11"
+    },
     "e2ad52f6fbbef647ee38880a": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S07"
@@ -34389,6 +34563,10 @@
     "fce784d4474ea5d41eb808e7": {
       "date": "2026-12-07",
       "fact_id": "FACT-2026-12-07-S20"
+    },
+    "fd30ef6ea5ef293255200bd4": {
+      "date": "2026-12-14",
+      "fact_id": "FACT-2026-12-14-S20"
     },
     "fd41a7c8a1996842e83fb3b5": {
       "date": "2026-10-26",
@@ -37279,6 +37457,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-14",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-24T17:38:10.388887+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
