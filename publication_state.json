@@ -20747,6 +20747,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-16": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-16-S01",
+            "FACT-2026-12-16-S02",
+            "FACT-2026-12-16-S03",
+            "FACT-2026-12-16-S04",
+            "FACT-2026-12-16-S05",
+            "FACT-2026-12-16-S06",
+            "FACT-2026-12-16-S07",
+            "FACT-2026-12-16-S08",
+            "FACT-2026-12-16-S09",
+            "FACT-2026-12-16-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-25T08:21:33.305633+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-25T08:18:43.379077+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-16-S01": {
+          "batch": 1,
+          "claim_key": "5dbf61ce14d54d90ff19312d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1699,
+          "published_at": "2026-12-25T08:19:06.364232+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S02": {
+          "batch": 1,
+          "claim_key": "35faf983fdd4d44fa1432fe3",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Two_arrows_-_a_story_of_red_and_white_(1886)_(14591132478).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1700,
+          "published_at": "2026-12-25T08:19:50.358545+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S03": {
+          "batch": 1,
+          "claim_key": "09efa9e30d5daf8c164ab565",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:First_sighting_of_Caloris_(annotated)_ESA24328649.png",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1701,
+          "published_at": "2026-12-25T08:20:53.924611+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S04": {
+          "batch": 1,
+          "claim_key": "71580780313a2dd6978b3e59",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Seapen_-_Retriever_Seamount.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1702,
+          "published_at": "2026-12-25T08:20:57.271795+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S05": {
+          "batch": 1,
+          "claim_key": "1a8dc15d4f0657d3ae2332b5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1703,
+          "published_at": "2026-12-25T08:20:59.702650+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S06": {
+          "batch": 1,
+          "claim_key": "1d14c6c4a4050737ca22443f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1704,
+          "published_at": "2026-12-25T08:21:02.881262+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S07": {
+          "batch": 1,
+          "claim_key": "80aadbc64e8ca2cabfdac4a5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1705,
+          "published_at": "2026-12-25T08:21:05.700433+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S08": {
+          "batch": 1,
+          "claim_key": "25ea5728b21c65f08124b16b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1706,
+          "published_at": "2026-12-25T08:21:08.326458+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S09": {
+          "batch": 1,
+          "claim_key": "e1ebe5d405048a685682f3de",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1707,
+          "published_at": "2026-12-25T08:21:11.254193+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S10": {
+          "batch": 1,
+          "claim_key": "bedcf412dd14d45111381ffa",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1708,
+          "published_at": "2026-12-25T08:21:33.271860+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -28405,6 +28540,33 @@
       "score": 26,
       "source_page": "https://commons.wikimedia.org/wiki/File:The_global_ocean_conveyor_belt_ESA510472.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_global_ocean_conveyor_belt_ESA510472.jpg/1280px-The_global_ocean_conveyor_belt_ESA510472.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-16-S02": {
+      "cached_at": "2026-12-25T08:19:48.609251+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-16-S02.jpg",
+      "query": "American bison herd 1886",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Two_arrows_-_a_story_of_red_and_white_(1886)_(14591132478).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Two_arrows_-_a_story_of_red_and_white_%281886%29_%2814591132478%29.jpg/1280px-Two_arrows_-_a_story_of_red_and_white_%281886%29_%2814591132478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-16-S03": {
+      "cached_at": "2026-12-25T08:20:52.557899+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-16-S03.jpg",
+      "query": "Mercury planet exosphere composition",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:First_sighting_of_Caloris_(annotated)_ESA24328649.png",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/First_sighting_of_Caloris_%28annotated%29_ESA24328649.png/1280px-First_sighting_of_Caloris_%28annotated%29_ESA24328649.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-16-S04": {
+      "cached_at": "2026-12-25T08:20:55.954482+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-16-S04.jpg",
+      "query": "octocoral polyp eight tentacles",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Seapen_-_Retriever_Seamount.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Seapen_-_Retriever_Seamount.jpg/1280px-Seapen_-_Retriever_Seamount.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -28631,6 +28793,10 @@
     "09cbaca23b94d554b9728dc8": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S03"
+    },
+    "09efa9e30d5daf8c164ab565": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S03"
     },
     "0a03c9b602e82e8b6f7d2be6": {
       "date": "2026-11-20",
@@ -29020,6 +29186,10 @@
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S19"
     },
+    "1a8dc15d4f0657d3ae2332b5": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S05"
+    },
     "1aa31f5eb7cb26ec726cd4f1": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S18"
@@ -29099,6 +29269,10 @@
     "1d141584a5636eac10dd2892": {
       "date": "2026-12-14",
       "fact_id": "FACT-2026-12-14-S04"
+    },
+    "1d14c6c4a4050737ca22443f": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S06"
     },
     "1db78455e3cd9d419709866541a1a1a284909a8e": {
       "date": "2026-09-27",
@@ -29271,6 +29445,10 @@
     "25e0f45711fe47b597059185": {
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S05"
+    },
+    "25ea5728b21c65f08124b16b": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S08"
     },
     "2613c11770444245b02b463c": {
       "date": "2026-12-09",
@@ -29643,6 +29821,10 @@
     "35d8ef29a94701c635b0efb3aeb51be40c9533d5": {
       "date": "2026-09-27",
       "fact_id": "FACT-2026-09-27-S09"
+    },
+    "35faf983fdd4d44fa1432fe3": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S02"
     },
     "363d619eb17dbee17914d71c": {
       "date": "2026-10-11",
@@ -30656,6 +30838,10 @@
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S10"
     },
+    "5dbf61ce14d54d90ff19312d": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S01"
+    },
     "5dec01f2d79a3f5a1bc0bdbd": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S13"
@@ -31156,6 +31342,10 @@
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S18"
     },
+    "71580780313a2dd6978b3e59": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S04"
+    },
     "718c15e48afa1f51d40e0978": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S02"
@@ -31559,6 +31749,10 @@
     "809cf0434f1b4ec8b4a1d9f5": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S03"
+    },
+    "80aadbc64e8ca2cabfdac4a5": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S07"
     },
     "80cb8ae7a09240c8afb0d29b": {
       "date": "2026-10-09",
@@ -33108,6 +33302,10 @@
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S18"
     },
+    "bedcf412dd14d45111381ffa": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S10"
+    },
     "befdb77844c6d3e1d1a1cade": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S06"
@@ -33943,6 +34141,10 @@
     "e17b3289d654fb4198e23436": {
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S07"
+    },
+    "e1ebe5d405048a685682f3de": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S09"
     },
     "e1ee299596f162385b5d977b": {
       "date": "2026-10-24",
@@ -37473,6 +37675,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-16",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-25T08:21:33.305647+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
