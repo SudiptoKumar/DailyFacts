@@ -20897,6 +20897,25 @@
           "published_count": 10,
           "started_at": "2026-12-25T08:18:43.379077+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-16-S11",
+            "FACT-2026-12-16-S12",
+            "FACT-2026-12-16-S13",
+            "FACT-2026-12-16-S14",
+            "FACT-2026-12-16-S15",
+            "FACT-2026-12-16-S16",
+            "FACT-2026-12-16-S17",
+            "FACT-2026-12-16-S18",
+            "FACT-2026-12-16-S19",
+            "FACT-2026-12-16-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-26T16:50:17.484119+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-26T16:47:46.148124+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -21007,6 +21026,116 @@
           "image_source": "Generated card",
           "message_id": 1708,
           "published_at": "2026-12-25T08:21:33.271860+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S11": {
+          "batch": 2,
+          "claim_key": "58b5a240485d93ff7dc6925d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1729,
+          "published_at": "2026-12-26T16:47:49.935101+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S12": {
+          "batch": 2,
+          "claim_key": "27954fcd98bf71d97663c428",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1730,
+          "published_at": "2026-12-26T16:48:14.655157+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S13": {
+          "batch": 2,
+          "claim_key": "a50d275bde22191975a6bb88",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1731,
+          "published_at": "2026-12-26T16:48:18.267093+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S14": {
+          "batch": 2,
+          "claim_key": "4fc88b03279585f6209b9b44",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1732,
+          "published_at": "2026-12-26T16:49:00.613957+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S15": {
+          "batch": 2,
+          "claim_key": "e8cadb51455fa77e203a2266",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1733,
+          "published_at": "2026-12-26T16:49:03.699191+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S16": {
+          "batch": 2,
+          "claim_key": "2ab0e40603cc151ec0eebb13",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1734,
+          "published_at": "2026-12-26T16:50:06.877418+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S17": {
+          "batch": 2,
+          "claim_key": "d1555254b5fe1d55697295a9",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ptolemy%27s_geography,_a_brief_account_of_all_the_printed_editions_down_to_1730.djvu",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1735,
+          "published_at": "2026-12-26T16:50:10.766889+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S18": {
+          "batch": 2,
+          "claim_key": "ca358c1eedaf833717cf9f4a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1736,
+          "published_at": "2026-12-26T16:50:13.760380+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S19": {
+          "batch": 2,
+          "claim_key": "546f85140d932e96cceb9234",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1737,
+          "published_at": "2026-12-26T16:50:15.500035+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-16-S20": {
+          "batch": 2,
+          "claim_key": "291a96ae3e32e5c898f50d7b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1738,
+          "published_at": "2026-12-26T16:50:17.461509+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -28832,6 +28961,15 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Seapen_-_Retriever_Seamount.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Seapen_-_Retriever_Seamount.jpg/1280px-Seapen_-_Retriever_Seamount.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-16-S17": {
+      "cached_at": "2026-12-26T16:50:09.230508+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-16-S17.jpg",
+      "query": "Ptolemy ancient geography manuscript",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ptolemy%27s_geography,_a_brief_account_of_all_the_printed_editions_down_to_1730.djvu",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ptolemy%27s_geography%2C_a_brief_account_of_all_the_printed_editions_down_to_1730.djvu/page1-1280px-Ptolemy%27s_geography%2C_a_brief_account_of_all_the_printed_editions_down_to_1730.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-17-S01": {
       "cached_at": "2026-12-26T07:57:02.746098+00:00",
       "credit": "Wikimedia Commons",
@@ -29780,6 +29918,10 @@
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S18"
     },
+    "27954fcd98bf71d97663c428": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S12"
+    },
     "279afc1ac3ed45ac2a6c8649": {
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S08"
@@ -29840,6 +29982,10 @@
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S20"
     },
+    "291a96ae3e32e5c898f50d7b": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S20"
+    },
     "29d3de10257a808a918a46b8": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S10"
@@ -29859,6 +30005,10 @@
     "2a9f9943b07bcb5e594ee8c6": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S19"
+    },
+    "2ab0e40603cc151ec0eebb13": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S16"
     },
     "2b0b5774a9be6d158d351b54": {
       "date": "2026-11-30",
@@ -30728,6 +30878,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S08"
     },
+    "4fc88b03279585f6209b9b44": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S14"
+    },
     "502cda165084b5a5c6e50ab0": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S15"
@@ -30876,6 +31030,10 @@
       "date": "2026-12-17",
       "fact_id": "FACT-2026-12-17-S01"
     },
+    "546f85140d932e96cceb9234": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S19"
+    },
     "54d758cb1d8cad2e82913ff5": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S09"
@@ -30979,6 +31137,10 @@
     "589a2bf9f540e923c3a0302b": {
       "date": "2026-11-25",
       "fact_id": "FACT-2026-11-25-S12"
+    },
+    "58b5a240485d93ff7dc6925d": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S11"
     },
     "58b6495dd4f5bfafc8b6c9a4": {
       "date": "2026-10-08",
@@ -32984,6 +33146,10 @@
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S20"
     },
+    "a50d275bde22191975a6bb88": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S13"
+    },
     "a564fea3d86d5e47a449006f": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S15"
@@ -33940,6 +34106,10 @@
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S08"
     },
+    "ca358c1eedaf833717cf9f4a": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S18"
+    },
     "ca7792f962d36852207a069b": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S06"
@@ -34091,6 +34261,10 @@
     "d0ff1f3eb597cb9f2ba73ba1": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S18"
+    },
+    "d1555254b5fe1d55697295a9": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S17"
     },
     "d1a17a5b370c3e0eadd391df": {
       "date": "2026-12-02",
@@ -34679,6 +34853,10 @@
     "e89a303320c5a1c4a421864e": {
       "date": "2026-11-20",
       "fact_id": "FACT-2026-11-20-S16"
+    },
+    "e8cadb51455fa77e203a2266": {
+      "date": "2026-12-16",
+      "fact_id": "FACT-2026-12-16-S15"
     },
     "e98bb8163d72dea99fb38ff1": {
       "date": "2026-10-27",
@@ -38085,6 +38263,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-16",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-26T16:50:17.484136+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
