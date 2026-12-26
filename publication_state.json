@@ -21011,6 +21011,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-17": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-17-S01",
+            "FACT-2026-12-17-S02",
+            "FACT-2026-12-17-S03",
+            "FACT-2026-12-17-S04",
+            "FACT-2026-12-17-S05",
+            "FACT-2026-12-17-S06",
+            "FACT-2026-12-17-S07",
+            "FACT-2026-12-17-S08",
+            "FACT-2026-12-17-S09",
+            "FACT-2026-12-17-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-26T07:59:32.863083+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-26T07:56:59.799615+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-17-S01": {
+          "batch": 1,
+          "claim_key": "5462b7bc5b44cd0ce3614677",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Ultima_Thule_vs_Comet_67P-C-G_ESA19248991.jpeg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1719,
+          "published_at": "2026-12-26T07:57:04.333499+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S02": {
+          "batch": 1,
+          "claim_key": "e3c211cb97e94949335a626c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1720,
+          "published_at": "2026-12-26T07:58:07.851717+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S03": {
+          "batch": 1,
+          "claim_key": "415974a4a3fa8eb5a694c43c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1721,
+          "published_at": "2026-12-26T07:58:11.100016+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S04": {
+          "batch": 1,
+          "claim_key": "460b18aa29e56007ccc405a2",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1722,
+          "published_at": "2026-12-26T07:58:13.797720+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S05": {
+          "batch": 1,
+          "claim_key": "7ffe59e6886dd5eb52c41284",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Saturn%27s_northern_hemisphere.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1723,
+          "published_at": "2026-12-26T07:59:17.645649+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S06": {
+          "batch": 1,
+          "claim_key": "ba8b2d7ae96389a962da681a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1724,
+          "published_at": "2026-12-26T07:59:20.575069+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S07": {
+          "batch": 1,
+          "claim_key": "08c5d3af61c1cea2575bc74f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1725,
+          "published_at": "2026-12-26T07:59:23.054372+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S08": {
+          "batch": 1,
+          "claim_key": "396d75006887120c78ed1486",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1726,
+          "published_at": "2026-12-26T07:59:25.157354+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S09": {
+          "batch": 1,
+          "claim_key": "e26c345476efcf2323286476",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1727,
+          "published_at": "2026-12-26T07:59:27.489899+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S10": {
+          "batch": 1,
+          "claim_key": "6ff52adceaad06598b24505f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1728,
+          "published_at": "2026-12-26T07:59:32.835833+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -28696,6 +28831,24 @@
       "score": 22,
       "source_page": "https://commons.wikimedia.org/wiki/File:Seapen_-_Retriever_Seamount.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Seapen_-_Retriever_Seamount.jpg/1280px-Seapen_-_Retriever_Seamount.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-17-S01": {
+      "cached_at": "2026-12-26T07:57:02.746098+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-17-S01.jpg",
+      "query": "Arrokoth orbit around the Sun",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ultima_Thule_vs_Comet_67P-C-G_ESA19248991.jpeg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ultima_Thule_vs_Comet_67P-C-G_ESA19248991.jpeg/1280px-Ultima_Thule_vs_Comet_67P-C-G_ESA19248991.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-17-S05": {
+      "cached_at": "2026-12-26T07:59:16.110944+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-17-S05.jpg",
+      "query": "Saturn with its moons",
+      "score": 31,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Saturn%27s_northern_hemisphere.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Saturn%27s_northern_hemisphere.jpg/1280px-Saturn%27s_northern_hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -28878,6 +29031,10 @@
     "089a96fafa66b95c5cb5b1ab": {
       "date": "2026-11-18",
       "fact_id": "FACT-2026-11-18-S04"
+    },
+    "08c5d3af61c1cea2575bc74f": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S07"
     },
     "08fd9ded508888f6c509fa37": {
       "date": "2026-11-10",
@@ -30035,6 +30192,10 @@
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S05"
     },
+    "396d75006887120c78ed1486": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S08"
+    },
     "399c939e6c9f5ec90407aa09": {
       "date": "2026-11-03",
       "fact_id": "FACT-2026-11-03-S08"
@@ -30227,6 +30388,10 @@
       "date": "2026-12-09",
       "fact_id": "FACT-2026-12-09-S06"
     },
+    "415974a4a3fa8eb5a694c43c": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S03"
+    },
     "416db9e9d2a427e42152866b": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S06"
@@ -30342,6 +30507,10 @@
     "45d640d8dc0b47927001a55a": {
       "date": "2026-12-07",
       "fact_id": "FACT-2026-12-07-S01"
+    },
+    "460b18aa29e56007ccc405a2": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S04"
     },
     "46404e93967e94036c6d40c2": {
       "date": "2026-11-23",
@@ -30702,6 +30871,10 @@
     "5456aa1c08afb2271380cf0c": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S15"
+    },
+    "5462b7bc5b44cd0ce3614677": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S01"
     },
     "54d758cb1d8cad2e82913ff5": {
       "date": "2026-10-09",
@@ -31439,6 +31612,10 @@
       "date": "2026-12-11",
       "fact_id": "FACT-2026-12-11-S15"
     },
+    "6ff52adceaad06598b24505f": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S10"
+    },
     "7013e4af3dd1368dc08700f8": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S07"
@@ -31870,6 +32047,10 @@
     "7fbb3cfea9ca8fa5e316edd2": {
       "date": "2026-12-06",
       "fact_id": "FACT-2026-12-06-S16"
+    },
+    "7ffe59e6886dd5eb52c41284": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S05"
     },
     "800e345abb4e5168e6be36f0": {
       "date": "2026-11-25",
@@ -33367,6 +33548,10 @@
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S02"
     },
+    "ba8b2d7ae96389a962da681a": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S06"
+    },
     "ba8c392016ba3d530779111b": {
       "date": "2026-12-12",
       "fact_id": "FACT-2026-12-12-S19"
@@ -34331,6 +34516,10 @@
       "date": "2026-10-04",
       "fact_id": "FACT-2026-10-04-S08"
     },
+    "e26c345476efcf2323286476": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S09"
+    },
     "e270e69e26bdd507725a95d3": {
       "date": "2026-12-14",
       "fact_id": "FACT-2026-12-14-S11"
@@ -34366,6 +34555,10 @@
     "e3b303ea5f1b175c1a76d26e": {
       "date": "2026-12-04",
       "fact_id": "FACT-2026-12-04-S20"
+    },
+    "e3c211cb97e94949335a626c": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S02"
     },
     "e3cea8bb33cc3d941e9cd267": {
       "date": "2026-11-21",
@@ -37876,6 +38069,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-17",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-26T07:59:32.863110+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
