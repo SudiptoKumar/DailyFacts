@@ -21275,6 +21275,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-18": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-18-S01",
+            "FACT-2026-12-18-S02",
+            "FACT-2026-12-18-S03",
+            "FACT-2026-12-18-S04",
+            "FACT-2026-12-18-S05",
+            "FACT-2026-12-18-S06",
+            "FACT-2026-12-18-S07",
+            "FACT-2026-12-18-S08",
+            "FACT-2026-12-18-S09",
+            "FACT-2026-12-18-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-27T07:59:33.826071+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-27T07:56:58.670984+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-18-S01": {
+          "batch": 1,
+          "claim_key": "70a418011f04e2b3c74398b8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1739,
+          "published_at": "2026-12-27T07:57:24.094274+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S02": {
+          "batch": 1,
+          "claim_key": "811e2ff8e944f42a67a46de1",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1740,
+          "published_at": "2026-12-27T07:58:07.261081+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S03": {
+          "batch": 1,
+          "claim_key": "6b051e115ecb296d37f133f1",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Mars%E2%80%99_northern_polar_regions_ESA237956.tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1741,
+          "published_at": "2026-12-27T07:58:12.917533+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S04": {
+          "batch": 1,
+          "claim_key": "98266949cf62db896421ca4a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1742,
+          "published_at": "2026-12-27T07:58:15.532214+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S05": {
+          "batch": 1,
+          "claim_key": "fc8849bc1f2a3e0be71e2d92",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1743,
+          "published_at": "2026-12-27T07:59:18.849693+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S06": {
+          "batch": 1,
+          "claim_key": "fef8998777ddf9f9934b8b73",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1744,
+          "published_at": "2026-12-27T07:59:21.975860+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S07": {
+          "batch": 1,
+          "claim_key": "c06f49c6c59f8348c3526438",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1745,
+          "published_at": "2026-12-27T07:59:26.957062+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S08": {
+          "batch": 1,
+          "claim_key": "44bf82549789898447ba9197",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1746,
+          "published_at": "2026-12-27T07:59:29.547355+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S09": {
+          "batch": 1,
+          "claim_key": "c9e51c7c9b9e7ded4283299b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1747,
+          "published_at": "2026-12-27T07:59:31.368548+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S10": {
+          "batch": 1,
+          "claim_key": "0f1ee8bdff0217e2bca2849f",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1748,
+          "published_at": "2026-12-27T07:59:33.800985+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -28987,6 +29122,15 @@
       "score": 31,
       "source_page": "https://commons.wikimedia.org/wiki/File:Saturn%27s_northern_hemisphere.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Saturn%27s_northern_hemisphere.jpg/1280px-Saturn%27s_northern_hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-18-S03": {
+      "cached_at": "2026-12-27T07:58:11.683727+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-18-S03.jpg",
+      "query": "Mars polar regions water ice",
+      "score": 31,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mars%E2%80%99_northern_polar_regions_ESA237956.tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mars%E2%80%99_northern_polar_regions_ESA237956.tiff/lossy-page1-1280px-Mars%E2%80%99_northern_polar_regions_ESA237956.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -29325,6 +29469,10 @@
     "0eda06abc710872585b671e0": {
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S01"
+    },
+    "0f1ee8bdff0217e2bca2849f": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S10"
     },
     "0f25c30514ce086d7e49c6a3": {
       "date": "2026-10-03",
@@ -30618,6 +30766,10 @@
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S02"
     },
+    "44bf82549789898447ba9197": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S08"
+    },
     "44e6fe52dbde7cc821aae8cd": {
       "date": "2026-11-23",
       "fact_id": "FACT-2026-11-23-S12"
@@ -31642,6 +31794,10 @@
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S17"
     },
+    "6b051e115ecb296d37f133f1": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S03"
+    },
     "6b3946746f728afbc9294a5e": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S12"
@@ -31801,6 +31957,10 @@
     "709b7e1ee90a5c275948a12e": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S13"
+    },
+    "70a418011f04e2b3c74398b8": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S01"
     },
     "70cd7f7e1e8f82f4899beab5": {
       "date": "2026-12-11",
@@ -32245,6 +32405,10 @@
     "8112ce6fd6f7e613eeadc38f": {
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S15"
+    },
+    "811e2ff8e944f42a67a46de1": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S02"
     },
     "812a3ec3d862a445c26ccd11b0f3ebae31ade9d6": {
       "date": "2026-09-24",
@@ -32797,6 +32961,10 @@
     "9799ecd888497873e76bc721": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S04"
+    },
+    "98266949cf62db896421ca4a": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S04"
     },
     "986c545295a910d5387d71a2": {
       "date": "2026-11-05",
@@ -33854,6 +34022,10 @@
       "date": "2026-12-09",
       "fact_id": "FACT-2026-12-09-S03"
     },
+    "c06f49c6c59f8348c3526438": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S07"
+    },
     "c09155646440afb6d64d6e94": {
       "date": "2026-12-09",
       "fact_id": "FACT-2026-12-09-S19"
@@ -34085,6 +34257,10 @@
     "c98b18f3fb893f8a829958fa": {
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S14"
+    },
+    "c9e51c7c9b9e7ded4283299b": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S09"
     },
     "ca05dbd2d28c80a60b97b579": {
       "date": "2026-10-25",
@@ -35290,6 +35466,10 @@
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S19"
     },
+    "fc8849bc1f2a3e0be71e2d92": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S05"
+    },
     "fc8f121cfd56696cf5454ffbf3f965a1b200689d": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S07"
@@ -35353,6 +35533,10 @@
     "fed0ca59eade6f831847f2fa2f97c2802cafa39f": {
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S07"
+    },
+    "fef8998777ddf9f9934b8b73": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S06"
     },
     "ff23549c30de4d5ba0711fd2": {
       "date": "2026-12-10",
@@ -38279,6 +38463,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-18",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-27T07:59:33.826085+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
