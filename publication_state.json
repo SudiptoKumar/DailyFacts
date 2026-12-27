@@ -21161,6 +21161,25 @@
           "published_count": 10,
           "started_at": "2026-12-26T07:56:59.799615+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-17-S11",
+            "FACT-2026-12-17-S12",
+            "FACT-2026-12-17-S13",
+            "FACT-2026-12-17-S14",
+            "FACT-2026-12-17-S15",
+            "FACT-2026-12-17-S16",
+            "FACT-2026-12-17-S17",
+            "FACT-2026-12-17-S18",
+            "FACT-2026-12-17-S19",
+            "FACT-2026-12-17-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-27T17:21:04.144677+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-27T17:18:19.379078+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -21271,6 +21290,116 @@
           "image_source": "Generated card",
           "message_id": 1728,
           "published_at": "2026-12-26T07:59:32.835833+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S11": {
+          "batch": 2,
+          "claim_key": "b6da2f2a208c9364fc8ca7f0",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Big_Thomson_Mesa,_Capitol_Reef_National_Park,_Utah.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1749,
+          "published_at": "2026-12-27T17:18:23.917650+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S12": {
+          "batch": 2,
+          "claim_key": "36f471177d2063e95d54cf70",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Haynes_new_guide_and_motorists%27_complete_road_log_of_Yellowstone_National_Park_(1922)_(14780887232).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1750,
+          "published_at": "2026-12-27T17:18:49.749896+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S13": {
+          "batch": 2,
+          "claim_key": "26850950eca5ede25c170920",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1751,
+          "published_at": "2026-12-27T17:18:53.093684+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S14": {
+          "batch": 2,
+          "claim_key": "f11c9e31ed40ae006a760c75",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1752,
+          "published_at": "2026-12-27T17:19:41.705344+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S15": {
+          "batch": 2,
+          "claim_key": "03e9a323f618df7fa827b0a2",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1753,
+          "published_at": "2026-12-27T17:19:45.263607+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S16": {
+          "batch": 2,
+          "claim_key": "19fdcafe9b98915a9a105c9b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1754,
+          "published_at": "2026-12-27T17:19:48.641956+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S17": {
+          "batch": 2,
+          "claim_key": "94468cc6e53f5bb8df3fd09c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1755,
+          "published_at": "2026-12-27T17:19:51.357673+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S18": {
+          "batch": 2,
+          "claim_key": "7e880926f5408f0e2533b226",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1756,
+          "published_at": "2026-12-27T17:19:53.975633+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S19": {
+          "batch": 2,
+          "claim_key": "e11211b8fdcc1a3d4707f2eb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1757,
+          "published_at": "2026-12-27T17:20:57.956634+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-17-S20": {
+          "batch": 2,
+          "claim_key": "bf59ff8bf16b865c5dc7e059",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1758,
+          "published_at": "2026-12-27T17:21:04.119947+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -29123,6 +29252,24 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Saturn%27s_northern_hemisphere.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Saturn%27s_northern_hemisphere.jpg/1280px-Saturn%27s_northern_hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-17-S11": {
+      "cached_at": "2026-12-27T17:18:21.926847+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-17-S11.jpg",
+      "query": "Waterpocket Fold, Capitol Reef National Park",
+      "score": 16,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Big_Thomson_Mesa,_Capitol_Reef_National_Park,_Utah.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Big_Thomson_Mesa%2C_Capitol_Reef_National_Park%2C_Utah.jpg/1280px-Big_Thomson_Mesa%2C_Capitol_Reef_National_Park%2C_Utah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-17-S12": {
+      "cached_at": "2026-12-27T17:18:46.434226+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-17-S12.jpg",
+      "query": "Mammoth Hot Springs active travertine terraces Yellowstone National Park",
+      "score": 38,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Haynes_new_guide_and_motorists%27_complete_road_log_of_Yellowstone_National_Park_(1922)_(14780887232).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Haynes_new_guide_and_motorists%27_complete_road_log_of_Yellowstone_National_Park_%281922%29_%2814780887232%29.jpg/1280px-Haynes_new_guide_and_motorists%27_complete_road_log_of_Yellowstone_National_Park_%281922%29_%2814780887232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-18-S03": {
       "cached_at": "2026-12-27T07:58:11.683727+00:00",
       "credit": "Wikimedia Commons",
@@ -29237,6 +29384,10 @@
     "03e01c40b849600360b38b9a": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S16"
+    },
+    "03e9a323f618df7fa827b0a2": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S15"
     },
     "03ef63e3fb2052ae06626139": {
       "date": "2026-10-05",
@@ -29742,6 +29893,10 @@
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S07"
     },
+    "19fdcafe9b98915a9a105c9b": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S16"
+    },
     "1a007fc1413181f48b29bd8d": {
       "date": "2026-10-09",
       "fact_id": "FACT-2026-10-09-S12"
@@ -30029,6 +30184,10 @@
     "265f7059a84281c126c5512b": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S13"
+    },
+    "26850950eca5ede25c170920": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S13"
     },
     "26c405502b541b4b208caa88": {
       "date": "2026-10-10",
@@ -30425,6 +30584,10 @@
     "36e8b1b7a336e5402a27dba5": {
       "date": "2026-12-10",
       "fact_id": "FACT-2026-12-10-S16"
+    },
+    "36f471177d2063e95d54cf70": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S12"
     },
     "370c5f2e97f20d93124484a0": {
       "date": "2026-10-14",
@@ -32350,6 +32513,10 @@
       "date": "2026-11-06",
       "fact_id": "FACT-2026-11-06-S20"
     },
+    "7e880926f5408f0e2533b226": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S18"
+    },
     "7edf9e3f9ae5b3c6c80b984e": {
       "date": "2026-12-13",
       "fact_id": "FACT-2026-12-13-S03"
@@ -32889,6 +33056,10 @@
     "943f7a8af3ee896363eb0a90": {
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S13"
+    },
+    "94468cc6e53f5bb8df3fd09c": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S17"
     },
     "944c9724adca857760ab7a67": {
       "date": "2026-11-01",
@@ -33754,6 +33925,10 @@
       "date": "2026-11-07",
       "fact_id": "FACT-2026-11-07-S18"
     },
+    "b6da2f2a208c9364fc8ca7f0": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S11"
+    },
     "b6e105ef9fe01467d21817fb": {
       "date": "2026-11-30",
       "fact_id": "FACT-2026-11-30-S06"
@@ -33993,6 +34168,10 @@
     "bf1b64cd585f18e0a6b7d38b": {
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S09"
+    },
+    "bf59ff8bf16b865c5dc7e059": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S20"
     },
     "bfa29323928d2718a651f919": {
       "date": "2026-11-17",
@@ -34818,6 +34997,10 @@
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S13"
     },
+    "e11211b8fdcc1a3d4707f2eb": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S19"
+    },
     "e137dbd0cc493fc765fb4a36": {
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S03"
@@ -35205,6 +35388,10 @@
     "f0f8b31fc4ae813e5bf23d75": {
       "date": "2026-12-13",
       "fact_id": "FACT-2026-12-13-S05"
+    },
+    "f11c9e31ed40ae006a760c75": {
+      "date": "2026-12-17",
+      "fact_id": "FACT-2026-12-17-S14"
     },
     "f1721b5f45bea14078bfd1af": {
       "date": "2026-11-19",
@@ -38479,6 +38666,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-17",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-27T17:21:04.144697+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
