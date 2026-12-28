@@ -21425,6 +21425,25 @@
           "published_count": 10,
           "started_at": "2026-12-27T07:56:58.670984+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-18-S11",
+            "FACT-2026-12-18-S12",
+            "FACT-2026-12-18-S13",
+            "FACT-2026-12-18-S14",
+            "FACT-2026-12-18-S15",
+            "FACT-2026-12-18-S16",
+            "FACT-2026-12-18-S17",
+            "FACT-2026-12-18-S18",
+            "FACT-2026-12-18-S19",
+            "FACT-2026-12-18-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-28T21:26:30.978693+00:00",
+          "published_count": 9,
+          "started_at": "2026-12-28T21:25:01.995708+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -21535,6 +21554,105 @@
           "image_source": "Generated card",
           "message_id": 1748,
           "published_at": "2026-12-27T07:59:33.800985+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S11": {
+          "batch": 2,
+          "claim_key": "fc9d62bcbe238f83ea6d59c3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1769,
+          "published_at": "2026-12-28T21:25:05.431637+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S13": {
+          "batch": 2,
+          "claim_key": "0b9b8e8c5d48b2ef554ce04e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1770,
+          "published_at": "2026-12-28T21:25:08.955818+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S14": {
+          "batch": 2,
+          "claim_key": "045ab9a9536b8294668dcb4c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1771,
+          "published_at": "2026-12-28T21:25:14.008465+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S15": {
+          "batch": 2,
+          "claim_key": "48a60ffdfd10507cefd7b76a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1772,
+          "published_at": "2026-12-28T21:25:16.486419+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S16": {
+          "batch": 2,
+          "claim_key": "8fcef6cd7a3c1060d90c2495",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1773,
+          "published_at": "2026-12-28T21:25:18.627078+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S17": {
+          "batch": 2,
+          "claim_key": "ccced22487387da4b17f993a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1774,
+          "published_at": "2026-12-28T21:25:40.893253+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S18": {
+          "batch": 2,
+          "claim_key": "295da4baaae6d933d35228c0",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1775,
+          "published_at": "2026-12-28T21:25:43.021652+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S19": {
+          "batch": 2,
+          "claim_key": "5101e5072b14e3de35423c99",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_record_of_a_lawsuit_MET_DP162268.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1776,
+          "published_at": "2026-12-28T21:26:27.268785+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-18-S20": {
+          "batch": 2,
+          "claim_key": "0bebf5d6b6e64d3320cba1b2",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1777,
+          "published_at": "2026-12-28T21:26:30.946718+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -29414,6 +29532,15 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Mars%E2%80%99_northern_polar_regions_ESA237956.tiff",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mars%E2%80%99_northern_polar_regions_ESA237956.tiff/lossy-page1-1280px-Mars%E2%80%99_northern_polar_regions_ESA237956.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-18-S19": {
+      "cached_at": "2026-12-28T21:26:25.687502+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-18-S19.jpg",
+      "query": "Old Assyrian Trading Colony cuneiform tablet record of a lawsuit ca. 20th–19th century BCE",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_record_of_a_lawsuit_MET_DP162268.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cuneiform_tablet-_record_of_a_lawsuit_MET_DP162268.jpg/1280px-Cuneiform_tablet-_record_of_a_lawsuit_MET_DP162268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-19-S05": {
       "cached_at": "2026-12-28T09:01:57.277259+00:00",
       "credit": "Wikimedia Commons",
@@ -29544,6 +29671,10 @@
     "042e2bbb67e0e9a8d2444da2": {
       "date": "2026-12-15",
       "fact_id": "FACT-2026-12-15-S02"
+    },
+    "045ab9a9536b8294668dcb4c": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S14"
     },
     "049a783d15ac5f2af2d5d903": {
       "date": "2026-11-18",
@@ -29681,9 +29812,17 @@
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S06"
     },
+    "0b9b8e8c5d48b2ef554ce04e": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S13"
+    },
     "0be489fd10eaa941e44027eb": {
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S16"
+    },
+    "0bebf5d6b6e64d3320cba1b2": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S20"
     },
     "0c041c02b1ceb4f15c6058b5": {
       "date": "2026-10-28",
@@ -30441,6 +30580,10 @@
       "date": "2026-12-16",
       "fact_id": "FACT-2026-12-16-S20"
     },
+    "295da4baaae6d933d35228c0": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S18"
+    },
     "29d3de10257a808a918a46b8": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S10"
@@ -31189,6 +31332,10 @@
       "date": "2026-10-06",
       "fact_id": "FACT-2026-10-06-S12"
     },
+    "48a60ffdfd10507cefd7b76a": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S15"
+    },
     "48c7d8998fbc5e31d28bd314": {
       "date": "2026-12-19",
       "fact_id": "FACT-2026-12-19-S04"
@@ -31396,6 +31543,10 @@
     "50f4c515ce6c93d9c93d341b": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S03"
+    },
+    "5101e5072b14e3de35423c99": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S19"
     },
     "514faa9bb36284906f6b79d8": {
       "date": "2026-11-11",
@@ -33097,6 +33248,10 @@
       "date": "2026-11-05",
       "fact_id": "FACT-2026-11-05-S20"
     },
+    "8fcef6cd7a3c1060d90c2495": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S16"
+    },
     "8ffcc55ff4143ffdc4a3de47": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S01"
@@ -34693,6 +34848,10 @@
       "date": "2026-11-09",
       "fact_id": "FACT-2026-11-09-S07"
     },
+    "ccced22487387da4b17f993a": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S17"
+    },
     "cce9cf70556f85cd13002b25": {
       "date": "2026-12-12",
       "fact_id": "FACT-2026-12-12-S14"
@@ -35844,6 +36003,10 @@
     "fc8f121cfd56696cf5454ffbf3f965a1b200689d": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S07"
+    },
+    "fc9d62bcbe238f83ea6d59c3": {
+      "date": "2026-12-18",
+      "fact_id": "FACT-2026-12-18-S11"
     },
     "fca812698db83f188e9062c8": {
       "date": "2026-11-07",
@@ -38882,6 +39045,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-18",
+      "dry_run": false,
+      "processed": 9,
+      "published_now": 9,
+      "recorded_at": "2026-12-28T21:26:30.978764+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
