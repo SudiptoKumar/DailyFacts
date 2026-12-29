@@ -21678,6 +21678,25 @@
           "published_count": 10,
           "started_at": "2026-12-28T08:59:40.766650+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-19-S11",
+            "FACT-2026-12-19-S12",
+            "FACT-2026-12-19-S13",
+            "FACT-2026-12-19-S14",
+            "FACT-2026-12-19-S15",
+            "FACT-2026-12-19-S16",
+            "FACT-2026-12-19-S17",
+            "FACT-2026-12-19-S18",
+            "FACT-2026-12-19-S19",
+            "FACT-2026-12-19-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-29T18:41:08.117116+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-29T18:39:25.934130+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -21788,6 +21807,116 @@
           "image_source": "Generated card",
           "message_id": 1768,
           "published_at": "2026-12-28T09:02:16.072467+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S11": {
+          "batch": 2,
+          "claim_key": "fa220128ff634f9762b34a63",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1788,
+          "published_at": "2026-12-29T18:39:30.553113+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S12": {
+          "batch": 2,
+          "claim_key": "2af6f46888b2e63cb03bb063",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1789,
+          "published_at": "2026-12-29T18:39:35.914398+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S13": {
+          "batch": 2,
+          "claim_key": "406c13424c127a50c490f2f6",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1790,
+          "published_at": "2026-12-29T18:39:39.343291+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S14": {
+          "batch": 2,
+          "claim_key": "34c8a6ad4d90db20dfd41357",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1791,
+          "published_at": "2026-12-29T18:39:42.090723+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S15": {
+          "batch": 2,
+          "claim_key": "d540121199723390b5083986",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1792,
+          "published_at": "2026-12-29T18:39:44.719491+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S16": {
+          "batch": 2,
+          "claim_key": "79633ab71ae44fc94ad3bd21",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:A_Growth_Spurt_for_Home_Reef_(153941_-_2_20241122_lrg).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1793,
+          "published_at": "2026-12-29T18:40:11.192738+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S17": {
+          "batch": 2,
+          "claim_key": "3d68d706d4d233fa97a74c3e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1794,
+          "published_at": "2026-12-29T18:40:14.971317+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S18": {
+          "batch": 2,
+          "claim_key": "3839e7375754e2b236467bd9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1795,
+          "published_at": "2026-12-29T18:40:58.448918+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S19": {
+          "batch": 2,
+          "claim_key": "78af8100057abbd14d231d3b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1796,
+          "published_at": "2026-12-29T18:41:01.108220+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-19-S20": {
+          "batch": 2,
+          "claim_key": "f231c497feaf4425ec3b361e",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1797,
+          "published_at": "2026-12-29T18:41:08.096554+00:00",
           "send_mode": "card_rich",
           "status": "published"
         }
@@ -29684,6 +29813,15 @@
       "score": 20,
       "source_page": "https://commons.wikimedia.org/wiki/File:Forest_layers.jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Forest_layers.jpg/1280px-Forest_layers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-19-S16": {
+      "cached_at": "2026-12-29T18:40:09.074374+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-19-S16.jpg",
+      "query": "volcano hotspot inside a tectonic plate, showing lava rising from deep mantle beneath a continental interior",
+      "score": 34,
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_Growth_Spurt_for_Home_Reef_(153941_-_2_20241122_lrg).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_Growth_Spurt_for_Home_Reef_%28153941_-_2_20241122_lrg%29.jpg/1280px-A_Growth_Spurt_for_Home_Reef_%28153941_-_2_20241122_lrg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -30755,6 +30893,10 @@
       "date": "2026-12-16",
       "fact_id": "FACT-2026-12-16-S16"
     },
+    "2af6f46888b2e63cb03bb063": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S12"
+    },
     "2b0b5774a9be6d158d351b54": {
       "date": "2026-11-30",
       "fact_id": "FACT-2026-11-30-S08"
@@ -30995,6 +31137,10 @@
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S09"
     },
+    "34c8a6ad4d90db20dfd41357": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S14"
+    },
     "35089a9d9852197846c3551c": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S17"
@@ -31070,6 +31216,10 @@
     "3814351c810171bc8daff60d": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S01"
+    },
+    "3839e7375754e2b236467bd9": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S18"
     },
     "38406e0c38e37ea1dd48bdce": {
       "date": "2026-11-17",
@@ -31215,6 +31365,10 @@
       "date": "2026-10-05",
       "fact_id": "FACT-2026-10-05-S15"
     },
+    "3d68d706d4d233fa97a74c3e": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S17"
+    },
     "3d7204cfac9ef639aa8fd26f": {
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S01"
@@ -31274,6 +31428,10 @@
     "402fd69636d182f28fad1872d27c7667a0088123": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S10"
+    },
+    "406c13424c127a50c490f2f6": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S13"
     },
     "406e50d1ca86dd12a2e1adbf": {
       "date": "2026-11-30",
@@ -32831,6 +32989,10 @@
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S12"
     },
+    "78af8100057abbd14d231d3b": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S19"
+    },
     "78bf4f523e85b015977b43b0": {
       "date": "2026-10-21",
       "fact_id": "FACT-2026-10-21-S16"
@@ -32842,6 +33004,10 @@
     "79589c7462440105b067762263fe3fdf7c05cbed": {
       "date": "2026-09-24",
       "fact_id": "FACT-2026-09-24-S04"
+    },
+    "79633ab71ae44fc94ad3bd21": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S16"
     },
     "7963453e86b754498524e332": {
       "date": "2026-11-22",
@@ -35231,6 +35397,10 @@
       "date": "2026-11-25",
       "fact_id": "FACT-2026-11-25-S02"
     },
+    "d540121199723390b5083986": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S15"
+    },
     "d563cd936e4497e6fa4fef1e": {
       "date": "2026-10-28",
       "fact_id": "FACT-2026-10-28-S12"
@@ -35919,6 +36089,10 @@
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S12"
     },
+    "f231c497feaf4425ec3b361e": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S20"
+    },
     "f23b8a5ddee04ac672bc37ba": {
       "date": "2026-12-11",
       "fact_id": "FACT-2026-12-11-S20"
@@ -36134,6 +36308,10 @@
     "f9f8dc7bace7bcc8dbf39b14": {
       "date": "2026-10-29",
       "fact_id": "FACT-2026-10-29-S02"
+    },
+    "fa220128ff634f9762b34a63": {
+      "date": "2026-12-19",
+      "fact_id": "FACT-2026-12-19-S11"
     },
     "fa53d3c5d5967a591a4ecdc09795dd72ceb32059": {
       "date": "2026-09-27",
@@ -39252,6 +39430,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-19",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-29T18:41:08.117131+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
