@@ -21942,6 +21942,25 @@
           "published_count": 10,
           "started_at": "2026-12-29T08:55:57.533144+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-20-S11",
+            "FACT-2026-12-20-S12",
+            "FACT-2026-12-20-S13",
+            "FACT-2026-12-20-S14",
+            "FACT-2026-12-20-S15",
+            "FACT-2026-12-20-S16",
+            "FACT-2026-12-20-S17",
+            "FACT-2026-12-20-S18",
+            "FACT-2026-12-20-S19",
+            "FACT-2026-12-20-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-30T18:22:20.510988+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-30T18:20:28.608262+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -22053,6 +22072,116 @@
           "message_id": 1787,
           "published_at": "2026-12-29T08:58:35.687025+00:00",
           "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S11": {
+          "batch": 2,
+          "claim_key": "d5f9e96d8919edaabca7fecf",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Santa_Elena_Canyon_(Left_Side_is_United_States,_Right_Side_is_Mexico),_Big_Bend_National_Park,_Texas.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1808,
+          "published_at": "2026-12-30T18:20:33.300094+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S12": {
+          "batch": 2,
+          "claim_key": "24db2cd5711e8256d013de3d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1809,
+          "published_at": "2026-12-30T18:20:37.200534+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S13": {
+          "batch": 2,
+          "claim_key": "42cb0c4689e6a0ed4afee465",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1810,
+          "published_at": "2026-12-30T18:20:43.982431+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S14": {
+          "batch": 2,
+          "claim_key": "ddfd6fc2510dfbce3c7e7eb8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1811,
+          "published_at": "2026-12-30T18:20:48.300250+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S15": {
+          "batch": 2,
+          "claim_key": "7db3dbfe47638ed995ac4c3c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1812,
+          "published_at": "2026-12-30T18:20:50.937126+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S16": {
+          "batch": 2,
+          "claim_key": "94e7c2dde3665b5ed66cf06c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1813,
+          "published_at": "2026-12-30T18:21:14.594510+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S17": {
+          "batch": 2,
+          "claim_key": "1bf73d565846c1185fa053f5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1814,
+          "published_at": "2026-12-30T18:21:18.631739+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S18": {
+          "batch": 2,
+          "claim_key": "f0728ab234af841bac4fa12d",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1815,
+          "published_at": "2026-12-30T18:22:06.069127+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S19": {
+          "batch": 2,
+          "claim_key": "3c7c4d8e3bb45959a878dbb3",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1816,
+          "published_at": "2026-12-30T18:22:14.600712+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-20-S20": {
+          "batch": 2,
+          "claim_key": "5948309b1533a9ef095cfead",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_prior_to_STS-109_servicing.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1817,
+          "published_at": "2026-12-30T18:22:20.485332+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -29958,6 +30087,24 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:A_Growth_Spurt_for_Home_Reef_(153941_-_2_20241122_lrg).jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_Growth_Spurt_for_Home_Reef_%28153941_-_2_20241122_lrg%29.jpg/1280px-A_Growth_Spurt_for_Home_Reef_%28153941_-_2_20241122_lrg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-20-S11": {
+      "cached_at": "2026-12-30T18:20:31.181734+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-20-S11.jpg",
+      "query": "Big Bend National Park reptiles",
+      "score": 28,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Santa_Elena_Canyon_(Left_Side_is_United_States,_Right_Side_is_Mexico),_Big_Bend_National_Park,_Texas.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Santa_Elena_Canyon_%28Left_Side_is_United_States%2C_Right_Side_is_Mexico%29%2C_Big_Bend_National_Park%2C_Texas.jpg/1280px-Santa_Elena_Canyon_%28Left_Side_is_United_States%2C_Right_Side_is_Mexico%29%2C_Big_Bend_National_Park%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-20-S20": {
+      "cached_at": "2026-12-30T18:22:17.419987+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-20-S20.jpg",
+      "query": "NASA near-Earth object survey telescope",
+      "score": 37,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_prior_to_STS-109_servicing.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hubble_Space_Telescope_prior_to_STS-109_servicing.jpg/1280px-Hubble_Space_Telescope_prior_to_STS-109_servicing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-21-S01": {
       "cached_at": "2026-12-30T08:47:44.374386+00:00",
       "credit": "Wikimedia Commons",
@@ -30678,6 +30825,10 @@
       "date": "2026-12-13",
       "fact_id": "FACT-2026-12-13-S19"
     },
+    "1bf73d565846c1185fa053f5": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S17"
+    },
     "1bfcf8f8ee1bd3e9f09b766d": {
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S17"
@@ -30877,6 +31028,10 @@
     "24ca929870aa8a9e13ad973f": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S10"
+    },
+    "24db2cd5711e8256d013de3d": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S12"
     },
     "252fbe7d62d739c36a4aa4f3": {
       "date": "2026-12-05",
@@ -31498,6 +31653,10 @@
       "date": "2026-12-13",
       "fact_id": "FACT-2026-12-13-S11"
     },
+    "3c7c4d8e3bb45959a878dbb3": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S19"
+    },
     "3cb31887148bae19ca9b22b9": {
       "date": "2026-11-04",
       "fact_id": "FACT-2026-11-04-S01"
@@ -31637,6 +31796,10 @@
     "42a394e697f942d7a5612a2e": {
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S19"
+    },
+    "42cb0c4689e6a0ed4afee465": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S13"
     },
     "431926890b66b012c268fafb": {
       "date": "2026-11-29",
@@ -32249,6 +32412,10 @@
     "58fc255d75da253c809bf6f9": {
       "date": "2026-11-28",
       "fact_id": "FACT-2026-11-28-S16"
+    },
+    "5948309b1533a9ef095cfead": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S20"
     },
     "5969753817d869837c19ebdd": {
       "date": "2026-10-07",
@@ -33282,6 +33449,10 @@
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S07"
     },
+    "7db3dbfe47638ed995ac4c3c": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S15"
+    },
     "7dd10422e409277552d6f842": {
       "date": "2026-12-05",
       "fact_id": "FACT-2026-12-05-S12"
@@ -33897,6 +34068,10 @@
     "94a7a9209b87507bf42e45ce": {
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S08"
+    },
+    "94e7c2dde3665b5ed66cf06c": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S16"
     },
     "95032b66d26f42c5c31e2172": {
       "date": "2026-11-28",
@@ -35598,6 +35773,10 @@
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S15"
     },
+    "d5f9e96d8919edaabca7fecf": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S11"
+    },
     "d6166bfc138a8ad925098c1f": {
       "date": "2026-10-02",
       "fact_id": "FACT-2026-10-02-S16"
@@ -35809,6 +35988,10 @@
     "dde24a96a2d9a3446d3b811cecc71a2890e09f71": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S02"
+    },
+    "ddfd6fc2510dfbce3c7e7eb8": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S14"
     },
     "de849e2aa5513ee8ac952f8fe7ce555095544fb5": {
       "date": "2026-09-26",
@@ -36257,6 +36440,10 @@
     "f069b24f88baaf7f8341de85": {
       "date": "2026-11-15",
       "fact_id": "FACT-2026-11-15-S07"
+    },
+    "f0728ab234af841bac4fa12d": {
+      "date": "2026-12-20",
+      "fact_id": "FACT-2026-12-20-S18"
     },
     "f0f8b31fc4ae813e5bf23d75": {
       "date": "2026-12-13",
@@ -39655,6 +39842,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-20",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-30T18:22:20.511004+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
