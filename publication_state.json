@@ -22320,6 +22320,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-22": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-22-S01",
+            "FACT-2026-12-22-S02",
+            "FACT-2026-12-22-S03",
+            "FACT-2026-12-22-S04",
+            "FACT-2026-12-22-S05",
+            "FACT-2026-12-22-S06",
+            "FACT-2026-12-22-S07",
+            "FACT-2026-12-22-S08",
+            "FACT-2026-12-22-S09",
+            "FACT-2026-12-22-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-31T08:48:18.630958+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-31T08:45:41.292720+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-22-S01": {
+          "batch": 1,
+          "claim_key": "99ee9d3c866fc4defe540b84",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1818,
+          "published_at": "2026-12-31T08:45:45.797725+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S02": {
+          "batch": 1,
+          "claim_key": "252c96e1cd3084fbd099d0dd",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1819,
+          "published_at": "2026-12-31T08:46:09.320721+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S03": {
+          "batch": 1,
+          "claim_key": "379cf368682100ae9519d30a",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dark_Skies_Over_the_Great_Basin_(154735_-_vir_20250812_lrg).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1820,
+          "published_at": "2026-12-31T08:46:13.116567+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S04": {
+          "batch": 1,
+          "claim_key": "00ef15d7a57f0a921225159a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1821,
+          "published_at": "2026-12-31T08:47:56.741082+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S05": {
+          "batch": 1,
+          "claim_key": "48fd9af634108f5d65560dbb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1822,
+          "published_at": "2026-12-31T08:48:01.368276+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S06": {
+          "batch": 1,
+          "claim_key": "fe3b86ffea094c562b447e67",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_Glacial_Erratic,_Yellowstone_National_Park_(32465053702).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1823,
+          "published_at": "2026-12-31T08:48:05.548719+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S07": {
+          "batch": 1,
+          "claim_key": "89180310a75d8149d1f403ee",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1824,
+          "published_at": "2026-12-31T08:48:09.370817+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S08": {
+          "batch": 1,
+          "claim_key": "4e2521f41d11f1b41587e966",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1825,
+          "published_at": "2026-12-31T08:48:12.471596+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S09": {
+          "batch": 1,
+          "claim_key": "ec9e65e7b35fc057e1c74050",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1826,
+          "published_at": "2026-12-31T08:48:15.456505+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S10": {
+          "batch": 1,
+          "claim_key": "596b8024eb009f669ecb4fba",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1827,
+          "published_at": "2026-12-31T08:48:18.609280+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -30122,6 +30257,24 @@
       "score": 17,
       "source_page": "https://commons.wikimedia.org/wiki/File:National_Fossil_Day_2018_artwork.png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/National_Fossil_Day_2018_artwork.png/1280px-National_Fossil_Day_2018_artwork.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-22-S03": {
+      "cached_at": "2026-12-31T08:46:11.602061+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-22-S03.jpg",
+      "query": "Capitol Reef National Park night sky",
+      "score": 32,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dark_Skies_Over_the_Great_Basin_(154735_-_vir_20250812_lrg).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dark_Skies_Over_the_Great_Basin_%28154735_-_vir_20250812_lrg%29.jpg/1280px-Dark_Skies_Over_the_Great_Basin_%28154735_-_vir_20250812_lrg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-22-S06": {
+      "cached_at": "2026-12-31T08:48:03.802155+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-22-S06.jpg",
+      "query": "Yellowstone National Park glacial landforms",
+      "score": 18,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_Glacial_Erratic,_Yellowstone_National_Park_(32465053702).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg/1280px-Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -30156,6 +30309,10 @@
     "00dfd59c42cf9f2110e2fe14": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S17"
+    },
+    "00ef15d7a57f0a921225159a": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S04"
     },
     "00f868bbaccc926e78f525c7": {
       "date": "2026-12-13",
@@ -31033,6 +31190,10 @@
       "date": "2026-12-20",
       "fact_id": "FACT-2026-12-20-S12"
     },
+    "252c96e1cd3084fbd099d0dd": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S02"
+    },
     "252fbe7d62d739c36a4aa4f3": {
       "date": "2026-12-05",
       "fact_id": "FACT-2026-12-05-S07"
@@ -31509,6 +31670,10 @@
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S09"
     },
+    "379cf368682100ae9519d30a": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S03"
+    },
     "37cab111d39fd46f86349b13": {
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S13"
@@ -31965,6 +32130,10 @@
       "date": "2026-12-19",
       "fact_id": "FACT-2026-12-19-S04"
     },
+    "48fd9af634108f5d65560dbb": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S05"
+    },
     "490940947286bcba824ad900": {
       "date": "2026-12-04",
       "fact_id": "FACT-2026-12-04-S17"
@@ -32064,6 +32233,10 @@
     "4df32dd9f864f29d9c75d222": {
       "date": "2026-12-05",
       "fact_id": "FACT-2026-12-05-S13"
+    },
+    "4e2521f41d11f1b41587e966": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S08"
     },
     "4e5df188d88a91f196930443": {
       "date": "2026-12-02",
@@ -32420,6 +32593,10 @@
     "5969753817d869837c19ebdd": {
       "date": "2026-10-07",
       "fact_id": "FACT-2026-10-07-S12"
+    },
+    "596b8024eb009f669ecb4fba": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S10"
     },
     "597a7bdba0e891e726c4cb42": {
       "date": "2026-11-18",
@@ -33721,6 +33898,10 @@
       "date": "2026-12-19",
       "fact_id": "FACT-2026-12-19-S10"
     },
+    "89180310a75d8149d1f403ee": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S07"
+    },
     "892aa3a1f8faddd09d4b95f3": {
       "date": "2026-12-21",
       "fact_id": "FACT-2026-12-21-S07"
@@ -34172,6 +34353,10 @@
     "999e25b59fbfbc348690e987": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S14"
+    },
+    "99ee9d3c866fc4defe540b84": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S01"
     },
     "99eebe361e0b32df32ec4262": {
       "date": "2026-10-26",
@@ -36369,6 +36554,10 @@
       "date": "2026-10-17",
       "fact_id": "FACT-2026-10-17-S08"
     },
+    "ec9e65e7b35fc057e1c74050": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S09"
+    },
     "ecf41aa68d522c7cd52be9f5": {
       "date": "2026-10-08",
       "fact_id": "FACT-2026-10-08-S18"
@@ -36784,6 +36973,10 @@
     "fe365abfe82676284bb19ab6": {
       "date": "2026-10-18",
       "fact_id": "FACT-2026-10-18-S19"
+    },
+    "fe3b86ffea094c562b447e67": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S06"
     },
     "fe8a5e4fdfcd8250eb737c89": {
       "date": "2026-12-21",
@@ -39858,6 +40051,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-22",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-31T08:48:18.630978+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
