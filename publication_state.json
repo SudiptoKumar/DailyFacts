@@ -22206,6 +22206,25 @@
           "published_count": 10,
           "started_at": "2026-12-30T08:47:40.071436+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-21-S11",
+            "FACT-2026-12-21-S12",
+            "FACT-2026-12-21-S13",
+            "FACT-2026-12-21-S14",
+            "FACT-2026-12-21-S15",
+            "FACT-2026-12-21-S16",
+            "FACT-2026-12-21-S17",
+            "FACT-2026-12-21-S18",
+            "FACT-2026-12-21-S19",
+            "FACT-2026-12-21-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2026-12-31T18:34:39.353469+00:00",
+          "published_count": 10,
+          "started_at": "2026-12-31T18:32:07.985231+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -22317,6 +22336,116 @@
           "message_id": 1807,
           "published_at": "2026-12-30T08:50:34.954299+00:00",
           "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S11": {
+          "batch": 2,
+          "claim_key": "82ab62d114eadd5561114b98",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1828,
+          "published_at": "2026-12-31T18:32:12.392732+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S12": {
+          "batch": 2,
+          "claim_key": "bc5e85d77a3b144132580b78",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1829,
+          "published_at": "2026-12-31T18:32:15.480311+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S13": {
+          "batch": 2,
+          "claim_key": "bf7740b6dc121ba457f802cb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1830,
+          "published_at": "2026-12-31T18:32:18.544325+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S14": {
+          "batch": 2,
+          "claim_key": "9796c07a083b8494cb517edd",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1831,
+          "published_at": "2026-12-31T18:32:20.798070+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S15": {
+          "batch": 2,
+          "claim_key": "f846e021d629e64cf2266067",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1832,
+          "published_at": "2026-12-31T18:32:22.718180+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S16": {
+          "batch": 2,
+          "claim_key": "c966ad9c6e7fdb43dcdcecca",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1833,
+          "published_at": "2026-12-31T18:32:46.491718+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S17": {
+          "batch": 2,
+          "claim_key": "da11cc94798f5606b014b1b2",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1834,
+          "published_at": "2026-12-31T18:33:29.947583+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S18": {
+          "batch": 2,
+          "claim_key": "c976eeca28ebf06d3a8703c6",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1835,
+          "published_at": "2026-12-31T18:33:33.270074+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S19": {
+          "batch": 2,
+          "claim_key": "9b18ecd183453bf96a1d58a1",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1836,
+          "published_at": "2026-12-31T18:33:35.911267+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-21-S20": {
+          "batch": 2,
+          "claim_key": "4f5e260b2c3c204fee9c1cbf",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:THEMIS_Views_Mars%E2%80%99_Arsia_Mons_Volcano_(PIA26557).tiff",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1837,
+          "published_at": "2026-12-31T18:34:39.320605+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -30258,6 +30387,15 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:National_Fossil_Day_2018_artwork.png",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/National_Fossil_Day_2018_artwork.png/1280px-National_Fossil_Day_2018_artwork.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-21-S20": {
+      "cached_at": "2026-12-31T18:34:38.189408+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-21-S20.jpg",
+      "query": "Olympus Mons, the massive shield volcano on the surface of Mars",
+      "score": 44,
+      "source_page": "https://commons.wikimedia.org/wiki/File:THEMIS_Views_Mars%E2%80%99_Arsia_Mons_Volcano_(PIA26557).tiff",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/THEMIS_Views_Mars%E2%80%99_Arsia_Mons_Volcano_%28PIA26557%29.tiff/lossy-page1-1280px-THEMIS_Views_Mars%E2%80%99_Arsia_Mons_Volcano_%28PIA26557%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-22-S03": {
       "cached_at": "2026-12-31T08:46:11.602061+00:00",
       "credit": "Wikimedia Commons",
@@ -32278,6 +32416,10 @@
       "date": "2026-10-19",
       "fact_id": "FACT-2026-10-19-S14"
     },
+    "4f5e260b2c3c204fee9c1cbf": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S20"
+    },
     "4f84f0dcd53be2492ba35810": {
       "date": "2026-11-22",
       "fact_id": "FACT-2026-11-22-S17"
@@ -33758,6 +33900,10 @@
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S06"
     },
+    "82ab62d114eadd5561114b98": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S11"
+    },
     "8311e77343d4409df1a9722b": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S05"
@@ -34306,6 +34452,10 @@
       "date": "2026-10-16",
       "fact_id": "FACT-2026-10-16-S14"
     },
+    "9796c07a083b8494cb517edd": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S14"
+    },
     "9799ecd888497873e76bc721": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S04"
@@ -34401,6 +34551,10 @@
     "9b091c70bd9be5790e4a6231": {
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S04"
+    },
+    "9b18ecd183453bf96a1d58a1": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S19"
     },
     "9ba1311675abe9e612e5edbf": {
       "date": "2026-11-23",
@@ -35290,6 +35444,10 @@
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S10"
     },
+    "bc5e85d77a3b144132580b78": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S12"
+    },
     "bc89dcdc5ebce0ec54dcaea0": {
       "date": "2026-11-28",
       "fact_id": "FACT-2026-11-28-S19"
@@ -35373,6 +35531,10 @@
     "bf59ff8bf16b865c5dc7e059": {
       "date": "2026-12-17",
       "fact_id": "FACT-2026-12-17-S20"
+    },
+    "bf7740b6dc121ba457f802cb": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S13"
     },
     "bfa29323928d2718a651f919": {
       "date": "2026-11-17",
@@ -35633,6 +35795,14 @@
     "c920c972d9c6a7cf30872fb7": {
       "date": "2026-10-20",
       "fact_id": "FACT-2026-10-20-S15"
+    },
+    "c966ad9c6e7fdb43dcdcecca": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S16"
+    },
+    "c976eeca28ebf06d3a8703c6": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S18"
     },
     "c97d63a1761fb765c84e1529": {
       "date": "2026-12-05",
@@ -36041,6 +36211,10 @@
     "da0778f4221b33dcfae70a50": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S12"
+    },
+    "da11cc94798f5606b014b1b2": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S17"
     },
     "da18d90caae860c21d3dac27": {
       "date": "2026-10-31",
@@ -36845,6 +37019,10 @@
     "f8294fe0546db57e6b75dd30": {
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S18"
+    },
+    "f846e021d629e64cf2266067": {
+      "date": "2026-12-21",
+      "fact_id": "FACT-2026-12-21-S15"
     },
     "f881d03a1a79c586fee20d6c": {
       "date": "2026-12-19",
@@ -40067,6 +40245,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-21",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2026-12-31T18:34:39.353486+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
