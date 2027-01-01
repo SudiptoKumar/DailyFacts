@@ -22584,6 +22584,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-23": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-23-S01",
+            "FACT-2026-12-23-S02",
+            "FACT-2026-12-23-S03",
+            "FACT-2026-12-23-S04",
+            "FACT-2026-12-23-S05",
+            "FACT-2026-12-23-S06",
+            "FACT-2026-12-23-S07",
+            "FACT-2026-12-23-S08",
+            "FACT-2026-12-23-S09",
+            "FACT-2026-12-23-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2027-01-01T09:02:36.889110+00:00",
+          "published_count": 10,
+          "started_at": "2027-01-01T08:59:39.571116+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-23-S01": {
+          "batch": 1,
+          "claim_key": "cde57ebcbfe7bc5548c8dcf8",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1838,
+          "published_at": "2027-01-01T09:00:05.978909+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S02": {
+          "batch": 1,
+          "claim_key": "85a201ad7d90a8db1b590a75",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1839,
+          "published_at": "2027-01-01T09:00:49.523134+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S03": {
+          "batch": 1,
+          "claim_key": "4ad63ff18cd0b864c1108ce9",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1840,
+          "published_at": "2027-01-01T09:00:52.204290+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S04": {
+          "batch": 1,
+          "claim_key": "6a275972b62b429d172ffa37",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Aufeis_forms_when_ground_water_seeps_to_the_surface,_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._(251bc224-1dd8-b71c-07af-160374c302fc).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1841,
+          "published_at": "2027-01-01T09:01:55.890075+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S05": {
+          "batch": 1,
+          "claim_key": "a3432e3cfa2f8222d19bea15",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1842,
+          "published_at": "2027-01-01T09:02:01.702270+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S06": {
+          "batch": 1,
+          "claim_key": "5702ffc64e73eeec923ac9ba",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1843,
+          "published_at": "2027-01-01T09:02:05.770664+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S07": {
+          "batch": 1,
+          "claim_key": "9fb10dbaa92073ca1104ee10",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1844,
+          "published_at": "2027-01-01T09:02:10.515620+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S08": {
+          "batch": 1,
+          "claim_key": "8a8ceab0f61395846bc123c6",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1845,
+          "published_at": "2027-01-01T09:02:13.014263+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S09": {
+          "batch": 1,
+          "claim_key": "67204de4cff7abb188afbc9c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1846,
+          "published_at": "2027-01-01T09:02:34.948010+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S10": {
+          "batch": 1,
+          "claim_key": "af4fbd8d7ce4e36f95fa77bb",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1847,
+          "published_at": "2027-01-01T09:02:36.866186+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -30413,6 +30548,15 @@
       "score": 18,
       "source_page": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_Glacial_Erratic,_Yellowstone_National_Park_(32465053702).jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg/1280px-Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S04": {
+      "cached_at": "2027-01-01T09:01:54.362725+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S04.jpg",
+      "query": "Ganymede icy surface temperature",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aufeis_forms_when_ground_water_seeps_to_the_surface,_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._(251bc224-1dd8-b71c-07af-160374c302fc).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aufeis_forms_when_ground_water_seeps_to_the_surface%2C_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._%28251bc224-1dd8-b71c-07af-160374c302fc%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   },
   "published_claims": {
@@ -32308,6 +32452,10 @@
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S19"
     },
+    "4ad63ff18cd0b864c1108ce9": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S03"
+    },
     "4aea74122cd123c3fc336a4e": {
       "date": "2026-11-19",
       "fact_id": "FACT-2026-11-19-S18"
@@ -32659,6 +32807,10 @@
     "56fe3869a109641c992ed60f": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S02"
+    },
+    "5702ffc64e73eeec923ac9ba": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S06"
     },
     "5717b2051d4456fbf2f0ddfa": {
       "date": "2026-11-14",
@@ -33152,6 +33304,10 @@
       "date": "2026-12-02",
       "fact_id": "FACT-2026-12-02-S05"
     },
+    "67204de4cff7abb188afbc9c": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S09"
+    },
     "67482b598fbdcfcb0a312669": {
       "date": "2026-12-21",
       "fact_id": "FACT-2026-12-21-S03"
@@ -33203,6 +33359,10 @@
     "6a211b4567b9957793cf9c73": {
       "date": "2026-10-22",
       "fact_id": "FACT-2026-10-22-S05"
+    },
+    "6a275972b62b429d172ffa37": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S04"
     },
     "6a32592612de57dee84bff82": {
       "date": "2026-12-02",
@@ -33976,6 +34136,10 @@
       "date": "2026-10-11",
       "fact_id": "FACT-2026-10-11-S03"
     },
+    "85a201ad7d90a8db1b590a75": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S02"
+    },
     "85d72a1b0a6d6d1c511ade12": {
       "date": "2026-11-29",
       "fact_id": "FACT-2026-11-29-S02"
@@ -34127,6 +34291,10 @@
     "8a8305e2aa235bace494b9b5": {
       "date": "2026-12-12",
       "fact_id": "FACT-2026-12-12-S08"
+    },
+    "8a8ceab0f61395846bc123c6": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S08"
     },
     "8a9ec3256943fc14cd8007a5": {
       "date": "2026-10-13",
@@ -34688,6 +34856,10 @@
       "date": "2026-10-03",
       "fact_id": "FACT-2026-10-03-S04"
     },
+    "9fb10dbaa92073ca1104ee10": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S07"
+    },
     "9fc11ceaa806d3898adf2681": {
       "date": "2026-12-09",
       "fact_id": "FACT-2026-12-09-S10"
@@ -34779,6 +34951,10 @@
     "a2fd687ba5c275779752fa79": {
       "date": "2026-12-11",
       "fact_id": "FACT-2026-12-11-S04"
+    },
+    "a3432e3cfa2f8222d19bea15": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S05"
     },
     "a34c9b95da80b24e49b78d58": {
       "date": "2026-10-31",
@@ -35087,6 +35263,10 @@
     "af275943c41fd044b7a7e90a": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S10"
+    },
+    "af4fbd8d7ce4e36f95fa77bb": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S10"
     },
     "afb06ed4410be641676af43c": {
       "date": "2026-11-24",
@@ -35919,6 +36099,10 @@
     "cdca2feaf64c9bb3293bf66b": {
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S04"
+    },
+    "cde57ebcbfe7bc5548c8dcf8": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S01"
     },
     "ce2762198340941de11b3970": {
       "date": "2026-10-05",
@@ -40261,6 +40445,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-23",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2027-01-01T09:02:36.889133+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
