@@ -22470,6 +22470,25 @@
           "published_count": 10,
           "started_at": "2026-12-31T08:45:41.292720+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-22-S11",
+            "FACT-2026-12-22-S12",
+            "FACT-2026-12-22-S13",
+            "FACT-2026-12-22-S14",
+            "FACT-2026-12-22-S15",
+            "FACT-2026-12-22-S16",
+            "FACT-2026-12-22-S17",
+            "FACT-2026-12-22-S18",
+            "FACT-2026-12-22-S19",
+            "FACT-2026-12-22-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2027-01-01T18:49:33.413636+00:00",
+          "published_count": 10,
+          "started_at": "2027-01-01T18:46:47.274108+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -22581,6 +22600,116 @@
           "message_id": 1827,
           "published_at": "2026-12-31T08:48:18.609280+00:00",
           "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S11": {
+          "batch": 2,
+          "claim_key": "8c76bcda3e0230e9b3bc0e2b",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1848,
+          "published_at": "2027-01-01T18:46:51.007097+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S12": {
+          "batch": 2,
+          "claim_key": "fc59ff36f3b20d01293e5046",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1849,
+          "published_at": "2027-01-01T18:47:15.448827+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S13": {
+          "batch": 2,
+          "claim_key": "9bf509a38912aa4aa93d9bfc",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1850,
+          "published_at": "2027-01-01T18:47:19.906407+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S14": {
+          "batch": 2,
+          "claim_key": "50467c479a91672d502f851a",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1851,
+          "published_at": "2027-01-01T18:48:04.011367+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S15": {
+          "batch": 2,
+          "claim_key": "82815ef5ca54d451156dd267",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1852,
+          "published_at": "2027-01-01T18:48:10.044762+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S16": {
+          "batch": 2,
+          "claim_key": "2eb82c7b12e43ebefa6f6cde",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1853,
+          "published_at": "2027-01-01T18:48:14.427097+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S17": {
+          "batch": 2,
+          "claim_key": "c3250dd989f615e791a79018",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1854,
+          "published_at": "2027-01-01T18:48:17.431751+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S18": {
+          "batch": 2,
+          "claim_key": "a8e3de57deb65d6b941d09e5",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1855,
+          "published_at": "2027-01-01T18:48:20.405825+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S19": {
+          "batch": 2,
+          "claim_key": "14c75341521305c379210d9c",
+          "image_credit": "",
+          "image_page": "",
+          "image_source": "Generated card",
+          "message_id": 1856,
+          "published_at": "2027-01-01T18:49:26.469811+00:00",
+          "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-22-S20": {
+          "batch": 2,
+          "claim_key": "5c500ad16d4eb18d89395c05",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_Iki,_Hawai%CA%BBi_Volcanoes_National_Park,_Hawaii_(4528782999).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1857,
+          "published_at": "2027-01-01T18:49:33.392125+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -30549,6 +30678,15 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_Glacial_Erratic,_Yellowstone_National_Park_(32465053702).jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg/1280px-Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-22-S20": {
+      "cached_at": "2027-01-01T18:49:30.812835+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-22-S20.jpg",
+      "query": "1959 Kilauea Iki eruption lava fountain 580 meters",
+      "score": 39,
+      "source_page": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_Iki,_Hawai%CA%BBi_Volcanoes_National_Park,_Hawaii_(4528782999).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/K%C4%ABlauea_Iki%2C_Hawai%CA%BBi_Volcanoes_National_Park%2C_Hawaii_%284528782999%29.jpg/1280px-K%C4%ABlauea_Iki%2C_Hawai%CA%BBi_Volcanoes_National_Park%2C_Hawaii_%284528782999%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
     "FACT-2026-12-23-S04": {
       "cached_at": "2027-01-01T09:01:54.362725+00:00",
       "credit": "Wikimedia Commons",
@@ -31083,6 +31221,10 @@
     "14c207597251560df66a9fb6": {
       "date": "2026-10-14",
       "fact_id": "FACT-2026-10-14-S19"
+    },
+    "14c75341521305c379210d9c": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S19"
     },
     "14cffad35281bfa1f32b0a65": {
       "date": "2026-11-26",
@@ -31747,6 +31889,10 @@
     "2e5ae0279b071b055ed87b4e": {
       "date": "2026-12-08",
       "fact_id": "FACT-2026-12-08-S12"
+    },
+    "2eb82c7b12e43ebefa6f6cde": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S16"
     },
     "2ef0c4560d088f9bed27038b": {
       "date": "2026-10-18",
@@ -32596,6 +32742,10 @@
       "date": "2026-10-27",
       "fact_id": "FACT-2026-10-27-S15"
     },
+    "50467c479a91672d502f851a": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S14"
+    },
     "504d87bc9c51f6c59edf88b6": {
       "date": "2026-11-16",
       "fact_id": "FACT-2026-11-16-S16"
@@ -32987,6 +33137,10 @@
     "5c4e3367318ef46af9e59a30": {
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S03"
+    },
+    "5c500ad16d4eb18d89395c05": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S20"
     },
     "5c65c66158003fbb34e17847": {
       "date": "2026-11-06",
@@ -34060,6 +34214,10 @@
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S06"
     },
+    "82815ef5ca54d451156dd267": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S15"
+    },
     "82ab62d114eadd5561114b98": {
       "date": "2026-12-21",
       "fact_id": "FACT-2026-12-21-S11"
@@ -34335,6 +34493,10 @@
     "8c690b9a7ae4618301640b8e": {
       "date": "2026-10-26",
       "fact_id": "FACT-2026-10-26-S19"
+    },
+    "8c76bcda3e0230e9b3bc0e2b": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S11"
     },
     "8c8d56b18ac2a0f7400b9c68": {
       "date": "2026-11-01",
@@ -34740,6 +34902,10 @@
       "date": "2026-12-04",
       "fact_id": "FACT-2026-12-04-S09"
     },
+    "9bf509a38912aa4aa93d9bfc": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S13"
+    },
     "9c20c2a2966c35e6abb1caf1ad2c0c228b1393c9": {
       "date": "2026-09-26",
       "fact_id": "FACT-2026-09-26-S07"
@@ -35123,6 +35289,10 @@
     "a8c527650043bfa41a50fdc8": {
       "date": "2026-12-01",
       "fact_id": "FACT-2026-12-01-S12"
+    },
+    "a8e3de57deb65d6b941d09e5": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S18"
     },
     "a9039f2dfbfe686a4c6020eb": {
       "date": "2026-11-25",
@@ -35827,6 +35997,10 @@
     "c3176bba0cdf259346aca195": {
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S16"
+    },
+    "c3250dd989f615e791a79018": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S17"
     },
     "c32df8a90295687f28baf51c": {
       "date": "2026-10-13",
@@ -37275,6 +37449,10 @@
     "fc3c36496b2e8e4cf2db6af3": {
       "date": "2026-11-27",
       "fact_id": "FACT-2026-11-27-S19"
+    },
+    "fc59ff36f3b20d01293e5046": {
+      "date": "2026-12-22",
+      "fact_id": "FACT-2026-12-22-S12"
     },
     "fc8849bc1f2a3e0be71e2d92": {
       "date": "2026-12-18",
@@ -40461,6 +40639,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-22",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2027-01-01T18:49:33.413651+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
