@@ -22848,6 +22848,141 @@
           "status": "published"
         }
       }
+    },
+    "2026-12-24": {
+      "batches": {
+        "batch_1": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-24-S01",
+            "FACT-2026-12-24-S02",
+            "FACT-2026-12-24-S03",
+            "FACT-2026-12-24-S04",
+            "FACT-2026-12-24-S05",
+            "FACT-2026-12-24-S06",
+            "FACT-2026-12-24-S07",
+            "FACT-2026-12-24-S08",
+            "FACT-2026-12-24-S09",
+            "FACT-2026-12-24-S10"
+          ],
+          "failed_count": 0,
+          "finished_at": "2027-01-02T08:42:10.446578+00:00",
+          "published_count": 10,
+          "started_at": "2027-01-02T08:39:03.058006+00:00",
+          "status": "completed"
+        }
+      },
+      "facts": {
+        "FACT-2026-12-24-S01": {
+          "batch": 1,
+          "claim_key": "2d7df37c36618b2182a0d93c",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Deserts_of_North_America_Wilderness_Area_2005_Print.tif",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1858,
+          "published_at": "2027-01-02T08:39:28.402024+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S02": {
+          "batch": 1,
+          "claim_key": "72f32b43b7262bc39bf697ad",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:New_Horizons_Approach_to_Arrokoth.ogv",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1859,
+          "published_at": "2027-01-02T08:40:14.072856+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S03": {
+          "batch": 1,
+          "claim_key": "88e25b8de34a5f7e4982985b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/K%C4%ABlauea",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1860,
+          "published_at": "2027-01-02T08:41:21.841026+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S04": {
+          "batch": 1,
+          "claim_key": "d28326cc56d35a294447f372",
+          "image_credit": "Wikimedia Commons",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PIA01295_Europa_Global_Views_in_Natural_and_Enhanced_Colors.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1861,
+          "published_at": "2027-01-02T08:41:26.246303+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S05": {
+          "batch": 1,
+          "claim_key": "4e38aa9dc44bc425ed2e5e2b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:PrecipitationTempBiomes.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1862,
+          "published_at": "2027-01-02T08:41:30.789224+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S06": {
+          "batch": 1,
+          "claim_key": "eff143c2370b1f1595e5f522",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Hubble_Maps_Jupiter_in_4k_Ultra_HD.webm",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1863,
+          "published_at": "2027-01-02T08:41:34.013145+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S07": {
+          "batch": 1,
+          "claim_key": "9269db8be90b38a03409d82a",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:2010_Atlantic_hurricane_rainfall.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1864,
+          "published_at": "2027-01-02T08:41:37.819948+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S08": {
+          "batch": 1,
+          "claim_key": "da4ddee07307e256c399e152",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Human_evolution_chart.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1865,
+          "published_at": "2027-01-02T08:41:41.261879+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S09": {
+          "batch": 1,
+          "claim_key": "7eb9313daeb1520b6ae57c0f",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Cliffs_along_Capitol_Reef_Scenic_Drive-2.jpeg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1866,
+          "published_at": "2027-01-02T08:42:06.335010+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-24-S10": {
+          "batch": 1,
+          "claim_key": "a9c7dfee844bd25dcbe81652",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Arapaima_gigas_3874.ogv",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1867,
+          "published_at": "2027-01-02T08:42:10.407766+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        }
+      }
     }
   },
   "image_cache": {
@@ -30695,6 +30830,96 @@
       "score": 20,
       "source_page": "https://commons.wikimedia.org/wiki/File:Aufeis_forms_when_ground_water_seeps_to_the_surface,_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._(251bc224-1dd8-b71c-07af-160374c302fc).jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aufeis_forms_when_ground_water_seeps_to_the_surface%2C_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._%28251bc224-1dd8-b71c-07af-160374c302fc%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-24-S01": {
+      "cached_at": "2027-01-02T08:39:26.518098+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S01.jpg",
+      "query": "a panoramic view of a desert landscape showing various desert-adapted plants and animals",
+      "score": 20,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Deserts_of_North_America_Wilderness_Area_2005_Print.tif",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Deserts_of_North_America_Wilderness_Area_2005_Print.tif/lossy-page1-500px-Deserts_of_North_America_Wilderness_Area_2005_Print.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "FACT-2026-12-24-S02": {
+      "cached_at": "2027-01-02T08:40:12.791783+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S02.jpg",
+      "query": "NASA spacecraft image of Arrokoth highlighting its very red surface",
+      "score": 6,
+      "source_page": "https://commons.wikimedia.org/wiki/File:New_Horizons_Approach_to_Arrokoth.ogv",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/New_Horizons_Approach_to_Arrokoth.ogv/500px-New_Horizons_Approach_to_Arrokoth.ogv.jpg"
+    },
+    "FACT-2026-12-24-S03": {
+      "cached_at": "2027-01-02T08:41:20.038340+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S03.jpg",
+      "query": "Kilauea volcano summit well water level after 2018 eruption",
+      "score": 10,
+      "source_page": "https://commons.wikimedia.org/wiki/K%C4%ABlauea",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Location_Kilauea.svg/1280px-Location_Kilauea.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-24-S04": {
+      "cached_at": "2027-01-02T08:41:24.574424+00:00",
+      "credit": "Wikimedia Commons",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S04.jpg",
+      "query": "Europa surface water ice",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PIA01295_Europa_Global_Views_in_Natural_and_Enhanced_Colors.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PIA01295_Europa_Global_Views_in_Natural_and_Enhanced_Colors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-24-S05": {
+      "cached_at": "2027-01-02T08:41:28.938451+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S05.jpg",
+      "query": "world map showing biomes with precipitation patterns",
+      "score": 22,
+      "source_page": "https://commons.wikimedia.org/wiki/File:PrecipitationTempBiomes.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/PrecipitationTempBiomes.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    },
+    "FACT-2026-12-24-S06": {
+      "cached_at": "2027-01-02T08:41:32.423805+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S06.jpg",
+      "query": "Jupiter planet with visible cloud bands, highlighting its rapid rotation",
+      "score": 24,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hubble_Maps_Jupiter_in_4k_Ultra_HD.webm",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hubble_Maps_Jupiter_in_4k_Ultra_HD.webm/1280px-Hubble_Maps_Jupiter_in_4k_Ultra_HD.webm.jpg"
+    },
+    "FACT-2026-12-24-S07": {
+      "cached_at": "2027-01-02T08:41:35.970468+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S07.jpg",
+      "query": "storm system over warm ocean producing rain",
+      "score": 17,
+      "source_page": "https://commons.wikimedia.org/wiki/File:2010_Atlantic_hurricane_rainfall.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2010_Atlantic_hurricane_rainfall.jpg/1280px-2010_Atlantic_hurricane_rainfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-24-S08": {
+      "cached_at": "2027-01-02T08:41:39.567043+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S08.jpg",
+      "query": "illustration of animal species distribution over a world map with evolutionary tree branches",
+      "score": 19,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Human_evolution_chart.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Human_evolution_chart.svg/1280px-Human_evolution_chart.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-24-S09": {
+      "cached_at": "2027-01-02T08:42:04.305916+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S09.jpg",
+      "query": "Capitol Reef National Park panoramic view showing varied terrain",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cliffs_along_Capitol_Reef_Scenic_Drive-2.jpeg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cliffs_along_Capitol_Reef_Scenic_Drive-2.jpeg/1280px-Cliffs_along_Capitol_Reef_Scenic_Drive-2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-24-S10": {
+      "cached_at": "2027-01-02T08:42:08.768549+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-24-S10.jpg",
+      "query": "Arapaima fish out of water",
+      "score": 35,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Arapaima_gigas_3874.ogv",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Arapaima_gigas_3874.ogv/500px-Arapaima_gigas_3874.ogv.jpg"
     }
   },
   "published_claims": {
@@ -31870,6 +32095,10 @@
       "date": "2026-11-17",
       "fact_id": "FACT-2026-11-17-S18"
     },
+    "2d7df37c36618b2182a0d93c": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S01"
+    },
     "2d8ab5687a421e510ca5e94d": {
       "date": "2026-10-12",
       "fact_id": "FACT-2026-10-12-S11"
@@ -32669,6 +32898,10 @@
     "4e2521f41d11f1b41587e966": {
       "date": "2026-12-22",
       "fact_id": "FACT-2026-12-22-S08"
+    },
+    "4e38aa9dc44bc425ed2e5e2b": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S05"
     },
     "4e5df188d88a91f196930443": {
       "date": "2026-12-02",
@@ -33770,6 +34003,10 @@
       "date": "2026-11-01",
       "fact_id": "FACT-2026-11-01-S20"
     },
+    "72f32b43b7262bc39bf697ad": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S02"
+    },
     "730a2edc74f931c1dc6857e1": {
       "date": "2026-11-11",
       "fact_id": "FACT-2026-11-11-S08"
@@ -34122,6 +34359,10 @@
       "date": "2026-12-17",
       "fact_id": "FACT-2026-12-17-S18"
     },
+    "7eb9313daeb1520b6ae57c0f": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S09"
+    },
     "7edf9e3f9ae5b3c6c80b984e": {
       "date": "2026-12-13",
       "fact_id": "FACT-2026-12-13-S03"
@@ -34365,6 +34606,10 @@
     "88d0c358bd92fcea951752ad": {
       "date": "2026-12-19",
       "fact_id": "FACT-2026-12-19-S10"
+    },
+    "88e25b8de34a5f7e4982985b": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S03"
     },
     "89180310a75d8149d1f403ee": {
       "date": "2026-12-22",
@@ -34621,6 +34866,10 @@
     "925e044bcb9aee8f0daf5a1f": {
       "date": "2026-11-02",
       "fact_id": "FACT-2026-11-02-S05"
+    },
+    "9269db8be90b38a03409d82a": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S07"
     },
     "92ae167e545a179d3f4d385e": {
       "date": "2026-11-24",
@@ -35317,6 +35566,10 @@
     "a9ae906fabdae4ad92b6e3b5": {
       "date": "2026-12-02",
       "fact_id": "FACT-2026-12-02-S13"
+    },
+    "a9c7dfee844bd25dcbe81652": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S10"
     },
     "aa0c3d927a6b6297affbe520b732c90ecc75c8c3": {
       "date": "2026-09-27",
@@ -36378,6 +36631,10 @@
       "date": "2026-10-25",
       "fact_id": "FACT-2026-10-25-S19"
     },
+    "d28326cc56d35a294447f372": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S04"
+    },
     "d2877cb9e2500ee5351d3b03": {
       "date": "2026-10-15",
       "fact_id": "FACT-2026-10-15-S12"
@@ -36581,6 +36838,10 @@
     "da1c6f29f0bb7e990b7524e4": {
       "date": "2026-11-24",
       "fact_id": "FACT-2026-11-24-S20"
+    },
+    "da4ddee07307e256c399e152": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S08"
     },
     "da7e7d2c511d409fd0cc56c9": {
       "date": "2026-11-01",
@@ -37149,6 +37410,10 @@
     "efc41efb8822410180d2343d": {
       "date": "2026-11-26",
       "fact_id": "FACT-2026-11-26-S18"
+    },
+    "eff143c2370b1f1595e5f522": {
+      "date": "2026-12-24",
+      "fact_id": "FACT-2026-12-24-S06"
     },
     "f02c63a709d240653d7d82ae": {
       "date": "2026-11-26",
@@ -40655,6 +40920,22 @@
       "slots": [
         11,
         20
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 1,
+      "date": "2026-12-24",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2027-01-02T08:42:10.446604+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 2 * * *",
+      "slots": [
+        1,
+        10
       ],
       "status": "completed"
     }
