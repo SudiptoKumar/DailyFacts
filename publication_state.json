@@ -22734,6 +22734,25 @@
           "published_count": 10,
           "started_at": "2027-01-01T08:59:39.571116+00:00",
           "status": "completed"
+        },
+        "batch_2": {
+          "allocated_fact_ids": [
+            "FACT-2026-12-23-S11",
+            "FACT-2026-12-23-S12",
+            "FACT-2026-12-23-S13",
+            "FACT-2026-12-23-S14",
+            "FACT-2026-12-23-S15",
+            "FACT-2026-12-23-S16",
+            "FACT-2026-12-23-S17",
+            "FACT-2026-12-23-S18",
+            "FACT-2026-12-23-S19",
+            "FACT-2026-12-23-S20"
+          ],
+          "failed_count": 0,
+          "finished_at": "2027-01-02T17:19:58.038178+00:00",
+          "published_count": 10,
+          "started_at": "2027-01-02T17:18:09.450576+00:00",
+          "status": "completed"
         }
       },
       "facts": {
@@ -22845,6 +22864,116 @@
           "message_id": 1847,
           "published_at": "2027-01-01T09:02:36.866186+00:00",
           "send_mode": "card_rich",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S11": {
+          "batch": 2,
+          "claim_key": "4d2690cda4d912da739c534f",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:1741_Homann_Heirs_Map_of_Ancient_Greece_%5E_the_Eastern_Mediterranean_-_Geographicus_-_Graecia-homannheirs-1741.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1868,
+          "published_at": "2027-01-02T17:18:16.523510+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S12": {
+          "batch": 2,
+          "claim_key": "a9c12f95e2b4b213fcdbd1f2",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Dunlap_Broadside_(Declaration_of_Independence)_(3694394069).jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1869,
+          "published_at": "2027-01-02T17:18:23.278016+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S13": {
+          "batch": 2,
+          "claim_key": "7e273c237c7a0f49b609af0b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Earth-BlueMarble-1997.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1870,
+          "published_at": "2027-01-02T17:18:27.307218+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S14": {
+          "batch": 2,
+          "claim_key": "08fe295a9c4f1c72931f4f9b",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Akkadian_victory_stele_Louvre_Sb2.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1871,
+          "published_at": "2027-01-02T17:18:31.392670+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S15": {
+          "batch": 2,
+          "claim_key": "6bee35bddc6f11ca2ecea8eb",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:2005_Atlantic_Hurricane_Season,_Image_of_the_Day_DVIDS755747.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1872,
+          "published_at": "2027-01-02T17:18:34.705162+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S16": {
+          "batch": 2,
+          "claim_key": "606bb339537f67cf334310c2",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Puerco_Pueblo_ruins.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1873,
+          "published_at": "2027-01-02T17:18:58.196710+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S17": {
+          "batch": 2,
+          "claim_key": "7181117880a19c95afef11f3",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Young_blonde_white_girl_sleeping_on_the_side.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1874,
+          "published_at": "2027-01-02T17:19:01.415453+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S18": {
+          "batch": 2,
+          "claim_key": "7a711278b7c997344384ff27",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Gesundes_Korallenriff_im_Roten_Meer_3.jpg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1875,
+          "published_at": "2027-01-02T17:19:46.114235+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S19": {
+          "batch": 2,
+          "claim_key": "a84fd817936fd18366553e8e",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Superheating.svg",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1876,
+          "published_at": "2027-01-02T17:19:53.931843+00:00",
+          "send_mode": "rich_photo",
+          "status": "published"
+        },
+        "FACT-2026-12-23-S20": {
+          "batch": 2,
+          "claim_key": "e97af1bca225ab5ecfebd763",
+          "image_credit": "Wikimedia Commons via Exa",
+          "image_page": "https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_lava_lake_USGS_multimediaFile-1585.webm",
+          "image_source": "Wikimedia Commons",
+          "message_id": 1877,
+          "published_at": "2027-01-02T17:19:58.017434+00:00",
+          "send_mode": "rich_photo",
           "status": "published"
         }
       }
@@ -30831,6 +30960,96 @@
       "source_page": "https://commons.wikimedia.org/wiki/File:Aufeis_forms_when_ground_water_seeps_to_the_surface,_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._(251bc224-1dd8-b71c-07af-160374c302fc).jpg",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aufeis_forms_when_ground_water_seeps_to_the_surface%2C_freezing_in_layers_as_it_is_exposed_to_extremely_cold_temperatures._%28251bc224-1dd8-b71c-07af-160374c302fc%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
+    "FACT-2026-12-23-S11": {
+      "cached_at": "2027-01-02T17:18:13.955518+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S11.jpg",
+      "query": "map of ancient Greece region covering Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Greece, North Macedonia, Montenegro, Serbia, Slovenia, and European Turkey",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:1741_Homann_Heirs_Map_of_Ancient_Greece_%5E_the_Eastern_Mediterranean_-_Geographicus_-_Graecia-homannheirs-1741.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1741_Homann_Heirs_Map_of_Ancient_Greece_%5E_the_Eastern_Mediterranean_-_Geographicus_-_Graecia-homannheirs-1741.jpg/1280px-1741_Homann_Heirs_Map_of_Ancient_Greece_%5E_the_Eastern_Mediterranean_-_Geographicus_-_Graecia-homannheirs-1741.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S12": {
+      "cached_at": "2027-01-02T17:18:20.882998+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S12.jpg",
+      "query": "Thomas Jefferson rough draft June 1776 Declaration of Independence manuscript",
+      "score": 28,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dunlap_Broadside_(Declaration_of_Independence)_(3694394069).jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Dunlap_Broadside_%28Declaration_of_Independence%29_%283694394069%29.jpg/1280px-Dunlap_Broadside_%28Declaration_of_Independence%29_%283694394069%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S13": {
+      "cached_at": "2027-01-02T17:18:25.380023+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S13.jpg",
+      "query": "Earth's global ocean from space",
+      "score": 27,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Earth-BlueMarble-1997.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Earth-BlueMarble-1997.jpg/1280px-Earth-BlueMarble-1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S14": {
+      "cached_at": "2027-01-02T17:18:29.385652+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S14.jpg",
+      "query": "ancient Akkadian empire Sargon of Akkad sculpture or relief",
+      "score": 21,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Akkadian_victory_stele_Louvre_Sb2.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Akkadian_victory_stele_Louvre_Sb2.jpg/960px-Akkadian_victory_stele_Louvre_Sb2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S15": {
+      "cached_at": "2027-01-02T17:18:33.213388+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S15.jpg",
+      "query": "global daily tropical cyclone heat potential map using sea temperature and sea surface height data",
+      "score": 33,
+      "source_page": "https://commons.wikimedia.org/wiki/File:2005_Atlantic_Hurricane_Season,_Image_of_the_Day_DVIDS755747.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2005_Atlantic_Hurricane_Season%2C_Image_of_the_Day_DVIDS755747.jpg/1280px-2005_Atlantic_Hurricane_Season%2C_Image_of_the_Day_DVIDS755747.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S16": {
+      "cached_at": "2027-01-02T17:18:56.282671+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S16.jpg",
+      "query": "Puerco Pueblo ruins",
+      "score": 14,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Puerco_Pueblo_ruins.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Puerco_Pueblo_ruins.jpg/1280px-Puerco_Pueblo_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S17": {
+      "cached_at": "2027-01-02T17:18:59.914901+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S17.jpg",
+      "query": "adult sleeping peacefully in a bedroom",
+      "score": 11,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Young_blonde_white_girl_sleeping_on_the_side.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Young_blonde_white_girl_sleeping_on_the_side.jpg/1280px-Young_blonde_white_girl_sleeping_on_the_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S18": {
+      "cached_at": "2027-01-02T17:19:44.233919+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S18.jpg",
+      "query": "healthy coral reef ecosystem with divers and marine life",
+      "score": 13,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gesundes_Korallenriff_im_Roten_Meer_3.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gesundes_Korallenriff_im_Roten_Meer_3.jpg/1280px-Gesundes_Korallenriff_im_Roten_Meer_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S19": {
+      "cached_at": "2027-01-02T17:19:52.462283+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S19.jpg",
+      "query": "boiling water with steam rising, illustrating the transition from liquid to vapor",
+      "score": 15,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Superheating.svg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Superheating.svg/1280px-Superheating.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "FACT-2026-12-23-S20": {
+      "cached_at": "2027-01-02T17:19:56.483906+00:00",
+      "credit": "Wikimedia Commons via Exa",
+      "path": "/home/runner/work/DailyFacts/DailyFacts/generated/FACT-2026-12-23-S20.jpg",
+      "query": "Halemaʻumaʻu crater lake Kīlauea volcano December 2020 aerial view",
+      "score": 23,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Halema%CA%BBuma%CA%BBu_lava_lake_USGS_multimediaFile-1585.webm",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Halema%CA%BBuma%CA%BBu_lava_lake_USGS_multimediaFile-1585.webm/960px-Halema%CA%BBuma%CA%BBu_lava_lake_USGS_multimediaFile-1585.webm.jpg"
+    },
     "FACT-2026-12-24-S01": {
       "cached_at": "2027-01-02T08:39:26.518098+00:00",
       "credit": "Wikimedia Commons",
@@ -31122,6 +31341,10 @@
     "08fd9ded508888f6c509fa37": {
       "date": "2026-11-10",
       "fact_id": "FACT-2026-11-10-S18"
+    },
+    "08fe295a9c4f1c72931f4f9b": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S14"
     },
     "090f5d91e28628c86d420d1b": {
       "date": "2026-12-11",
@@ -32875,6 +33098,10 @@
       "date": "2026-09-25",
       "fact_id": "FACT-2026-09-25-S09"
     },
+    "4d2690cda4d912da739c534f": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S11"
+    },
     "4d71d87f519ad761defc2638": {
       "date": "2026-10-31",
       "fact_id": "FACT-2026-10-31-S09"
@@ -33515,6 +33742,10 @@
       "date": "2026-11-25",
       "fact_id": "FACT-2026-11-25-S10"
     },
+    "606bb339537f67cf334310c2": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S16"
+    },
     "607c8a4424ff9a9155697cca": {
       "date": "2026-10-10",
       "fact_id": "FACT-2026-10-10-S04"
@@ -33807,6 +34038,10 @@
       "date": "2026-11-13",
       "fact_id": "FACT-2026-11-13-S07"
     },
+    "6bee35bddc6f11ca2ecea8eb": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S15"
+    },
     "6bf14090f3b1227850ac4943": {
       "date": "2026-11-12",
       "fact_id": "FACT-2026-11-12-S17"
@@ -33962,6 +34197,10 @@
     "71580780313a2dd6978b3e59": {
       "date": "2026-12-16",
       "fact_id": "FACT-2026-12-16-S04"
+    },
+    "7181117880a19c95afef11f3": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S17"
     },
     "718c15e48afa1f51d40e0978": {
       "date": "2026-11-16",
@@ -34247,6 +34486,10 @@
       "date": "2026-10-23",
       "fact_id": "FACT-2026-10-23-S12"
     },
+    "7a711278b7c997344384ff27": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S18"
+    },
     "7a82306647b7c534d0be4149": {
       "date": "2026-12-09",
       "fact_id": "FACT-2026-12-09-S09"
@@ -34334,6 +34577,10 @@
     "7e02d022703ac41cf161bafc": {
       "date": "2026-10-30",
       "fact_id": "FACT-2026-10-30-S01"
+    },
+    "7e273c237c7a0f49b609af0b": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S13"
     },
     "7e28988f500b5bc5302e34cf": {
       "date": "2026-11-26",
@@ -35515,6 +35762,10 @@
       "date": "2026-12-13",
       "fact_id": "FACT-2026-12-13-S13"
     },
+    "a84fd817936fd18366553e8e": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S19"
+    },
     "a85084e39ead75e24343e058": {
       "date": "2026-11-14",
       "fact_id": "FACT-2026-11-14-S02"
@@ -35566,6 +35817,10 @@
     "a9ae906fabdae4ad92b6e3b5": {
       "date": "2026-12-02",
       "fact_id": "FACT-2026-12-02-S13"
+    },
+    "a9c12f95e2b4b213fcdbd1f2": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S12"
     },
     "a9c7dfee844bd25dcbe81652": {
       "date": "2026-12-24",
@@ -37246,6 +37501,10 @@
     "e8cadb51455fa77e203a2266": {
       "date": "2026-12-16",
       "fact_id": "FACT-2026-12-16-S15"
+    },
+    "e97af1bca225ab5ecfebd763": {
+      "date": "2026-12-23",
+      "fact_id": "FACT-2026-12-23-S20"
     },
     "e98bb8163d72dea99fb38ff1": {
       "date": "2026-10-27",
@@ -40936,6 +41195,22 @@
       "slots": [
         1,
         10
+      ],
+      "status": "completed"
+    },
+    {
+      "allocated": 10,
+      "batch": 2,
+      "date": "2026-12-23",
+      "dry_run": false,
+      "processed": 10,
+      "published_now": 10,
+      "recorded_at": "2027-01-02T17:19:58.038191+00:00",
+      "requested": 10,
+      "scheduled_cron": "0 11 * * *",
+      "slots": [
+        11,
+        20
       ],
       "status": "completed"
     }
